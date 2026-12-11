@@ -1,0 +1,90 @@
+[
+  {
+    "width": 1440,
+    "case": "bus roundtrip context",
+    "href": "/en/bus-tickets/cabin-ha-noi?start=2026-12-25&end=2026-12-27&quantity=2&mode=round-trip&pickup=office&from=&to=",
+    "values": [
+      {
+        "label": "Start date",
+        "type": "date",
+        "value": "2026-12-25"
+      },
+      {
+        "label": null,
+        "type": "number",
+        "value": "2"
+      },
+      {
+        "label": "End date",
+        "type": "date",
+        "value": "2026-12-27"
+      },
+      {
+        "label": null,
+        "type": "checkbox",
+        "value": "on"
+      }
+    ],
+    "mode": "round-trip"
+  },
+  {
+    "width": 1440,
+    "case": "stay room view/budget",
+    "count": 1,
+    "roomText": "MIỀN ĐÁ NỞ HOA\nHome\n/\nHomestays & lodges\n\nMIENDA / HA GIANG, VIETNAM\n\nA quiet porch. A whole valley beyond.\n\nFind a room in Dong Van or a wooden valley lodge. Property names and prices are illustrative.\n\nPlan your journey\n\nA warm home. A terrace. A slower morning.\n\nPause\nReplay\nPLAN YOUR JOURNEY\nNo live availability query\nProperties\nRoom types\nSample budget\nAny budget\nLower sample prices\nAmenities\nAll amenities\nPrivate bathroom\nWi-Fi · sample amenity\nShared courtyard\nOptional breakfast\nValley-view porch\nReading corner\nSample breakfast included\nSearch name / destination\nArea / route\nAll locations\nĐồng Văn\nDu Già\nCheck-in\nCheck-out\nGuests\nFind options\n\nSample prices, schedules and specifications. Dates help you try a plan; they do not hold inventory or confirm availability.\n\nFIND YOUR WAY TO THE MOUNTAINS\n\nHomestays & lodges\nSort by\nFeatured\nPrice: low to high\nPrice: high to low\nName A–Z\nAll\nPrivate room\nValley lodge\n1 sample options\nClear filters\nPrivate room\nSAMPLE\n\nĐồng Văn\n\nNep Nui House · Dong Van\n\nA fictional demo guesthouse with double and family rooms around a small courtyard.\n\nSample prices and availability only\nDemo request, not sent to staff\nSAMPLE FROM\n₫650,000\n/ room / night\n\nDouble room · 2 guests\n₫650,000 / night\n\nFamily room · 4 guests\n₫950,000 / night\n\nMIENDA / BEFORE YOU GO\n\nFind a place to stay a little longer.\n\nPrivate rooms, family spaces and quiet terraces. Compare amenities, room types and per-night sample prices.\n\n01\nChoose your setting\n\nPlanning inspiration · not an operating schedule\n\n02\nFind your room\n\nPlanning inspiration · not an operating schedule\n\n03\nPlan your nights\n\nPlanning inspiration · not an operating schedule\n\nCompare before choosing\n\nSelected room type and number of nights\n\nLeave a connection buffer\n\nSample dates and times help you plan; they do not confirm availability.\n\nCheck with your provider\n\nReal requests need manual staff review and confirmation. No online payments.\n\nYOUR JOURNEY, EXPLAINED\n\nA few things you may want to know.\nRead all FAQs →\nAre these real room photographs?\nIs the price per room or guest?"
+  },
+  {
+    "width": 1440,
+    "case": "rental pickup handoff",
+    "pickup": "demo-hotel"
+  },
+  {
+    "width": 1440,
+    "case": "combo morning",
+    "pressed": "true"
+  },
+  {
+    "width": 390,
+    "case": "bus roundtrip context",
+    "href": "/en/bus-tickets/cabin-ha-noi?start=2026-12-25&end=2026-12-27&quantity=2&mode=round-trip&pickup=office&from=&to=",
+    "values": [
+      {
+        "label": "Start date",
+        "type": "date",
+        "value": "2026-12-25"
+      },
+      {
+        "label": null,
+        "type": "number",
+        "value": "2"
+      },
+      {
+        "label": "End date",
+        "type": "date",
+        "value": "2026-12-27"
+      },
+      {
+        "label": null,
+        "type": "checkbox",
+        "value": "on"
+      }
+    ],
+    "mode": "round-trip"
+  },
+  {
+    "width": 390,
+    "case": "stay room view/budget",
+    "count": 1,
+    "roomText": "MIỀN ĐÁ NỞ HOA\nHome\n/\nHomestays & lodges\n\nMIENDA / HA GIANG, VIETNAM\n\nA quiet porch. A whole valley beyond.\n\nFind a room in Dong Van or a wooden valley lodge. Property names and prices are illustrative.\n\nPlan your journey\nPLAN YOUR JOURNEY\nNo live availability query\nProperties\nRoom types\nSample budget\nAny budget\nLower sample prices\nAmenities\nAll amenities\nPrivate bathroom\nWi-Fi · sample amenity\nShared courtyard\nOptional breakfast\nValley-view porch\nReading corner\nSample breakfast included\nSearch name / destination\nArea / route\nAll locations\nĐồng Văn\nDu Già\nCheck-in\nCheck-out\nGuests\nFind options\n\nSample prices, schedules and specifications. Dates help you try a plan; they do not hold inventory or confirm availability.\n\nFIND YOUR WAY TO THE MOUNTAINS\n\nHomestays & lodges\nSort by\nFeatured\nPrice: low to high\nPrice: high to low\nName A–Z\nAll\nPrivate room\nValley lodge\n1 sample options\nClear filters\nPrivate room\nSAMPLE\n\nĐồng Văn\n\nNep Nui House · Dong Van\n\nA fictional demo guesthouse with double and family rooms around a small courtyard.\n\nSample prices and availability only\nDemo request, not sent to staff\nSAMPLE FROM\n₫650,000\n/ room / night\n\nDouble room · 2 guests\n₫650,000 / night\n\nFamily room · 4 guests\n₫950,000 / night\n\nMIENDA / BEFORE YOU GO\n\nFind a place to stay a little longer.\n\nPrivate rooms, family spaces and quiet terraces. Compare amenities, room types and per-night sample prices.\n\n01\nChoose your setting\n\nPlanning inspiration · not an operating schedule\n\n02\nFind your room\n\nPlanning inspiration · not an operating schedule\n\n03\nPlan your nights\n\nPlanning inspiration · not an operating schedule\n\nCompare before choosing\n\nSelected room type and number of nights\n\nLeave a connection buffer\n\nSample dates and times help you plan; they do not confirm availability.\n\nCheck with your provider\n\nReal requests need manual staff review and confirmation. No online payments.\n\nYOUR JOURNEY, EXPLAINED\n\nA few things you may want to know.\nRead all FAQs →\nAre these real room photographs?\nIs the price per room or guest?"
+  },
+  {
+    "width": 390,
+    "case": "rental pickup handoff",
+    "pickup": "demo-hotel"
+  },
+  {
+    "width": 390,
+    "case": "combo morning",
+    "pressed": "true"
+  }
+]

@@ -1,0 +1,5793 @@
+{
+  "base": "http://localhost:3101",
+  "records": [
+    {
+      "width": 1440,
+      "url": "/",
+      "name": "home",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-home-early.png",
+          "elapsedMs": 1285,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 958.4540000107604,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 800,
+              "target": "hero-trip-notes"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 95000,
+              "target": "hero-cloud hero-cloud-four"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 1004.2350000042002,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "running",
+              "currentTime": 1004.1999999999999,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "running",
+              "currentTime": 1004.1999999999999,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "running",
+              "currentTime": 1004.1999999999999,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-home-settled.png",
+          "elapsedMs": 4714,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 1650,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2100,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2250,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400.0000000000005,
+              "duration": 800,
+              "target": "hero-trip-notes"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2500,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 95000,
+              "target": "hero-cloud hero-cloud-four"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 4425.035000004201,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-home-later.png",
+          "elapsedMs": 6512,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 1650,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2100,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2250,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400.0000000000005,
+              "duration": 800,
+              "target": "hero-trip-notes"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2500,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 95000,
+              "target": "hero-cloud hero-cloud-four"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 6225.0350000042,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-home-scroll200.png",
+          "elapsedMs": 7334,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 266.67000001883156,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 266.67000001883156,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 1650,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2100,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2250,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400.0000000000005,
+              "duration": 800,
+              "target": "hero-trip-notes"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2500,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 95000,
+              "target": "hero-cloud hero-cloud-four"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 7045.8350000042,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/combos",
+      "name": "combo",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-combo-early.png",
+          "elapsedMs": 859,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 745.7629999945872,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 745.7629999945872,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 745.7629999945872,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 745.7629999945872,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 800.0029999922496,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-combo-settled.png",
+          "elapsedMs": 4143,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4079.2029999922493,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4079.2029999922493,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-combo-later.png",
+          "elapsedMs": 10909,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 10845.90299999225,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 10845.90299999225,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-combo-scroll200.png",
+          "elapsedMs": 11416,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 470.86600001477666,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.86600001477666,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.86600001477666,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.86600001477666,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 11354.20299999225,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 11354.20299999225,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/bus-tickets",
+      "name": "bus",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-bus-early.png",
+          "elapsedMs": 673,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 616.6909999973141,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 616.6909999973141,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 616.6909999973141,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 616.6909999973141,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0069999836851,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-bus-settled.png",
+          "elapsedMs": 3956,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3933.3069999836853,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3933.3069999836853,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-bus-later.png",
+          "elapsedMs": 5618,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5595.906999983686,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5595.906999983686,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-bus-scroll200.png",
+          "elapsedMs": 6122,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 466.6729999957138,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 466.6729999957138,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 466.6729999957138,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 466.6729999957138,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6095.806999983684,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6095.806999983684,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/homestays",
+      "name": "homestay",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-homestay-early.png",
+          "elapsedMs": 664,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 620.8779999998864,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 620.8779999998864,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 620.8779999998864,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 620.8779999998864,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 650.0710000238381,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-homestay-settled.png",
+          "elapsedMs": 3933,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3916.771000023838,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3916.771000023838,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-homestay-later.png",
+          "elapsedMs": 5563,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5550.171000023838,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5550.171000023838,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-homestay-scroll200.png",
+          "elapsedMs": 6056,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 462.5000000044235,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 462.5000000044235,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 462.5000000044235,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 462.5000000044235,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6041.671000023838,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6041.671000023838,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/motorbike-rentals",
+      "name": "motorcycle",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-motorcycle-early.png",
+          "elapsedMs": 637,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 595.7910000077449,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 595.7910000077449,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 595.7910000077449,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 595.7910000077449,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 624.9429999814369,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-motorcycle-settled.png",
+          "elapsedMs": 3879,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3862.542999981437,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3862.542999981437,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-motorcycle-later.png",
+          "elapsedMs": 5533,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5516.642999981437,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5516.642999981437,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-motorcycle-scroll200.png",
+          "elapsedMs": 6035,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 470.89899998293293,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.89899998293293,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.89899998293293,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 470.89899998293293,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6020.842999981437,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6020.842999981437,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/easy-riders",
+      "name": "driver",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-driver-early.png",
+          "elapsedMs": 645,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 591.6270000203978,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 591.6270000203978,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 591.6270000203978,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 591.6270000203978,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 620.9150000110268,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-driver-settled.png",
+          "elapsedMs": 3895,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3870.9150000110267,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3870.9150000110267,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-driver-later.png",
+          "elapsedMs": 5497,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5470.815000011026,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5470.815000011026,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-driver-scroll200.png",
+          "elapsedMs": 5984,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 450.08799999328363,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 450.08799999328363,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 450.08799999328363,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 450.08799999328363,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5958.415000011028,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5958.415000011028,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/transfers",
+      "name": "taxi",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-taxi-early.png",
+          "elapsedMs": 636,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 587.5870000019204,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 587.5870000019204,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 587.5870000019204,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 587.5870000019204,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 616.7750000169035,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-taxi-settled.png",
+          "elapsedMs": 3881,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3862.5750000169037,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3862.5750000169037,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-taxi-later.png",
+          "elapsedMs": 5571,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5549.975000016903,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5549.975000016903,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-taxi-scroll200.png",
+          "elapsedMs": 6058,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 453.9940000081435,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 453.9940000081435,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 453.9940000081435,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 453.9940000081435,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6037.475000016903,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6037.475000016903,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/tours",
+      "name": "tours",
+      "states": [
+        {
+          "label": "early",
+          "file": "1440-tours-early.png",
+          "elapsedMs": 662,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 612.6330000177026,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 612.6330000177026,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 612.6330000177026,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 612.6330000177026,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 641.799000010686,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "1440-tours-settled.png",
+          "elapsedMs": 3940,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3916.699000010686,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3916.699000010686,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "later",
+          "file": "1440-tours-later.png",
+          "elapsedMs": 5600,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5579.199000010685,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 5579.199000010685,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "1440-tours-scroll200.png",
+          "elapsedMs": 6124,
+          "scrollY": 200,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 491.75000002332945,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 491.75000002332945,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 491.75000002332945,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 491.75000002332945,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6100.099000010686,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 6100.099000010686,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "state": "running"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/",
+      "name": "home",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-home-early.png",
+          "elapsedMs": 599,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 362.4909999837168,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "running",
+              "currentTime": 454.1419999788981,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-home-settled.png",
+          "elapsedMs": 3729,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 1650,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2100,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2250,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2500,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3579.141999978898,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-home-scroll200.png",
+          "elapsedMs": 4108,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 1650,
+              "duration": 1000,
+              "target": "hero-eyebrow"
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2100,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2250,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_line-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1200,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2400,
+              "duration": 1000,
+              "target": "hero-copy"
+            },
+            {
+              "name": "LWniFa_copy-in",
+              "playState": "finished",
+              "currentTime": 2500,
+              "duration": 800,
+              "target": "button hero-cta"
+            },
+            {
+              "name": "cue",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 2500,
+              "target": "lucide lucide-arrow-down"
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 54000,
+              "target": "hero-cloud hero-cloud-one"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 6000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 78000,
+              "target": "hero-cloud hero-cloud-two"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 7500,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_mist-drift",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 62000,
+              "target": "hero-cloud hero-cloud-three"
+            },
+            {
+              "name": "LWniFa_mist-bob",
+              "playState": "running",
+              "currentTime": 3958.241999978898,
+              "duration": 9000,
+              "target": ""
+            },
+            {
+              "name": "LWniFa_curtain-left-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-left"
+            },
+            {
+              "name": "LWniFa_curtain-right-open",
+              "playState": "finished",
+              "currentTime": 3350,
+              "duration": 3200,
+              "target": "hero-curtain curtain-right"
+            },
+            {
+              "name": "LWniFa_veil-clear",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "hero-curtain-veil"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 28000,
+              "target": "vVBRsG_mist vVBRsG_mistOne"
+            },
+            {
+              "name": "vVBRsG_scene-drive",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_vehicle"
+            },
+            {
+              "name": "vVBRsG_scene-door",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_door"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person "
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personTwo"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-person",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 24000,
+              "target": "vVBRsG_person vVBRsG_personThree"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg"
+            },
+            {
+              "name": "vVBRsG_scene-step",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 500,
+              "target": "vVBRsG_leg vVBRsG_legTwo"
+            },
+            {
+              "name": "vVBRsG_scene-mist",
+              "playState": "paused",
+              "currentTime": 0,
+              "duration": 36000,
+              "target": "vVBRsG_mist vVBRsG_mistTwo"
+            }
+          ],
+          "foreground": null
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/combos",
+      "name": "combo",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-combo-early.png",
+          "elapsedMs": 576,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 487.46699999375267,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 487.46699999375267,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 487.46699999375267,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 487.46699999375267,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 537.5009999790694,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-combo-settled.png",
+          "elapsedMs": 3688,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3645.9009999790696,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3645.9009999790696,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-combo-scroll200.png",
+          "elapsedMs": 4072,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4029.3009999790693,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4029.3009999790693,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/bus-tickets",
+      "name": "bus",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-bus-early.png",
+          "elapsedMs": 583,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 529.0449999945238,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.0449999945238,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.0449999945238,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.0449999945238,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 566.5319999886676,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-bus-settled.png",
+          "elapsedMs": 3679,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3658.2319999886677,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3658.2319999886677,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-bus-scroll200.png",
+          "elapsedMs": 4064,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.631999988668,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.631999988668,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/homestays",
+      "name": "homestay",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-homestay-early.png",
+          "elapsedMs": 574,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 520.8590000250377,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 520.8590000250377,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 520.8590000250377,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 520.8590000250377,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.1930000029505,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-homestay-settled.png",
+          "elapsedMs": 3676,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3650.0930000029507,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3650.0930000029507,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-homestay-scroll200.png",
+          "elapsedMs": 4063,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4037.6930000029506,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4037.6930000029506,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/motorbike-rentals",
+      "name": "motorcycle",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-motorcycle-early.png",
+          "elapsedMs": 573,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 504.252000017697,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 504.252000017697,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 504.252000017697,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 504.252000017697,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 554.2670000038576,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-motorcycle-settled.png",
+          "elapsedMs": 3679,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3654.1670000038575,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3654.1670000038575,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-motorcycle-scroll200.png",
+          "elapsedMs": 4069,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.767000003858,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.767000003858,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/easy-riders",
+      "name": "driver",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-driver-early.png",
+          "elapsedMs": 578,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 533.3459999994375,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 533.3459999994375,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 533.3459999994375,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 533.3459999994375,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 562.4600000039209,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-driver-settled.png",
+          "elapsedMs": 3687,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3666.6600000039207,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3666.6600000039207,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-driver-scroll200.png",
+          "elapsedMs": 4073,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4050.060000003921,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4050.060000003921,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/transfers",
+      "name": "taxi",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-taxi-early.png",
+          "elapsedMs": 581,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 545.9300000055694,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 545.9300000055694,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 545.9300000055694,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 545.9300000055694,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 571.0189999789466,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-taxi-settled.png",
+          "elapsedMs": 3693,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3675.0189999789463,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3675.0189999789463,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-taxi-scroll200.png",
+          "elapsedMs": 4061,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.9189999789464,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4045.9189999789464,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/tours",
+      "name": "tours",
+      "states": [
+        {
+          "label": "early",
+          "file": "390-tours-early.png",
+          "elapsedMs": 570,
+          "scrollY": 0,
+          "animations": [
+            {
+              "playState": "running",
+              "currentTime": 529.1679999884218,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.1679999884218,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.1679999884218,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "playState": "running",
+              "currentTime": 529.1679999884218,
+              "duration": 900,
+              "target": "reveal "
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "running",
+              "currentTime": 558.3509999944363,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "settled",
+          "file": "390-tours-settled.png",
+          "elapsedMs": 3658,
+          "scrollY": 0,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3641.6509999944365,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 3641.6509999944365,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        },
+        {
+          "label": "scroll200",
+          "file": "390-tours-scroll200.png",
+          "elapsedMs": 4038,
+          "scrollY": 200,
+          "animations": [
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4020.850999994436,
+              "duration": 40000,
+              "target": "pjLgyG_mist"
+            },
+            {
+              "name": "pjLgyG_landscape-mist",
+              "playState": "running",
+              "currentTime": 4020.850999994436,
+              "duration": 65000,
+              "target": "pjLgyG_mistTwo"
+            },
+            {
+              "name": "pjLgyG_object-arrive",
+              "playState": "finished",
+              "currentTime": 1799.9999999999998,
+              "duration": 1400,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-veil",
+              "playState": "finished",
+              "currentTime": 1850,
+              "duration": 1800,
+              "target": "pjLgyG_curtain"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1000,
+              "duration": 900,
+              "target": ""
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1100,
+              "duration": 900,
+              "target": "pjLgyG_description"
+            },
+            {
+              "name": "pjLgyG_landscape-in",
+              "playState": "finished",
+              "currentTime": 1200,
+              "duration": 900,
+              "target": "pjLgyG_explore"
+            }
+          ],
+          "foreground": null
+        }
+      ],
+      "paused": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "paused"
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/combos",
+      "reduced": true,
+      "running": []
+    }
+  ]
+}

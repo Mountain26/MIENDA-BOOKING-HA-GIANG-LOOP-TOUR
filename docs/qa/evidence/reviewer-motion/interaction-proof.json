@@ -1,0 +1,39 @@
+{
+  "before": {
+    "transform": "none",
+    "clip": "none",
+    "coverClip": "none",
+    "transition": "transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1)"
+  },
+  "after": {
+    "transform": "matrix(1.045, 0, 0, 1.045, 0, 0)",
+    "clip": "none",
+    "coverClip": "none"
+  },
+  "frames": [
+    {
+      "name": "arrival",
+      "bus": "matrix(0.999987, -0.00502772, 0.00502772, 0.999987, -120.989, 3.31278)",
+      "passenger": {
+        "opacity": "0",
+        "transform": "matrix(1, 0, 0, 1, 0, -5)"
+      }
+    },
+    {
+      "name": "disembark",
+      "bus": "matrix(1, 0, 0, 1, 0, 0)",
+      "passenger": {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 99.0526, -1.19665)"
+      }
+    },
+    {
+      "name": "departure",
+      "bus": "matrix(0.999642, -0.0267468, 0.0267468, 0.999642, 689.698, -21.4573)",
+      "passenger": {
+        "opacity": "0",
+        "transform": "matrix(1, 0, 0, 1, 301, -25)"
+      }
+    }
+  ]
+}

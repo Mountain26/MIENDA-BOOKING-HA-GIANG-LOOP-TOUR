@@ -1,0 +1,472 @@
+{
+  "results": [
+    {
+      "path": "/motorbike-rentals",
+      "label": "rental",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.927676",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.59112)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.867735",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.90983)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0.759943",
+          "transform": "matrix(1, 0, 0, 1, 0, 5.28126)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0.54875",
+          "transform": "matrix(1, 0, 0, 1, 0, 9.92751)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "zlylZG_search page-in page-in-5",
+          "opacity": "0.182835",
+          "transform": "matrix(1, 0, 0, 1, 0, 17.9776)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "zlylZG_heading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/homestays",
+      "label": "stay",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.681307",
+          "transform": "matrix(1, 0, 0, 1, 0, 7.01124)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.396691",
+          "transform": "matrix(1, 0, 0, 1, 0, 13.2728)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "_0loSJa_search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "_0loSJa_heading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/bus-tickets",
+      "label": "cabin",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.772025",
+          "transform": "matrix(1, 0, 0, 1, 0, 5.01545)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.572895",
+          "transform": "matrix(1, 0, 0, 1, 0, 9.39631)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0.217347",
+          "transform": "matrix(1, 0, 0, 1, 0, 17.2184)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "mfKOqq_search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "mfKOqq_resultHeading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/combos",
+      "label": "combo",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.381287",
+          "transform": "matrix(1, 0, 0, 1, 0, 13.6117)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "c2E2Zq_search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "c2E2Zq_resultHeading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/en/tours",
+      "label": "tours",
+      "early": [
+        {
+          "cls": "xz_Tha_search page-in page-in-5",
+          "opacity": "0.645601",
+          "transform": "matrix(1, 0, 0, 1, 0, 7.79677)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "xz_Tha_heading page-in page-in-6",
+          "opacity": "0.333116",
+          "transform": "matrix(1, 0, 0, 1, 0, 14.6715)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/motorbike-rentals/honda-wave",
+      "label": "rental-detail",
+      "early": [
+        {
+          "cls": "whzhLq_breadcrumb page-in",
+          "opacity": "0.349253",
+          "transform": "matrix(1, 0, 0, 1, 0, 14.3164)",
+          "anim": "page-in",
+          "delay": "0s"
+        },
+        {
+          "cls": "whzhLq_heading page-in page-in-1",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "whzhLq_gallery page-in page-in-2",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "whzhLq_galleryNote page-in page-in-2",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "whzhLq_sectionNav page-in page-in-3",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "whzhLq_columns page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/travel-guide",
+      "label": "guide",
+      "early": [],
+      "settled": []
+    },
+    {
+      "clientNav": "combos->homestays",
+      "navEarly": [
+        {
+          "opacity": "0.21697",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ]
+    }
+  ],
+  "reducedMotion": [
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    }
+  ],
+  "errors": []
+}

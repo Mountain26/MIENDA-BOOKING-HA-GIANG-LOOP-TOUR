@@ -1,20 +1,36 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Be_Vietnam_Pro, Lora } from "next/font/google";
 import "./globals.css";
+import "./travel.css";
+import { ScrollReset } from "@/components/travel/ScrollReset";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const vietnam = Be_Vietnam_Pro({
+  variable: "--font-vietnam",
+  subsets: ["latin", "vietnamese"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const editorial = Lora({
+  variable: "--font-editorial",
+  subsets: ["latin", "vietnamese"],
+  weight: "400",
+  style: "italic",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://bookinghagiangloop.com",
+  ),
+  title: {
+    default: "MIENDA · Your journey starts here",
+    template: "%s | MIENDA",
+  },
+  description:
+    "MIENDA: tours, bus tickets, homestays and local experiences. Sample inventory and device-local demo booking requests; no online payment.",
+  robots: { index: false, follow: false },
+  icons: { icon: "/icon.svg" },
 };
 
 export default function RootLayout({
@@ -23,11 +39,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="vi" className={`${vietnam.variable} ${editorial.variable}`}>
+      <body>
+        <ScrollReset />
+        {children}
+      </body>
     </html>
   );
 }

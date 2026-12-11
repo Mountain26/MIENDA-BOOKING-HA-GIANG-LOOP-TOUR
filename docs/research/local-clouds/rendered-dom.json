@@ -1,0 +1,1468 @@
+[
+  {
+    "width": 1440,
+    "layers": [
+      {
+        "selector": ".tx-curtain-l",
+        "tag": "DIV",
+        "class": "tx-curtain-l absolute -left-[12%] -top-[10%] h-[130%] w-[62%] will-change-transform",
+        "inline": null,
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -208.50875854492188,
+          "y": -139.84002685546875,
+          "width": 964.220703125,
+          "height": 1291.68017578125
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "-92px",
+          "left": "-172.797px",
+          "right": "720px",
+          "width": "892.797px",
+          "height": "1196px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-l",
+          "animationDuration": "3.2s",
+          "animationDelay": "0.15s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:10%;top:0%;width:70%;height:40%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:30%;top:25%;width:75%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:0%;top:45%;width:80%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:35%;top:65%;width:70%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:55%;top:10%;width:50%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:60%;top:45%;width:45%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:15%;top:80%;width:70%;height:30%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-curtain-r",
+        "tag": "DIV",
+        "class": "tx-curtain-r absolute -right-[12%] -top-[10%] h-[130%] w-[62%] will-change-transform",
+        "inline": null,
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 684.2880859375,
+          "y": -139.84002685546875,
+          "width": 964.220703125,
+          "height": 1291.68017578125
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "-92px",
+          "left": "720px",
+          "right": "-172.797px",
+          "width": "892.797px",
+          "height": "1196px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-r",
+          "animationDuration": "3.2s",
+          "animationDelay": "0.15s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:20%;top:0%;width:70%;height:40%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:25%;width:75%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:20%;top:45%;width:80%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:65%;width:70%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:10%;width:50%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:45%;width:45%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:15%;top:80%;width:70%;height:30%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-curtain-c",
+        "tag": "DIV",
+        "class": "tx-curtain-c absolute inset-0",
+        "inline": "background:radial-gradient(ellipse 70% 60% at 50% 50%, oklch(0.99 0.005 200), oklch(0.97 0.01 200 / .92) 60%, oklch(0.96 0.01 200 / .5))",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 920
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "1440px",
+          "height": "920px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "radial-gradient(70% 60%, oklch(0.99 0.005 200), oklch(0.97 0.01 200 / 0.92) 60%, oklch(0.96 0.01 200 / 0.5))",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-c",
+          "animationDuration": "1.8s",
+          "animationDelay": "0.05s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": []
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:56%;width:220px;height:92.39999999999999px;--dur:78s;animation-delay:-10s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -352.6153869628906,
+          "y": 515.1875,
+          "width": 220,
+          "height": 92.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "515.188px",
+          "left": "0px",
+          "right": "1220px",
+          "width": "220px",
+          "height": "92.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "78s",
+          "animationDelay": "-10s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:6s;animation-delay:0s;opacity:0.75",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:63%;width:150px;height:63px;--dur:62s;animation-delay:-38s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 764.1290283203125,
+          "y": 579.59375,
+          "width": 150,
+          "height": 63
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "579.594px",
+          "left": "0px",
+          "right": "1290px",
+          "width": "150px",
+          "height": "63px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "62s",
+          "animationDelay": "-38s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:7.5s;animation-delay:-1.3s;opacity:0.6",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:70%;width:260px;height:109.2px;--dur:95s;animation-delay:-62s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 855.6631469726562,
+          "y": 644,
+          "width": 259.99993896484375,
+          "height": 109.1875
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "644px",
+          "left": "0px",
+          "right": "1180px",
+          "width": "260px",
+          "height": "109.188px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "95s",
+          "animationDelay": "-62s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:9s;animation-delay:-2.6s;opacity:0.85",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:60%;width:120px;height:50.4px;--dur:54s;animation-delay:-24s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 376,
+          "y": 552,
+          "width": 120,
+          "height": 50.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "552px",
+          "left": "0px",
+          "right": "1320px",
+          "width": "120px",
+          "height": "50.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "54s",
+          "animationDelay": "-24s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:6s;animation-delay:-3.9000000000000004s;opacity:0.5",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:74%;width:190px;height:79.8px;--dur:84s;animation-delay:-5s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -510.8571472167969,
+          "y": 680.796875,
+          "width": 190,
+          "height": 79.796875
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "680.797px",
+          "left": "0px",
+          "right": "1250px",
+          "width": "190px",
+          "height": "79.7969px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "84s",
+          "animationDelay": "-5s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:7.5s;animation-delay:-5.2s;opacity:0.8",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:67%;width:170px;height:71.39999999999999px;--dur:70s;animation-delay:-50s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 997.7142944335938,
+          "y": 616.390625,
+          "width": 170.00006103515625,
+          "height": 71.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "616.391px",
+          "left": "0px",
+          "right": "1270px",
+          "width": "170px",
+          "height": "71.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "70s",
+          "animationDelay": "-50s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:9s;animation-delay:-6.5s;opacity:0.65",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:6s;animation-delay:0s;opacity:0.75",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": -352.6153869628906,
+          "y": 515.1875,
+          "width": 220,
+          "height": 92.390625
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "220px",
+          "height": "92.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.75",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "6s",
+          "animationDelay": "0s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:7.5s;animation-delay:-1.3s;opacity:0.6",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 763.3770141601562,
+          "y": 576.771240234375,
+          "width": 151.5040283203125,
+          "height": 63.6317138671875
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "150px",
+          "height": "63px",
+          "filter": "blur(5px)",
+          "opacity": "0.6",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "7.5s",
+          "animationDelay": "-1.3s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:9s;animation-delay:-2.6s;opacity:0.85",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 852.37646484375,
+          "y": 636.2991333007812,
+          "width": 266.5733642578125,
+          "height": 111.94805908203125
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "260px",
+          "height": "109.188px",
+          "filter": "blur(5px)",
+          "opacity": "0.85",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "9s",
+          "animationDelay": "-2.6s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:6s;animation-delay:-3.9000000000000004s;opacity:0.5",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 374.04974365234375,
+          "y": 543.0549926757812,
+          "width": 123.9005126953125,
+          "height": 52.028564453125
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "120px",
+          "height": "50.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.5",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "6s",
+          "animationDelay": "-3.9s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:7.5s;animation-delay:-5.2s;opacity:0.8",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": -513.47607421875,
+          "y": 672.8051147460938,
+          "width": 195.23785400390625,
+          "height": 81.99664306640625
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "190px",
+          "height": "79.7969px",
+          "filter": "blur(5px)",
+          "opacity": "0.8",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "7.5s",
+          "animationDelay": "-5.2s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:9s;animation-delay:-6.5s;opacity:0.65",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 995.691162109375,
+          "y": 609.5906372070312,
+          "width": 174.0462646484375,
+          "height": 73.08984375
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "170px",
+          "height": "71.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.65",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "9s",
+          "animationDelay": "-6.5s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "layers": [
+      {
+        "selector": ".tx-curtain-l",
+        "tag": "DIV",
+        "class": "tx-curtain-l absolute -left-[12%] -top-[10%] h-[130%] w-[62%] will-change-transform",
+        "inline": null,
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -56.46875,
+          "y": -133.760009765625,
+          "width": 261.140625,
+          "height": 1235.52001953125
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "-88px",
+          "left": "-46.7969px",
+          "right": "195px",
+          "width": "241.797px",
+          "height": "1144px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-l",
+          "animationDuration": "3.2s",
+          "animationDelay": "0.15s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:10%;top:0%;width:70%;height:40%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:30%;top:25%;width:75%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:0%;top:45%;width:80%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:35%;top:65%;width:70%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:55%;top:10%;width:50%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:60%;top:45%;width:45%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:15%;top:80%;width:70%;height:30%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-curtain-r",
+        "tag": "DIV",
+        "class": "tx-curtain-r absolute -right-[12%] -top-[10%] h-[130%] w-[62%] will-change-transform",
+        "inline": null,
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 185.328125,
+          "y": -133.760009765625,
+          "width": 261.140625,
+          "height": 1235.52001953125
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "-88px",
+          "left": "195px",
+          "right": "-46.7969px",
+          "width": "241.797px",
+          "height": "1144px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-r",
+          "animationDuration": "3.2s",
+          "animationDelay": "0.15s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:20%;top:0%;width:70%;height:40%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:25%;width:75%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:20%;top:45%;width:80%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:65%;width:70%;height:45%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:10%;width:50%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:-5%;top:45%;width:45%;height:35%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute rounded-full blur-[14px]",
+            "inline": "left:15%;top:80%;width:70%;height:30%;background:radial-gradient(ellipse at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / .9) 58%, oklch(0.96 0.01 200 / 0) 72%)",
+            "background": "radial-gradient(at 50% 45%, oklch(1 0 0) 34%, oklch(0.97 0.01 200 / 0.9) 58%, oklch(0.96 0.01 200 / 0) 72%)"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-curtain-c",
+        "tag": "DIV",
+        "class": "tx-curtain-c absolute inset-0",
+        "inline": "background:radial-gradient(ellipse 70% 60% at 50% 50%, oklch(0.99 0.005 200), oklch(0.97 0.01 200 / .92) 60%, oklch(0.96 0.01 200 / .5))",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 880
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "390px",
+          "height": "880px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "radial-gradient(70% 60%, oklch(0.99 0.005 200), oklch(0.97 0.01 200 / 0.92) 60%, oklch(0.96 0.01 200 / 0.5))",
+          "pointerEvents": "none",
+          "animationName": "tx-curtain-c",
+          "animationDuration": "1.8s",
+          "animationDelay": "0.05s",
+          "animationTimingFunction": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        "children": []
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:56%;width:220px;height:92.39999999999999px;--dur:78s;animation-delay:-10s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -95.5,
+          "y": 492.796875,
+          "width": 220,
+          "height": 92.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "492.797px",
+          "left": "0px",
+          "right": "170px",
+          "width": "220px",
+          "height": "92.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "78s",
+          "animationDelay": "-10s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:6s;animation-delay:0s;opacity:0.75",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:63%;width:150px;height:63px;--dur:62s;animation-delay:-38s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 206.9516143798828,
+          "y": 554.390625,
+          "width": 149.99998474121094,
+          "height": 63
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "554.391px",
+          "left": "0px",
+          "right": "240px",
+          "width": "150px",
+          "height": "63px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "62s",
+          "animationDelay": "-38s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:7.5s;animation-delay:-1.3s;opacity:0.6",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:70%;width:260px;height:109.2px;--dur:95s;animation-delay:-62s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 231.7421112060547,
+          "y": 616,
+          "width": 260,
+          "height": 109.1875
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "616px",
+          "left": "0px",
+          "right": "130px",
+          "width": "260px",
+          "height": "109.188px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "95s",
+          "animationDelay": "-62s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:9s;animation-delay:-2.6s;opacity:0.85",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:60%;width:120px;height:50.4px;--dur:54s;animation-delay:-24s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 101.83333587646484,
+          "y": 528,
+          "width": 120.00000762939453,
+          "height": 50.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "528px",
+          "left": "0px",
+          "right": "270px",
+          "width": "120px",
+          "height": "50.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "54s",
+          "animationDelay": "-24s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:6s;animation-delay:-3.9000000000000004s;opacity:0.5",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:74%;width:190px;height:79.8px;--dur:84s;animation-delay:-5s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": -138.35714721679688,
+          "y": 651.1875,
+          "width": 190,
+          "height": 79.796875
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "651.188px",
+          "left": "0px",
+          "right": "200px",
+          "width": "190px",
+          "height": "79.7969px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "84s",
+          "animationDelay": "-5s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:7.5s;animation-delay:-5.2s;opacity:0.8",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-drift",
+        "tag": "DIV",
+        "class": "tx-cloud-drift absolute left-0",
+        "inline": "top:67%;width:170px;height:71.39999999999999px;--dur:70s;animation-delay:-50s",
+        "parent": "pointer-events-none absolute inset-0",
+        "rect": {
+          "x": 270.21429443359375,
+          "y": 589.59375,
+          "width": 170,
+          "height": 71.390625
+        },
+        "computed": {
+          "position": "absolute",
+          "top": "589.594px",
+          "left": "0px",
+          "right": "220px",
+          "width": "170px",
+          "height": "71.3906px",
+          "filter": "none",
+          "opacity": "1",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-drift",
+          "animationDuration": "70s",
+          "animationDelay": "-50s",
+          "animationTimingFunction": "linear"
+        },
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+            "inline": "--bob:9s;animation-delay:-6.5s;opacity:0.65",
+            "background": "none"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:6s;animation-delay:0s;opacity:0.75",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": -95.5,
+          "y": 492.796875,
+          "width": 220,
+          "height": 92.390625
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "220px",
+          "height": "92.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.75",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "6s",
+          "animationDelay": "0s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:7.5s;animation-delay:-1.3s;opacity:0.6",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 206.19961547851562,
+          "y": 551.568115234375,
+          "width": 151.50399780273438,
+          "height": 63.6317138671875
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "150px",
+          "height": "63px",
+          "filter": "blur(5px)",
+          "opacity": "0.6",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "7.5s",
+          "animationDelay": "-1.3s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:9s;animation-delay:-2.6s;opacity:0.85",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 228.4553985595703,
+          "y": 608.2991333007812,
+          "width": 266.57342529296875,
+          "height": 111.94805908203125
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "260px",
+          "height": "109.188px",
+          "filter": "blur(5px)",
+          "opacity": "0.85",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "9s",
+          "animationDelay": "-2.6s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:6s;animation-delay:-3.9000000000000004s;opacity:0.5",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 99.88308715820312,
+          "y": 519.0549926757812,
+          "width": 123.9005126953125,
+          "height": 52.028564453125
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "120px",
+          "height": "50.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.5",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "6s",
+          "animationDelay": "-3.9s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:7.5s;animation-delay:-5.2s;opacity:0.8",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": -140.97605895996094,
+          "y": 643.1957397460938,
+          "width": 195.23782348632812,
+          "height": 81.99664306640625
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "190px",
+          "height": "79.7969px",
+          "filter": "blur(5px)",
+          "opacity": "0.8",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "7.5s",
+          "animationDelay": "-5.2s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      },
+      {
+        "selector": ".tx-cloud-bob",
+        "tag": "DIV",
+        "class": "tx-cloud-bob relative h-full w-full blur-[5px]",
+        "inline": "--bob:9s;animation-delay:-6.5s;opacity:0.65",
+        "parent": "tx-cloud-drift absolute left-0",
+        "rect": {
+          "x": 268.191162109375,
+          "y": 582.7937622070312,
+          "width": 174.0462646484375,
+          "height": 73.08984375
+        },
+        "computed": {
+          "position": "relative",
+          "top": "0px",
+          "left": "0px",
+          "right": "0px",
+          "width": "170px",
+          "height": "71.3906px",
+          "filter": "blur(5px)",
+          "opacity": "0.65",
+          "backgroundImage": "none",
+          "pointerEvents": "none",
+          "animationName": "tx-cloud-bob",
+          "animationDuration": "9s",
+          "animationDelay": "-6.5s",
+          "animationTimingFunction": "ease-in-out"
+        },
+        "children": [
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-0 left-0 h-[55%] w-full",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[22%] left-[12%] h-[62%] w-[34%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[25%] left-[34%] h-[78%] w-[40%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          },
+          {
+            "tag": "SPAN",
+            "class": "absolute bottom-[18%] left-[60%] h-[55%] w-[30%]",
+            "inline": "background:radial-gradient(closest-side, oklch(1 0 0 / .95), oklch(0.98 0.01 210 / .75) 55%, oklch(0.97 0.01 210 / 0))",
+            "background": "radial-gradient(closest-side, oklch(1 0 0 / 0.95), oklch(0.98 0.01 210 / 0.75) 55%, oklch(0.97 0.01 210 / 0))"
+          }
+        ]
+      }
+    ]
+  }
+]

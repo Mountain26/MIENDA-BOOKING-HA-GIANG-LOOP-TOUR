@@ -1,0 +1,39 @@
+{
+  "base": "http://localhost:3103",
+  "results": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "errors": [],
+      "checks": [
+        "date-validation",
+        "stay-dates",
+        "room-view",
+        "capacity-filter",
+        "reset",
+        "area-filter",
+        "illustrative-area-selector",
+        "gallery",
+        "English",
+        "reduced-motion"
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "errors": [],
+      "checks": [
+        "date-validation",
+        "stay-dates",
+        "room-view",
+        "capacity-filter",
+        "reset",
+        "area-filter",
+        "illustrative-area-selector",
+        "gallery",
+        "English",
+        "reduced-motion"
+      ]
+    }
+  ]
+}

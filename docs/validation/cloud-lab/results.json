@@ -1,0 +1,1889 @@
+{
+  "base": "http://localhost:3103",
+  "captured": "2026-12-11T15:54:24.925Z",
+  "method": "WAAPI currentTime frozen samples; stationary samples use real time at fixed scroll",
+  "records": [
+    {
+      "width": 1440,
+      "errors": [],
+      "failed": [],
+      "samples": [
+        {
+          "time": 0,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 0,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 1,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 1000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, -86.7635, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, 86.7635, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0.421703",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 2000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, -741.421, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, 741.421, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 3.2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 3200,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, -1052.37, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, 1052.37, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 5,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 5000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, -1054.31, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, 1054.31, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        }
+      ],
+      "stationaryA": [
+        {
+          "x": -47.64106750488281,
+          "y": 608.7674560546875,
+          "transform": "matrix(1, 0, 0, 1, -63.6411, 0)",
+          "bob": "matrix(1.0086, 0, 0, 1.0086, 0, -2.21034)"
+        },
+        {
+          "x": 358.3450622558594,
+          "y": 523.928955078125,
+          "transform": "matrix(1, 0, 0, 1, 342.345, 0)",
+          "bob": "matrix(1.00169, 0, 0, 1.00169, 0, -0.435405)"
+        },
+        {
+          "x": 23.13922119140625,
+          "y": 715.725830078125,
+          "transform": "matrix(1, 0, 0, 1, 7.13922, 0)",
+          "bob": "matrix(1.00034, 0, 0, 1.00034, 0, -0.0882497)"
+        },
+        {
+          "x": 528.4253540039062,
+          "y": 643.2138671875,
+          "transform": "matrix(1, 0, 0, 1, 512.425, 0)",
+          "bob": "matrix(1.0277, 0, 0, 1.0277, 0, -7.1235)"
+        }
+      ],
+      "stationaryB": [
+        {
+          "x": -8.7216796875,
+          "y": 610.18359375,
+          "transform": "matrix(1, 0, 0, 1, -24.7217, 0)",
+          "bob": "matrix(1.00404, 0, 0, 1.00404, 0, -1.038)"
+        },
+        {
+          "x": 384.1108703613281,
+          "y": 522.4229125976562,
+          "transform": "matrix(1, 0, 0, 1, 368.111, 0)",
+          "bob": "matrix(1.00671, 0, 0, 1.00671, 0, -1.72486)"
+        },
+        {
+          "x": 63.751953125,
+          "y": 710.0330200195312,
+          "transform": "matrix(1, 0, 0, 1, 47.752, 0)",
+          "bob": "matrix(1.01691, 0, 0, 1.01691, 0, -4.34936)"
+        },
+        {
+          "x": 554.1627807617188,
+          "y": 651.3267211914062,
+          "transform": "matrix(1, 0, 0, 1, 538.163, 0)",
+          "bob": "matrix(1.00226, 0, 0, 1.00226, 0, -0.580785)"
+        }
+      ],
+      "labOverflow": false,
+      "home": {
+        "overflow": false,
+        "cls": 0,
+        "curtain": [
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          }
+        ],
+        "navigation": 10
+      },
+      "reducedMotion": "pass"
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "failed": [],
+      "samples": [
+        {
+          "time": 0,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 0,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 1,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 1000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, -31.111, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, 31.111, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0.421703",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 2000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, -265.853, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, 265.853, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 3.2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 3200,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, -377.352, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, 377.352, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 5,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 5000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, -378.045, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, 378.045, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        }
+      ],
+      "stationaryA": [
+        {
+          "x": -22.323707580566406,
+          "y": 646.069091796875,
+          "transform": "matrix(1, 0, 0, 1, -38.3237, 0)",
+          "bob": "matrix(1.00878, 0, 0, 1.00878, 0, -2.25812)"
+        },
+        {
+          "x": 187.1589813232422,
+          "y": 568.5829467773438,
+          "transform": "matrix(1, 0, 0, 1, 171.159, 0)",
+          "bob": "matrix(1.00176, 0, 0, 1.00176, 0, -0.45245)"
+        },
+        {
+          "x": 25.4451904296875,
+          "y": 743.88916015625,
+          "transform": "matrix(1, 0, 0, 1, 9.44519, 0)",
+          "bob": "matrix(1.00032, 0, 0, 1.00032, 0, -0.081621)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "transform": "none",
+          "bob": "none"
+        }
+      ],
+      "stationaryB": [
+        {
+          "x": -2.6907424926757812,
+          "y": 620.6465454101562,
+          "transform": "matrix(1, 0, 0, 1, -18.6907, 0)",
+          "bob": "matrix(1.00326, 0, 0, 1.00326, 0, -0.838414)"
+        },
+        {
+          "x": 200.37083435058594,
+          "y": 540.41650390625,
+          "transform": "matrix(1, 0, 0, 1, 184.371, 0)",
+          "bob": "matrix(1.0059, 0, 0, 1.0059, 0, -1.51823)"
+        },
+        {
+          "x": 45.259918212890625,
+          "y": 712.2151489257812,
+          "transform": "matrix(1, 0, 0, 1, 29.2599, 0)",
+          "bob": "matrix(1.0159, 0, 0, 1.0159, 0, -4.08798)"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "transform": "none",
+          "bob": "none"
+        }
+      ],
+      "labOverflow": false,
+      "home": {
+        "overflow": false,
+        "cls": 0,
+        "curtain": [
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          }
+        ],
+        "navigation": 10
+      },
+      "reducedMotion": "pass"
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "failed": [],
+      "samples": [
+        {
+          "time": 0,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 0,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 1,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 1000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, -45.3537, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, 45.3537, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0.421703",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 2000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, -387.562, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, 387.562, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 3.2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 3200,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, -550.104, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, 550.104, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 5,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 5000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, -551.115, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, 551.115, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        }
+      ],
+      "stationaryA": [
+        {
+          "x": 92.44668579101562,
+          "y": 568.3018798828125,
+          "transform": "matrix(1, 0, 0, 1, 76.4467, 0)",
+          "bob": "matrix(1.00884, 0, 0, 1.00884, 0, -2.27366)"
+        },
+        {
+          "x": 428.00872802734375,
+          "y": 490.82684326171875,
+          "transform": "matrix(1, 0, 0, 1, 412.009, 0)",
+          "bob": "matrix(1.00178, 0, 0, 1.00178, 0, -0.458034)"
+        },
+        {
+          "x": 192.07379150390625,
+          "y": 666.140625,
+          "transform": "matrix(1, 0, 0, 1, 176.074, 0)",
+          "bob": "matrix(1.00031, 0, 0, 1.00031, 0, -0.0795346)"
+        },
+        {
+          "x": 585.7913208007812,
+          "y": 599.8450927734375,
+          "transform": "matrix(1, 0, 0, 1, 569.791, 0)",
+          "bob": "matrix(1.0279, 0, 0, 1.0279, 0, -7.17431)"
+        }
+      ],
+      "stationaryB": [
+        {
+          "x": 122.87600708007812,
+          "y": 570.1415405273438,
+          "transform": "matrix(1, 0, 0, 1, 106.876, 0)",
+          "bob": "matrix(1.0024, 0, 0, 1.0024, 0, -0.617916)"
+        },
+        {
+          "x": 448.9939270019531,
+          "y": 489.93170166015625,
+          "transform": "matrix(1, 0, 0, 1, 432.994, 0)",
+          "bob": "matrix(1.00496, 0, 0, 1.00496, 0, -1.27594)"
+        },
+        {
+          "x": 221.50599670410156,
+          "y": 661.798828125,
+          "transform": "matrix(1, 0, 0, 1, 205.506, 0)",
+          "bob": "matrix(1.01463, 0, 0, 1.01463, 0, -3.7615)"
+        },
+        {
+          "x": 605.4779052734375,
+          "y": 606.8875732421875,
+          "transform": "matrix(1, 0, 0, 1, 589.478, 0)",
+          "bob": "matrix(1.00362, 0, 0, 1.00362, 0, -0.930848)"
+        }
+      ],
+      "labOverflow": false,
+      "home": {
+        "overflow": false,
+        "cls": 0,
+        "curtain": [
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          }
+        ],
+        "navigation": 10
+      },
+      "reducedMotion": "pass"
+    },
+    {
+      "width": 1920,
+      "errors": [],
+      "failed": [],
+      "samples": [
+        {
+          "time": 0,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 0,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 0,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08, 0, 0, 1.08, 0, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 1,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 1000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 1000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, -116.341, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "1",
+              "visibility": "visible",
+              "transform": "matrix(1.08988, 0, 0, 1.08988, 116.341, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0.421703",
+              "visibility": "visible",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 2000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 2000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, -994.173, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.940389",
+              "visibility": "visible",
+              "transform": "matrix(1.16439, 0, 0, 1.16439, 994.173, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 3.2,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 3200,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 3200,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, -1411.13, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0.00636803",
+              "visibility": "visible",
+              "transform": "matrix(1.19978, 0, 0, 1.19978, 1411.13, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        },
+        {
+          "time": 5,
+          "animations": [
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_valley-crossing",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_cloud-breath",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-west",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_open-east",
+              "time": 5000,
+              "state": "paused"
+            },
+            {
+              "name": "u0hCaq_clear-valley",
+              "time": 5000,
+              "state": "paused"
+            }
+          ],
+          "curtain": [
+            {
+              "layer": "west",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, -1413.72, 0)"
+            },
+            {
+              "layer": "east",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "matrix(1.2, 0, 0, 1.2, 1413.72, 0)"
+            },
+            {
+              "layer": "center",
+              "opacity": "0",
+              "visibility": "hidden",
+              "transform": "none"
+            }
+          ]
+        }
+      ],
+      "stationaryA": [
+        {
+          "x": -1.263946533203125,
+          "y": 608.6460571289062,
+          "transform": "matrix(1, 0, 0, 1, -17.2639, 0)",
+          "bob": "matrix(1.00884, 0, 0, 1.00884, 0, -2.27357)"
+        },
+        {
+          "x": 501.8084716796875,
+          "y": 523.8955078125,
+          "transform": "matrix(1, 0, 0, 1, 485.808, 0)",
+          "bob": "matrix(1.00178, 0, 0, 1.00178, 0, -0.458004)"
+        },
+        {
+          "x": 106.83636474609375,
+          "y": 715.7350463867188,
+          "transform": "matrix(1, 0, 0, 1, 90.8364, 0)",
+          "bob": "matrix(1.00031, 0, 0, 1.00031, 0, -0.0795458)"
+        },
+        {
+          "x": 718.624755859375,
+          "y": 642.9993896484375,
+          "transform": "matrix(1, 0, 0, 1, 702.625, 0)",
+          "bob": "matrix(1.0279, 0, 0, 1.0279, 0, -7.17424)"
+        }
+      ],
+      "stationaryB": [
+        {
+          "x": 43.464447021484375,
+          "y": 610.6576538085938,
+          "transform": "matrix(1, 0, 0, 1, 27.4644, 0)",
+          "bob": "matrix(1.00247, 0, 0, 1.00247, 0, -0.635161)"
+        },
+        {
+          "x": 531.68310546875,
+          "y": 522.9044189453125,
+          "transform": "matrix(1, 0, 0, 1, 515.683, 0)",
+          "bob": "matrix(1.00504, 0, 0, 1.00504, 0, -1.29557)"
+        },
+        {
+          "x": 152.33291625976562,
+          "y": 710.665771484375,
+          "transform": "matrix(1, 0, 0, 1, 136.333, 0)",
+          "bob": "matrix(1.01473, 0, 0, 1.01473, 0, -3.78884)"
+        },
+        {
+          "x": 747.9263305664062,
+          "y": 650.8961181640625,
+          "transform": "matrix(1, 0, 0, 1, 731.926, 0)",
+          "bob": "matrix(1.00355, 0, 0, 1.00355, 0, -0.912526)"
+        }
+      ],
+      "labOverflow": false,
+      "home": {
+        "overflow": false,
+        "cls": 0,
+        "curtain": [
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          },
+          {
+            "opacity": "0",
+            "visibility": "hidden",
+            "pointerEvents": "none"
+          }
+        ],
+        "navigation": 10
+      },
+      "reducedMotion": "pass"
+    }
+  ]
+}

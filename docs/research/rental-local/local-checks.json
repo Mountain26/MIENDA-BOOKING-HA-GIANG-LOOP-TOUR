@@ -1,0 +1,19 @@
+{
+  "base": "http://localhost:3102",
+  "records": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "runningReducedAnimations": 0,
+      "errors": [],
+      "link": "/en/motorbike-rentals/honda-xr?start=2026-12-14&end=2026-12-16&quantity=2&pickup=demo-hotel"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "runningReducedAnimations": 0,
+      "errors": [],
+      "link": "/en/motorbike-rentals/honda-xr?start=2026-12-14&end=2026-12-16&quantity=2&pickup=demo-hotel"
+    }
+  ]
+}

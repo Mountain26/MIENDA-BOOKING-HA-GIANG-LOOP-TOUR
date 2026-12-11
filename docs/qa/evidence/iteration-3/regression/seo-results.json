@@ -1,0 +1,83 @@
+{
+  "base": "http://localhost:3101",
+  "pages": [
+    {
+      "url": "/",
+      "title": "Hành trình Hà Giang theo cách của bạn | MIENDA",
+      "canonical": "https://bookinghagiangloop.com",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "https://bookinghagiangloop.com"
+        },
+        {
+          "lang": "en",
+          "href": "https://bookinghagiangloop.com/en"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "https://bookinghagiangloop.com/opengraph-image",
+      "structured": []
+    },
+    {
+      "url": "/en",
+      "title": "Your journey through Ha Giang | MIENDA",
+      "canonical": "https://bookinghagiangloop.com/en",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "https://bookinghagiangloop.com"
+        },
+        {
+          "lang": "en",
+          "href": "https://bookinghagiangloop.com/en"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "https://bookinghagiangloop.com/opengraph-image",
+      "structured": []
+    },
+    {
+      "url": "/tours/loop-3-ngay",
+      "title": "Hà Giang Loop · 3 ngày 2 đêm | MIENDA",
+      "canonical": "https://bookinghagiangloop.com/tours/loop-3-ngay",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "https://bookinghagiangloop.com/tours/loop-3-ngay"
+        },
+        {
+          "lang": "en",
+          "href": "https://bookinghagiangloop.com/en/tours/loop-3-ngay"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "https://bookinghagiangloop.com/opengraph-image",
+      "structured": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/en/travel-guide/lich-trinh-3-ngay",
+      "title": "Three days along the Ha Giang Loop | MIENDA",
+      "canonical": "https://bookinghagiangloop.com/en/travel-guide/lich-trinh-3-ngay",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "https://bookinghagiangloop.com/travel-guide/lich-trinh-3-ngay"
+        },
+        {
+          "lang": "en",
+          "href": "https://bookinghagiangloop.com/en/travel-guide/lich-trinh-3-ngay"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "https://bookinghagiangloop.com/opengraph-image",
+      "structured": [
+        "Article"
+      ]
+    }
+  ],
+  "passed": true,
+  "ogStatus": 200
+}

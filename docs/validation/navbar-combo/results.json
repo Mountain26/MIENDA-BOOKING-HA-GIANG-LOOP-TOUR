@@ -1,0 +1,150 @@
+{
+  "base": "http://localhost:3103",
+  "date": "2026-12-11T16:15:03.593Z",
+  "results": [
+    {
+      "width": 360,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 1100,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    },
+    {
+      "width": 1920,
+      "errors": [],
+      "failed": [],
+      "header": {
+        "height": 70,
+        "background": "rgba(248, 252, 250, 0.99)"
+      },
+      "journeyLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)",
+        "iteration": 1
+      },
+      "overflow": false,
+      "comboOverflow": false,
+      "comboLoop": {
+        "duration": 24000,
+        "infinite": true,
+        "first": "matrix(1, 0, 0, 1, 0, 0)",
+        "next": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    }
+  ]
+}

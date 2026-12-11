@@ -1,0 +1,135 @@
+{
+  "scope": "Booking Ha Giang Loop local demo; no reference-site graphics or media are shipped as product assets.",
+  "assets": [
+    {
+      "file": "panorama.jpg",
+      "title": "Ha Giang panorama bis",
+      "author": "Velvet",
+      "source": "https://commons.wikimedia.org/wiki/File:Ha_Giang_panorama_bis.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ha_Giang_panorama_bis.jpg/1920px-Ha_Giang_panorama_bis.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "usage": "Local Wikimedia 1920px derivative; browser cover crop and separate CSS overlays. Image remains CC BY-SA 4.0; no endorsement implied."
+    },
+    {
+      "file": "ha-giang.jpg",
+      "title": "Ha Giang, Vietnam",
+      "author": "Quangpraha",
+      "source": "https://commons.wikimedia.org/wiki/File:Ha_Giang,_Vietnam.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ha_Giang%2C_Vietnam.jpg/1920px-Ha_Giang%2C_Vietnam.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "Local Wikimedia 1920px derivative; browser cover crop."
+    },
+    {
+      "file": "bus.svg",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored SVG; no reference-site artwork reused."
+    },
+    {
+      "file": "homestay.svg",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored SVG; no reference-site artwork reused."
+    },
+    {
+      "file": "motorbike.svg",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored SVG; no reference-site artwork reused."
+    },
+    {
+      "file": "journey.svg",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored SVG; no reference-site artwork reused."
+    },
+    {
+      "file": "src/components/sites/hagiang/MountainScene.tsx",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Original layered limestone, road, lodge, bus and passenger SVG/DOM scene; no external graphic assets."
+    },
+    {
+      "file": "src/app/icon.svg; Hero.tsx topographic lines and clouds; primitives.tsx brand; travel/ServiceLandscape.tsx",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored vector shapes."
+    },
+    {
+      "file": "transfer.svg",
+      "author": "Original artwork created for this project",
+      "license": "MIT",
+      "source": "Hand-authored SVG private-transfer minivan in mountain landscape."
+    },
+    {
+      "file": "Next.js locally hosted Be Vietnam Pro font subsets",
+      "license": "SIL Open Font License 1.1",
+      "notice": "/sites/hagiang/licenses/BeVietnamPro-OFL.txt",
+      "source": "https://github.com/google/fonts/tree/main/ofl/bevietnampro"
+    },
+    {
+      "file": "Next.js locally hosted Lora italic font subsets",
+      "license": "SIL Open Font License 1.1",
+      "notice": "/sites/hagiang/licenses/Lora-OFL.txt",
+      "source": "https://github.com/google/fonts/tree/main/ofl/lora"
+    },
+    {
+      "file": "generated/stay-preview.webp",
+      "title": "Homestay exterior / combo cover",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/room-preview.webp",
+      "title": "Room gallery / second stay / combo cover",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/cabin-preview.webp",
+      "title": "Cabin coach listing and detail",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/limousine-preview.webp",
+      "title": "Daytime minibus listing and detail",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/motorcycle-preview.webp",
+      "title": "Semi-automatic bike listing and detail",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/trail-bike-preview.webp",
+      "title": "Manual trail bike listing and detail",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
+    },
+    {
+      "file": "generated/easy-rider-preview.webp",
+      "title": "Easy Rider service and gallery",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo illustration; not an actual guide/operator or service photo. Replace with approved real media."
+    },
+    {
+      "file": "generated/private-transfer-preview.webp",
+      "title": "Private transfer service and gallery",
+      "author": "AI-generated for this project at user request",
+      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
+      "usage": "Temporary fictional demo vehicle; not an actual fleet or service photo. Replace with approved real media."
+    }
+  ]
+}

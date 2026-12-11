@@ -1,0 +1,128 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "base": "http://localhost:3101",
+    "states": [
+      {
+        "label": "hero-entry",
+        "file": "1440-hero-entry.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:28.142Z"
+      },
+      {
+        "label": "hero-early",
+        "file": "1440-hero-early.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:29.096Z"
+      },
+      {
+        "label": "hero-settled",
+        "file": "1440-hero-settled.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:32.144Z"
+      },
+      {
+        "label": "booking",
+        "file": "1440-booking.png",
+        "scrollY": 564,
+        "at": "2026-12-11T14:02:33.125Z"
+      },
+      {
+        "label": "journey-entry",
+        "file": "1440-journey-entry.png",
+        "scrollY": 1352,
+        "at": "2026-12-11T14:02:34.033Z"
+      },
+      {
+        "label": "journey-arrival",
+        "file": "1440-journey-arrival.png",
+        "scrollY": 1352,
+        "at": "2026-12-11T14:02:37.411Z"
+      },
+      {
+        "label": "journey-stop",
+        "file": "1440-journey-stop.png",
+        "scrollY": 1352,
+        "at": "2026-12-11T14:02:42.481Z"
+      },
+      {
+        "label": "journey-departure",
+        "file": "1440-journey-departure.png",
+        "scrollY": 1352,
+        "at": "2026-12-11T14:02:52.063Z"
+      }
+    ],
+    "scene": {
+      "active": "true",
+      "phase": null,
+      "height": 864.4375
+    },
+    "overflow": false
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "base": "http://localhost:3101",
+    "states": [
+      {
+        "label": "hero-entry",
+        "file": "390-hero-entry.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:52.555Z"
+      },
+      {
+        "label": "hero-early",
+        "file": "390-hero-early.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:53.337Z"
+      },
+      {
+        "label": "hero-settled",
+        "file": "390-hero-settled.png",
+        "scrollY": 0,
+        "at": "2026-12-11T14:02:56.220Z"
+      },
+      {
+        "label": "booking",
+        "file": "390-booking.png",
+        "scrollY": 472,
+        "at": "2026-12-11T14:02:56.874Z"
+      },
+      {
+        "label": "journey-entry",
+        "file": "390-journey-entry.png",
+        "scrollY": 1690,
+        "at": "2026-12-11T14:02:57.987Z"
+      },
+      {
+        "label": "journey-arrival",
+        "file": "390-journey-arrival.png",
+        "scrollY": 1690,
+        "at": "2026-12-11T14:03:01.328Z"
+      },
+      {
+        "label": "journey-stop",
+        "file": "390-journey-stop.png",
+        "scrollY": 1690,
+        "at": "2026-12-11T14:03:06.369Z"
+      },
+      {
+        "label": "journey-departure",
+        "file": "390-journey-departure.png",
+        "scrollY": 1690,
+        "at": "2026-12-11T14:03:15.909Z"
+      }
+    ],
+    "scene": {
+      "active": "true",
+      "phase": null,
+      "height": 882.671875
+    },
+    "overflow": false
+  }
+]

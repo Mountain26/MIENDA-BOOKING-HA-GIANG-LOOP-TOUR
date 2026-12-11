@@ -1,0 +1,376 @@
+.curtains,
+.ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: clip;
+}
+.curtains {
+  z-index: 4;
+}
+.ambient {
+  z-index: 2;
+  container-type: inline-size;
+}
+/* A persistent, irregular bank joins the photograph to the paper surface.
+   It stays independent of the entrance so the lower frame never opens flat. */
+.edge {
+  position: absolute;
+  z-index: 4;
+  inset: auto -5% -44px;
+  height: clamp(110px, 18%, 165px);
+  opacity: 0.62;
+  pointer-events: none;
+}
+.edge::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(
+    0deg,
+    #e5f1f9 10%,
+    #edf7ffb8 42%,
+    #d5eaf53d 72%,
+    transparent
+  );
+}
+.edgeLobes {
+  position: absolute;
+  inset: 0;
+  filter: blur(15px);
+}
+.edge i {
+  position: absolute;
+  bottom: -8%;
+  width: 26%;
+  height: 108%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 50% 68%,
+    #ffffff 26%,
+    #f0f8ffd6 50%,
+    #d6eaf67a 67%,
+    #d6eaf600 83%
+  );
+}
+.edge i:nth-child(1) {
+  left: -7%;
+  height: 120%;
+  width: 27%;
+}
+.edge i:nth-child(2) {
+  left: 6%;
+  height: 106%;
+  width: 24%;
+}
+.edge i:nth-child(3) {
+  left: 18%;
+  height: 100%;
+  width: 26%;
+}
+.edge i:nth-child(4) {
+  left: 32%;
+  height: 110%;
+  width: 24%;
+}
+.edge i:nth-child(5) {
+  left: 43%;
+  height: 102%;
+  width: 25%;
+}
+.edge i:nth-child(6) {
+  left: 55%;
+  height: 112%;
+  width: 26%;
+}
+.edge i:nth-child(7) {
+  left: 69%;
+  height: 104%;
+  width: 24%;
+}
+.edge i:nth-child(8) {
+  left: 77%;
+  height: 114%;
+  width: 25%;
+}
+.edge i:nth-child(9) {
+  left: 88%;
+  height: 122%;
+  width: 26%;
+}
+@media (max-width: 650px) {
+  .edge {
+    height: 110px;
+    bottom: -38px;
+  }
+  .edgeLobes {
+    filter: blur(9px);
+  }
+  .edge i:nth-child(1),
+  .edge i:nth-child(9) {
+    height: 110%;
+  }
+}
+.bank {
+  position: absolute;
+  top: -15%;
+  width: 82%;
+  height: 138%;
+  animation: open-west 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.west {
+  left: -24%;
+}
+.east {
+  right: -24%;
+  animation-name: open-east;
+}
+.bank i {
+  position: absolute;
+  width: 92%;
+  height: 48%;
+  border-radius: 50%;
+  filter: blur(10px);
+  background: radial-gradient(
+    ellipse,
+    #ffffff 28%,
+    #eef7fff5 49%,
+    #cfe5f19c 64%,
+    #cfe5f100 78%
+  );
+}
+.bank i:nth-child(1) {
+  left: -5%;
+  top: -7%;
+}
+.bank i:nth-child(2) {
+  left: 21%;
+  top: 14%;
+  height: 56%;
+}
+.bank i:nth-child(3) {
+  left: -10%;
+  top: 36%;
+}
+.bank i:nth-child(4) {
+  left: 17%;
+  top: 57%;
+}
+.bank i:nth-child(5) {
+  left: -12%;
+  top: 76%;
+}
+.bank i:nth-child(6) {
+  left: 66%;
+  top: -2%;
+  width: 44%;
+  height: 29%;
+  rotate: -12deg;
+}
+.bank i:nth-child(7) {
+  left: 78%;
+  top: 18%;
+  width: 28%;
+  height: 22%;
+  rotate: 14deg;
+}
+.bank i:nth-child(8) {
+  left: 65%;
+  top: 38%;
+  width: 43%;
+  height: 25%;
+  rotate: -18deg;
+}
+.bank i:nth-child(9) {
+  left: 79%;
+  top: 58%;
+  width: 32%;
+  height: 24%;
+  rotate: 12deg;
+}
+.bank i:nth-child(10) {
+  left: 62%;
+  top: 77%;
+  width: 46%;
+  height: 26%;
+  rotate: -10deg;
+}
+.bank i:nth-child(11) {
+  left: 40%;
+  top: -13%;
+  width: 63%;
+  height: 25%;
+  rotate: 9deg;
+}
+.bank i:nth-child(12) {
+  left: 35%;
+  top: 95%;
+  width: 72%;
+  height: 22%;
+  rotate: -8deg;
+}
+.east i {
+  margin-left: -12%;
+}
+.veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 48% 42%,
+    #f5fbff,
+    #e3f0fae8 58%,
+    #cde1ed80
+  );
+  animation: clear-valley 1.8s 0.05s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.drift {
+  position: absolute;
+  left: 0;
+  aspect-ratio: 3.5;
+  animation: valley-crossing var(--crossing) var(--phase) linear infinite;
+}
+.bob {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: blur(4px);
+  animation: cloud-breath var(--breath) var(--breath-phase) ease-in-out infinite;
+}
+.bob i {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse,
+    #fffffff2 12%,
+    #edf7ffbd 44%,
+    #c8e2f04d 65%,
+    #c8e2f000 79%
+  );
+}
+.bob i:nth-child(1) {
+  inset: 27% -4% -14%;
+}
+.bob i:nth-child(2) {
+  left: 8%;
+  top: 13%;
+  width: 41%;
+  height: 77%;
+}
+.bob i:nth-child(3) {
+  left: 29%;
+  top: -16%;
+  width: 44%;
+  height: 112%;
+}
+.bob i:nth-child(4) {
+  left: 59%;
+  top: 19%;
+  width: 35%;
+  height: 75%;
+}
+.bob i:nth-child(5) {
+  left: 43%;
+  top: 36%;
+  width: 61%;
+  height: 69%;
+}
+.ambient[data-paused="true"] .drift,
+.ambient[data-paused="true"] .bob,
+:global([data-active="false"]) .drift,
+:global([data-active="false"]) .bob {
+  animation-play-state: paused;
+}
+@keyframes open-west {
+  0% {
+    transform: translateX(0) scale(1.08);
+    opacity: 1;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes open-east {
+  0% {
+    transform: translateX(0) scale(1.08);
+    opacity: 1;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes clear-valley {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* Container units make the same component work in full heroes and split lab panes.
+   Both endpoints clear the frame, so the infinite-loop reset is invisible. */
+@keyframes valley-crossing {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(calc(100cqw + 10%));
+  }
+}
+@keyframes cloud-breath {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-9px) scale(1.035);
+  }
+}
+@media (max-width: 650px) {
+  .bank {
+    width: 110%;
+  }
+  .west {
+    left: -42%;
+  }
+  .east {
+    right: -42%;
+  }
+  .bank i {
+    filter: blur(7px);
+  }
+  .bob {
+    filter: none;
+  }
+  .drift:nth-child(4) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .curtains {
+    display: none;
+  }
+  .drift,
+  .bob {
+    animation: none;
+  }
+  .drift:nth-child(1) {
+    left: 5%;
+  }
+  .drift:nth-child(2) {
+    left: 65%;
+  }
+  .drift:nth-child(3) {
+    left: 30%;
+  }
+  .drift:nth-child(4) {
+    left: 80%;
+  }
+}

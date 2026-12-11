@@ -1,0 +1,81 @@
+{
+  "base": "http://localhost:3101",
+  "recordedAt": "2026-12-11T01:55:03.529Z",
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "overflow": false,
+      "cls": 0,
+      "heroFont": "\"Be Vietnam Pro\", \"Be Vietnam Pro Fallback\", Arial, sans-serif"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "cls": 0,
+      "heroFont": "\"Be Vietnam Pro\", \"Be Vietnam Pro Fallback\", Arial, sans-serif"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "cls": 0,
+      "heroFont": "\"Be Vietnam Pro\", \"Be Vietnam Pro Fallback\", Arial, sans-serif"
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "cls": 0,
+      "heroFont": "\"Be Vietnam Pro\", \"Be Vietnam Pro Fallback\", Arial, sans-serif"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "cls": 0,
+      "heroFont": "\"Be Vietnam Pro\", \"Be Vietnam Pro Fallback\", Arial, sans-serif"
+    }
+  ],
+  "interactions": [
+    "Mobile menu category selection, Escape and focus return",
+    "Tablist Home/End keyboard navigation",
+    "All six booking modes: required dates, end dates, origin/location filtering and local results",
+    "Empty state for unsupported bus origin",
+    "Featured category filters",
+    "Mock booking: stay room/night calculation and non-transactional confirmation",
+    "Guide preview and modal focus return",
+    "Native FAQ pointer/keyboard disclosure",
+    "Mock journey direction updates semantic route stops"
+  ],
+  "errors": [],
+  "failedAssets": [],
+  "externalRequests": [],
+  "accessibility": [
+    {
+      "viewport": 1440,
+      "violations": [],
+      "passes": 48,
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "motion": {
+    "parallax": {
+      "before": "100.00px",
+      "after": "190.00px"
+    },
+    "vehicle": {
+      "before": "matrix(1, 0, 0, 1, 670, 0)",
+      "after": "matrix(1, 0, 0, 1, 716.077, 0)"
+    },
+    "offscreenPaused": true,
+    "reducedMotion": {
+      "runningAnimations": 0,
+      "heroVisible": true
+    }
+  }
+}

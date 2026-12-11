@@ -1,0 +1,80 @@
+[
+  {
+    "width": 1440,
+    "locale": "vi",
+    "overflow": false,
+    "h1": "Hà Giang.\nĐi để thương,\nở để nhớ.",
+    "lang": "vi",
+    "brand": "Booking Ha Giang Loop.HÀ GIANG, VIỆT NAM",
+    "heroHeight": 770,
+    "widgetTop": 664,
+    "bookingOpacity": "1",
+    "navItems": [
+      "Ha Giang Loop",
+      "Vé xe",
+      "Homestay",
+      "Combos",
+      "Cẩm nang"
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "locale": "en",
+    "overflow": false,
+    "h1": "Hà Giang.\nGo for the views,\nstay for the feeling.",
+    "lang": "en",
+    "brand": "Booking Ha Giang Loop.HA GIANG, VIETNAM",
+    "heroHeight": 770,
+    "widgetTop": 664,
+    "bookingOpacity": "1",
+    "navItems": [
+      "Loop tours",
+      "Bus tickets",
+      "Homestays",
+      "Combos",
+      "Travel guide"
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "locale": "vi",
+    "overflow": false,
+    "h1": "Hà Giang.\nĐi để thương,\nở để nhớ.",
+    "lang": "vi",
+    "brand": "Booking Ha Giang Loop.HÀ GIANG, VIỆT NAM",
+    "heroHeight": 650,
+    "widgetTop": 572,
+    "bookingOpacity": "1",
+    "navItems": [
+      "Ha Giang Loop",
+      "Vé xe",
+      "Homestay",
+      "Combos",
+      "Cẩm nang"
+    ],
+    "menuFocusReturned": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "locale": "en",
+    "overflow": false,
+    "h1": "Hà Giang.\nGo for the views,\nstay for the feeling.",
+    "lang": "en",
+    "brand": "Booking Ha Giang Loop.HA GIANG, VIETNAM",
+    "heroHeight": 650,
+    "widgetTop": 572,
+    "bookingOpacity": "1",
+    "navItems": [
+      "Loop tours",
+      "Bus tickets",
+      "Homestays",
+      "Combos",
+      "Travel guide"
+    ],
+    "menuFocusReturned": true,
+    "errors": []
+  }
+]

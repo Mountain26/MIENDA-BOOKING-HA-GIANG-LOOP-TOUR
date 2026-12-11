@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "label": "Homepage, reduced motion",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passes": 48
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "label": "Open service preview",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 24
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "Homepage, reduced motion",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ],
+      "passes": 49
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "Open mobile navigation",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 16
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "Open service preview",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    }
+  ],
+  "checkedFinalBuild": true
+}

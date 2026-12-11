@@ -1,0 +1,196 @@
+.canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: hidden;
+}
+.stage {
+  transform: translateY(0);
+}
+.vehicle {
+  animation: mist-arrive 24s cubic-bezier(0.3, 0, 0.2, 1) infinite both;
+}
+@keyframes mist-arrive {
+  0%,
+  3% {
+    transform: translateX(-1300px);
+  }
+  20%,
+  65% {
+    transform: translateX(0);
+  }
+  88%,
+  100% {
+    transform: translateX(1050px);
+  }
+}
+.guest {
+  opacity: 0;
+  animation: mist-walk 24s ease-in-out infinite both;
+}
+@keyframes mist-walk {
+  0%,
+  28% {
+    opacity: 0;
+    transform: translate(0, -4px);
+  }
+  32% {
+    opacity: 1;
+    transform: none;
+  }
+  52%,
+  58% {
+    opacity: 1;
+    transform: translate(110px, -10px);
+  }
+  68%,
+  100% {
+    opacity: 0;
+    transform: translate(128px, -16px);
+  }
+}
+.boarder {
+  opacity: 1;
+  animation: boarder 24s ease-in-out infinite both;
+}
+@keyframes boarder {
+  0%,
+  26% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-92px);
+  }
+  58%,
+  100% {
+    opacity: 0;
+    transform: translateX(-108px);
+  }
+}
+.moonGlow {
+  animation: moon-breathe 7s ease-in-out infinite alternate;
+}
+@keyframes moon-breathe {
+  from {
+    opacity: 0.62;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.firefly {
+  opacity: 0.35;
+  animation: firefly-twinkle 4.5s ease-in-out infinite;
+}
+@keyframes firefly-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.fireflyHalo {
+  opacity: 0.3;
+  filter: blur(2px);
+  animation: firefly-halo 3.6s ease-in-out infinite;
+}
+@keyframes firefly-halo {
+  0%,
+  100% {
+    opacity: 0.18;
+  }
+  50% {
+    opacity: 0.48;
+  }
+}
+.fireflyRise {
+  animation: firefly-rise 11s ease-in-out infinite;
+}
+@keyframes firefly-rise {
+  0% {
+    transform: translate(0, 70px) scale(0.6);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  65% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(22px, -300px) scale(1.1);
+    opacity: 0;
+  }
+}
+.bird {
+  animation: bird-fly 18s ease-in-out infinite alternate;
+}
+@keyframes bird-fly {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(110px, -26px);
+  }
+}
+.bird path {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bird-flap 0.65s ease-in-out infinite alternate;
+}
+@keyframes bird-flap {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0.42);
+  }
+}
+.flag {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: flag-wave 1.2s ease-in-out infinite alternate;
+}
+@keyframes flag-wave {
+  from {
+    transform: skewY(-4deg) scaleX(1);
+  }
+  to {
+    transform: skewY(3deg) scaleX(0.94);
+  }
+}
+@media (max-width: 600px) {
+  .stage {
+    transform: translateY(-80px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .canvas * {
+    animation: none !important;
+  }
+  .vehicle {
+    transform: none !important;
+  }
+  .guest,
+  .boarder {
+    opacity: 1;
+    transform: none !important;
+  }
+  .firefly {
+    opacity: 0.85;
+  }
+  .fireflyHalo {
+    opacity: 0.3;
+  }
+  .fireflyRise {
+    opacity: 1;
+    transform: none !important;
+  }
+  .moonGlow {
+    opacity: 1;
+  }
+}

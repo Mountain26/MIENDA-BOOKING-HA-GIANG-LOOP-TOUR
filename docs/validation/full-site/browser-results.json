@@ -1,0 +1,660 @@
+{
+  "base": "http://localhost:3101",
+  "recordedAt": "2026-12-11T14:53:47.922Z",
+  "pages": [
+    {
+      "url": "/",
+      "width": 1440,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 1440,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/tours",
+      "width": 1440,
+      "title": "Tour Hà Giang Loop | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/bus-tickets",
+      "width": 1440,
+      "title": "Vé xe Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/homestays",
+      "width": 1440,
+      "title": "Homestay & nơi ở | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/motorbike-rentals",
+      "width": 1440,
+      "title": "Thuê xe máy | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/easy-riders",
+      "width": 1440,
+      "title": "Easy Rider · Lái xe bản địa | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/transfers",
+      "width": 1440,
+      "title": "Xe riêng & đưa đón | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/combos",
+      "width": 1440,
+      "title": "Combo hành trình | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 1440,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 1440,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals",
+      "width": 1440,
+      "title": "Motorbike rentals | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 1440,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 1440,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/booking-lookup?ref=DEMO-187AFE065E25",
+      "width": 1440,
+      "title": "Look up a demo request | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 1440,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/bus-tickets/cabin-ha-noi",
+      "width": 1440,
+      "title": "Hanoi → Ha Giang · Overnight cabin | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/homestays/nep-nui-house",
+      "width": 1440,
+      "title": "Nep Nui House · Dong Van | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals/honda-wave",
+      "width": 1440,
+      "title": "Honda Wave · Semi-automatic | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/easy-riders/rider-one-day",
+      "width": 1440,
+      "title": "A day with a local rider | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/transfers/dua-don-noi-bai",
+      "width": 1440,
+      "title": "Noi Bai ↔ Ha Giang · Private car | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/combos/combo-cham-ha-giang",
+      "width": 1440,
+      "title": "Meet Ha Giang · Bus + Loop + Stay | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/homestays/nep-nui-house",
+      "width": 1440,
+      "title": "Nep Nui House · Dong Van | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/travel-guide",
+      "width": 1440,
+      "title": "Cẩm nang Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/travel-guide/lich-trinh-3-ngay",
+      "width": 1440,
+      "title": "Ba ngày trên cung đường Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/about",
+      "width": 1440,
+      "title": "Những hành trình bắt đầu từ Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/contact",
+      "width": 1440,
+      "title": "Cùng lên kế hoạch chuyến đi | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/faq",
+      "width": 1440,
+      "title": "Trước khi bạn lên đường | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/privacy",
+      "width": 1440,
+      "title": "Quyền riêng tư trong bản demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/terms",
+      "width": 1440,
+      "title": "Điều khoản sử dụng bản demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/booking-policy",
+      "width": 1440,
+      "title": "Yêu cầu trước. Xác nhận sau. | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/booking-lookup",
+      "width": 1440,
+      "title": "Tra cứu yêu cầu demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/contact",
+      "width": 1440,
+      "title": "Let’s plan your journey | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/faq",
+      "width": 1440,
+      "title": "Before you set off | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/travel-guide",
+      "width": 1440,
+      "title": "Ha Giang travel guide | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 1440,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 390,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 390,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/tours",
+      "width": 390,
+      "title": "Tour Hà Giang Loop | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/bus-tickets",
+      "width": 390,
+      "title": "Vé xe Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/homestays",
+      "width": 390,
+      "title": "Homestay & nơi ở | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/motorbike-rentals",
+      "width": 390,
+      "title": "Thuê xe máy | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/easy-riders",
+      "width": 390,
+      "title": "Easy Rider · Lái xe bản địa | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/transfers",
+      "width": 390,
+      "title": "Xe riêng & đưa đón | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/combos",
+      "width": 390,
+      "title": "Combo hành trình | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 390,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 390,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals",
+      "width": 390,
+      "title": "Motorbike rentals | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 390,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 390,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/booking-lookup?ref=DEMO-3C58EAB53954",
+      "width": 390,
+      "title": "Look up a demo request | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 390,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/bus-tickets/cabin-ha-noi",
+      "width": 390,
+      "title": "Hanoi → Ha Giang · Overnight cabin | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/homestays/nep-nui-house",
+      "width": 390,
+      "title": "Nep Nui House · Dong Van | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals/honda-wave",
+      "width": 390,
+      "title": "Honda Wave · Semi-automatic | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/easy-riders/rider-one-day",
+      "width": 390,
+      "title": "A day with a local rider | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/transfers/dua-don-noi-bai",
+      "width": 390,
+      "title": "Noi Bai ↔ Ha Giang · Private car | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/combos/combo-cham-ha-giang",
+      "width": 390,
+      "title": "Meet Ha Giang · Bus + Loop + Stay | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/homestays/nep-nui-house",
+      "width": 390,
+      "title": "Nep Nui House · Dong Van | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/travel-guide",
+      "width": 390,
+      "title": "Cẩm nang Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/travel-guide/lich-trinh-3-ngay",
+      "width": 390,
+      "title": "Ba ngày trên cung đường Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/about",
+      "width": 390,
+      "title": "Những hành trình bắt đầu từ Hà Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/contact",
+      "width": 390,
+      "title": "Cùng lên kế hoạch chuyến đi | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/faq",
+      "width": 390,
+      "title": "Trước khi bạn lên đường | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/privacy",
+      "width": 390,
+      "title": "Quyền riêng tư trong bản demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/terms",
+      "width": 390,
+      "title": "Điều khoản sử dụng bản demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/booking-policy",
+      "width": 390,
+      "title": "Yêu cầu trước. Xác nhận sau. | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/booking-lookup",
+      "width": 390,
+      "title": "Tra cứu yêu cầu demo | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/contact",
+      "width": 390,
+      "title": "Let’s plan your journey | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/faq",
+      "width": 390,
+      "title": "Before you set off | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/travel-guide",
+      "width": 390,
+      "title": "Ha Giang travel guide | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 390,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 768,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 768,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/tours",
+      "width": 768,
+      "title": "Tour Hà Giang Loop | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/combos",
+      "width": 768,
+      "title": "Combo hành trình | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 768,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 768,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals",
+      "width": 768,
+      "title": "Motorbike rentals | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 768,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 768,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/booking-lookup?ref=DEMO-8C02A5C18D0E",
+      "width": 768,
+      "title": "Look up a demo request | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 1920,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/",
+      "width": 1920,
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/tours",
+      "width": 1920,
+      "title": "Tour Hà Giang Loop | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/combos",
+      "width": 1920,
+      "title": "Combo hành trình | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 1920,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours",
+      "width": 1920,
+      "title": "Ha Giang Loop tours | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/motorbike-rentals",
+      "width": 1920,
+      "title": "Motorbike rentals | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/tours/loop-3-ngay",
+      "width": 1920,
+      "title": "Ha Giang Loop · 3 days, 2 nights | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/demo-admin",
+      "width": 1920,
+      "title": "Demo administration | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/booking-lookup?ref=DEMO-03B1D6261538",
+      "width": 1920,
+      "title": "Look up a demo request | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en",
+      "width": 1440,
+      "title": "Your journey through Ha Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/combos",
+      "width": 1440,
+      "title": "Travel combos | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en",
+      "width": 390,
+      "title": "Your journey through Ha Giang | Booking Ha Giang Loop"
+    },
+    {
+      "url": "/en/combos",
+      "width": 390,
+      "title": "Travel combos | Booking Ha Giang Loop"
+    }
+  ],
+  "flows": [
+    {
+      "width": 1440,
+      "homeCLS": 0
+    },
+    {
+      "width": 1440,
+      "catalog": "Sort, keyword empty state, rental comparison and six homepage tabs pass"
+    },
+    {
+      "width": 1440,
+      "booking": "DEMO-187AFE065E25",
+      "flow": "Save -> reload lookup -> reviewing -> accepted in local demo only; catalog/supplier admin tabs"
+    },
+    {
+      "width": 1440,
+      "service": "tours",
+      "saved": "DEMO-F13320706EE7"
+    },
+    {
+      "width": 1440,
+      "service": "bus-tickets",
+      "saved": "DEMO-3641CB2DF83C"
+    },
+    {
+      "width": 1440,
+      "service": "homestays",
+      "saved": "DEMO-92A67AC95146"
+    },
+    {
+      "width": 1440,
+      "service": "motorbike-rentals",
+      "saved": "DEMO-583011F278BB"
+    },
+    {
+      "width": 1440,
+      "service": "easy-riders",
+      "saved": "DEMO-FC54C9AEF92E"
+    },
+    {
+      "width": 1440,
+      "service": "transfers",
+      "saved": "DEMO-2F239266C68F"
+    },
+    {
+      "width": 1440,
+      "service": "combos",
+      "saved": "DEMO-AE65B411BAE8"
+    },
+    {
+      "width": 390,
+      "homeCLS": 0
+    },
+    {
+      "width": 390,
+      "catalog": "Sort, keyword empty state, rental comparison and six homepage tabs pass"
+    },
+    {
+      "width": 390,
+      "booking": "DEMO-3C58EAB53954",
+      "flow": "Save -> reload lookup -> reviewing -> accepted in local demo only; catalog/supplier admin tabs"
+    },
+    {
+      "width": 390,
+      "service": "tours",
+      "saved": "DEMO-0A22A54FC3C9"
+    },
+    {
+      "width": 390,
+      "service": "bus-tickets",
+      "saved": "DEMO-9CBE0945E954"
+    },
+    {
+      "width": 390,
+      "service": "homestays",
+      "saved": "DEMO-ABA698150E97"
+    },
+    {
+      "width": 390,
+      "service": "motorbike-rentals",
+      "saved": "DEMO-DBA81062787A"
+    },
+    {
+      "width": 390,
+      "service": "easy-riders",
+      "saved": "DEMO-C6BAFB780E85"
+    },
+    {
+      "width": 390,
+      "service": "transfers",
+      "saved": "DEMO-5244FEF93081"
+    },
+    {
+      "width": 390,
+      "service": "combos",
+      "saved": "DEMO-BDBF89FEE2A6"
+    },
+    {
+      "width": 768,
+      "homeCLS": 0
+    },
+    {
+      "width": 768,
+      "catalog": "Sort, keyword empty state, rental comparison and six homepage tabs pass"
+    },
+    {
+      "width": 768,
+      "booking": "DEMO-8C02A5C18D0E",
+      "flow": "Save -> reload lookup -> reviewing -> accepted in local demo only; catalog/supplier admin tabs"
+    },
+    {
+      "width": 1920,
+      "homeCLS": 0
+    },
+    {
+      "width": 1920,
+      "catalog": "Sort, keyword empty state, rental comparison and six homepage tabs pass"
+    },
+    {
+      "width": 1920,
+      "booking": "DEMO-03B1D6261538",
+      "flow": "Save -> reload lookup -> reviewing -> accepted in local demo only; catalog/supplier admin tabs"
+    }
+  ],
+  "errors": [],
+  "failedAssets": [],
+  "externalRequests": [],
+  "accessibility": [
+    {
+      "label": "1440-combo-list",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "1440-homestay-detail",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "1440-admin",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "label": "390-combo-list",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390-homestay-detail",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "label": "390-admin",
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "sitemap": {
+    "routes": 64,
+    "allStatus": 200
+  },
+  "passed": true
+}

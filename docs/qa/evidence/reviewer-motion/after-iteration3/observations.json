@@ -1,0 +1,4567 @@
+{
+  "base": "http://localhost:3101",
+  "records": [
+    {
+      "width": 1440,
+      "route": "bus-tickets",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "1440-bus-tickets-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 566
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -43.9173, 5.40521)",
+              "opacity": "1",
+              "rect": {
+                "x": 781.55908203125,
+                "y": 431.0206604003906,
+                "width": 309.4530029296875,
+                "height": 135.54550170898438,
+                "top": 431.0206604003906,
+                "right": 1091.0120849609375,
+                "bottom": 566.566162109375,
+                "left": 781.55908203125
+              },
+              "visibleFraction": 0.9958230844827993
+            },
+            {
+              "part": "door",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 1030.9117431640625,
+                "y": 487.2848205566406,
+                "width": 29.4107666015625,
+                "height": 47.313079833984375,
+                "top": 487.2848205566406,
+                "right": 1060.322509765625,
+                "bottom": 534.597900390625,
+                "left": 1030.9117431640625
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bus-travel",
+              "state": "running",
+              "time": 3466.6039999862664,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 3466.6039999862664,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 3466.6039999862664,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3466.6039999862664,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4870.805999991437,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4870.805999991437,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "1440-bus-tickets-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 566
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 837.717529296875,
+                "y": 424.1088562011719,
+                "width": 309.4530029296875,
+                "height": 135.54550170898438,
+                "top": 424.1088562011719,
+                "right": 1147.1705322265625,
+                "bottom": 559.6543579101562,
+                "left": 837.717529296875
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 1087.0701904296875,
+                "y": 480.3730163574219,
+                "width": 29.4107666015625,
+                "height": 47.313079833984375,
+                "top": 480.3730163574219,
+                "right": 1116.48095703125,
+                "bottom": 527.6860961914062,
+                "left": 1087.0701904296875
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bus-travel",
+              "state": "running",
+              "time": 8462.503999986266,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 8462.503999986266,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 8462.503999986266,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8462.503999986266,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9866.705999991436,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9866.705999991436,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 566
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 837.717529296875,
+              "y": 424.1088562011719,
+              "width": 309.4530029296875,
+              "height": 135.54550170898438,
+              "top": 424.1088562011719,
+              "right": 1147.1705322265625,
+              "bottom": 559.6543579101562,
+              "left": 837.717529296875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "door",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 1087.0701904296875,
+              "y": 480.3730163574219,
+              "width": 29.4107666015625,
+              "height": 47.313079833984375,
+              "top": 480.3730163574219,
+              "right": 1116.48095703125,
+              "bottom": 527.6860961914062,
+              "left": 1087.0701904296875
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bus-travel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9895.905999991439,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9895.905999991439,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 566
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 837.717529296875,
+              "y": 424.1088562011719,
+              "width": 309.4530029296875,
+              "height": 135.54550170898438,
+              "top": 424.1088562011719,
+              "right": 1147.1705322265625,
+              "bottom": 559.6543579101562,
+              "left": 837.717529296875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "door",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 1087.0701904296875,
+              "y": 480.3730163574219,
+              "width": 29.4107666015625,
+              "height": 47.313079833984375,
+              "top": 480.3730163574219,
+              "right": 1116.48095703125,
+              "bottom": 527.6860961914062,
+              "left": 1087.0701904296875
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bus-travel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8491.703999986268,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9895.905999991439,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9895.905999991439,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 390,
+      "route": "bus-tickets",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "390-bus-tickets-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 577
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -39.518, 4.86375)",
+              "opacity": "1",
+              "rect": {
+                "x": 88.79440307617188,
+                "y": 503.2529296875,
+                "width": 142.77999877929688,
+                "height": 62.5400390625,
+                "top": 503.2529296875,
+                "right": 231.57440185546875,
+                "bottom": 565.79296875,
+                "left": 88.79440307617188
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 203.84442138671875,
+                "y": 529.2129516601562,
+                "width": 13.569992065429688,
+                "height": 21.83001708984375,
+                "top": 529.2129516601562,
+                "right": 217.41441345214844,
+                "bottom": 551.04296875,
+                "left": 203.84442138671875
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bus-travel",
+              "state": "running",
+              "time": 3537.6009999901985,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 3537.6009999901985,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 3537.6009999901985,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3537.6009999901985,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4145.8629999844825,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4145.8629999844825,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "390-bus-tickets-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 577
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 112.10999298095703,
+                "y": 500.3833312988281,
+                "width": 142.77999877929688,
+                "height": 62.540008544921875,
+                "top": 500.3833312988281,
+                "right": 254.8899917602539,
+                "bottom": 562.92333984375,
+                "left": 112.10999298095703
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 227.1599884033203,
+                "y": 526.3433227539062,
+                "width": 13.570022583007812,
+                "height": 21.83001708984375,
+                "top": 526.3433227539062,
+                "right": 240.73001098632812,
+                "bottom": 548.17333984375,
+                "left": 227.1599884033203
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bus-travel",
+              "state": "running",
+              "time": 8554.300999990199,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 8554.300999990199,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_bus-wheel",
+              "state": "running",
+              "time": 8554.300999990199,
+              "duration": 22000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8554.300999990199,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9162.562999984482,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9162.562999984482,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 577
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 112.10999298095703,
+              "y": 500.3833312988281,
+              "width": 142.77999877929688,
+              "height": 62.540008544921875,
+              "top": 500.3833312988281,
+              "right": 254.8899917602539,
+              "bottom": 562.92333984375,
+              "left": 112.10999298095703
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "door",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 227.1599884033203,
+              "y": 526.3433227539062,
+              "width": 13.570022583007812,
+              "height": 21.83001708984375,
+              "top": 526.3433227539062,
+              "right": 240.73001098632812,
+              "bottom": 548.17333984375,
+              "left": 227.1599884033203
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bus-travel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9187.562999984482,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9187.562999984482,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 577
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 112.10999298095703,
+              "y": 500.3833312988281,
+              "width": 142.77999877929688,
+              "height": 62.540008544921875,
+              "top": 500.3833312988281,
+              "right": 254.8899917602539,
+              "bottom": 562.92333984375,
+              "left": 112.10999298095703
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "door",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 227.1599884033203,
+              "y": 526.3433227539062,
+              "width": 13.570022583007812,
+              "height": 21.83001708984375,
+              "top": 526.3433227539062,
+              "right": 240.73001098632812,
+              "bottom": 548.17333984375,
+              "left": 227.1599884033203
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bus-travel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_bus-wheel",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 22000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8579.300999990199,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9187.562999984482,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9187.562999984482,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 1440,
+      "route": "motorbike-rentals",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "1440-motorbike-rentals-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 591
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -70.2397, 3.69683)",
+              "opacity": "1",
+              "rect": {
+                "x": 880.9036254882812,
+                "y": 347.6788024902344,
+                "width": 386.28973388671875,
+                "height": 260.3312072753906,
+                "top": 347.6788024902344,
+                "right": 1267.193359375,
+                "bottom": 608.010009765625,
+                "left": 880.9036254882812
+              },
+              "visibleFraction": 0.9346601202996343
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bike-depart-refined",
+              "state": "running",
+              "time": 3774.956000014953,
+              "duration": 23000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3774.956000014953,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4449.922000006353,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4449.922000006353,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "1440-motorbike-rentals-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 591
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 1015.2247924804688,
+                "y": 340.6092529296875,
+                "width": 386.28961181640625,
+                "height": 260.33123779296875,
+                "top": 340.6092529296875,
+                "right": 1401.514404296875,
+                "bottom": 600.9404907226562,
+                "left": 1015.2247924804688
+              },
+              "visibleFraction": 0.9618159894796738
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bike-depart-refined",
+              "state": "running",
+              "time": 8833.556000014953,
+              "duration": 23000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8833.556000014953,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9508.522000006353,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9508.522000006353,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 591
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 1015.2247924804688,
+              "y": 340.6092529296875,
+              "width": 386.28961181640625,
+              "height": 260.33123779296875,
+              "top": 340.6092529296875,
+              "right": 1401.514404296875,
+              "bottom": 600.9404907226562,
+              "left": 1015.2247924804688
+            },
+            "visibleFraction": 0.9618159894796738
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bike-depart-refined",
+            "state": "paused",
+            "time": 8912.622000014953,
+            "duration": 23000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8912.622000014953,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9587.588000006353,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9587.588000006353,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 591
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 1015.2247924804688,
+              "y": 340.6092529296875,
+              "width": 386.28961181640625,
+              "height": 260.33123779296875,
+              "top": 340.6092529296875,
+              "right": 1401.514404296875,
+              "bottom": 600.9404907226562,
+              "left": 1015.2247924804688
+            },
+            "visibleFraction": 0.9618159894796738
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bike-depart-refined",
+            "state": "paused",
+            "time": 8912.622000014953,
+            "duration": 23000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8912.622000014953,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9587.588000006353,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9587.588000006353,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 390,
+      "route": "motorbike-rentals",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "390-motorbike-rentals-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 597
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -92.0025, 4.84224)",
+              "opacity": "1",
+              "rect": {
+                "x": 138.69802856445312,
+                "y": 490.6671142578125,
+                "width": 161.60000610351562,
+                "height": 108.90667724609375,
+                "top": 490.6671142578125,
+                "right": 300.29803466796875,
+                "bottom": 599.5737915039062,
+                "left": 138.69802856445312
+              },
+              "visibleFraction": 0.9763669999949561
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bike-depart-refined",
+              "state": "running",
+              "time": 3591.5930000065828,
+              "duration": 23000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3591.5930000065828,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4204.156000008993,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4204.156000008993,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "390-motorbike-rentals-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 597
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 212.29998779296875,
+                "y": 486.7933349609375,
+                "width": 161.60000610351562,
+                "height": 108.90667724609375,
+                "top": 486.7933349609375,
+                "right": 373.8999938964844,
+                "bottom": 595.7000122070312,
+                "left": 212.29998779296875
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_bike-depart-refined",
+              "state": "running",
+              "time": 8666.793000006583,
+              "duration": 23000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8666.793000006583,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9279.356000008993,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9279.356000008993,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 597
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 212.29998779296875,
+              "y": 486.7933349609375,
+              "width": 161.60000610351562,
+              "height": 108.90667724609375,
+              "top": 486.7933349609375,
+              "right": 373.8999938964844,
+              "bottom": 595.7000122070312,
+              "left": 212.29998779296875
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bike-depart-refined",
+            "state": "paused",
+            "time": 8708.293000006583,
+            "duration": 23000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8708.293000006583,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9320.856000008993,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9320.856000008993,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 597
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 212.29998779296875,
+              "y": 486.7933349609375,
+              "width": 161.60000610351562,
+              "height": 108.90667724609375,
+              "top": 486.7933349609375,
+              "right": 373.8999938964844,
+              "bottom": 595.7000122070312,
+              "left": 212.29998779296875
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_bike-depart-refined",
+            "state": "paused",
+            "time": 8708.293000006583,
+            "duration": 23000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8708.293000006583,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9320.856000008993,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9320.856000008993,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 1440,
+      "route": "easy-riders",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "1440-easy-riders-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 609
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(0.995086, 0, 0, 0.995086, -17.1999, 1.22856)",
+              "opacity": "1",
+              "rect": {
+                "x": 956.1741943359375,
+                "y": 441.26153564453125,
+                "width": 267.7440185546875,
+                "height": 180.44012451171875,
+                "top": 441.26153564453125,
+                "right": 1223.918212890625,
+                "bottom": 621.70166015625,
+                "left": 956.1741943359375
+              },
+              "visibleFraction": 0.929607340991249
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_rider-refined",
+              "state": "running",
+              "time": 3825.026999983052,
+              "duration": 25000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3825.026999983052,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4487.489999998175,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4487.489999998175,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "1440-easy-riders-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 609
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 979.1239624023438,
+                "y": 439.61114501953125,
+                "width": 269.06634521484375,
+                "height": 181.3311767578125,
+                "top": 439.61114501953125,
+                "right": 1248.1903076171875,
+                "bottom": 620.9423217773438,
+                "left": 979.1239624023438
+              },
+              "visibleFraction": 0.9341408245902798
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_rider-refined",
+              "state": "running",
+              "time": 8820.892999983053,
+              "duration": 25000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8820.892999983053,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9483.355999998175,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9483.355999998175,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 609
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 979.1239624023438,
+              "y": 439.61114501953125,
+              "width": 269.06634521484375,
+              "height": 181.3311767578125,
+              "top": 439.61114501953125,
+              "right": 1248.1903076171875,
+              "bottom": 620.9423217773438,
+              "left": 979.1239624023438
+            },
+            "visibleFraction": 0.9341408245902798
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_rider-refined",
+            "state": "paused",
+            "time": 8845.826999983052,
+            "duration": 25000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8845.826999983052,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9508.289999998175,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9508.289999998175,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 609
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 979.1239624023438,
+              "y": 439.61114501953125,
+              "width": 269.06634521484375,
+              "height": 181.3311767578125,
+              "top": 439.61114501953125,
+              "right": 1248.1903076171875,
+              "bottom": 620.9423217773438,
+              "left": 979.1239624023438
+            },
+            "visibleFraction": 0.9341408245902798
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_rider-refined",
+            "state": "paused",
+            "time": 8845.826999983052,
+            "duration": 25000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8845.826999983052,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9508.289999998175,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9508.289999998175,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 390,
+      "route": "easy-riders",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "390-easy-riders-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 597
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(0.995047, 0, 0, 0.995047, -17.3359, 1.23828)",
+              "opacity": "1",
+              "rect": {
+                "x": 147.75625610351562,
+                "y": 507.5436706542969,
+                "width": 133.9996337890625,
+                "height": 90.30606079101562,
+                "top": 507.5436706542969,
+                "right": 281.7558898925781,
+                "bottom": 597.8497314453125,
+                "left": 147.75625610351562
+              },
+              "visibleFraction": 0.9905905380229248
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_rider-refined",
+              "state": "running",
+              "time": 3820.8989999827,
+              "duration": 25000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3820.8989999827,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4437.459000006737,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4437.459000006737,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "390-easy-riders-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 597
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 159.3333282470703,
+                "y": 506.71112060546875,
+                "width": 134.6666717529297,
+                "height": 90.75555419921875,
+                "top": 506.71112060546875,
+                "right": 294,
+                "bottom": 597.4666748046875,
+                "left": 159.3333282470703
+              },
+              "visibleFraction": 0.9948578926237055
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_rider-refined",
+              "state": "running",
+              "time": 8799.9989999827,
+              "duration": 25000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8799.9989999827,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9416.559000006737,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9416.559000006737,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 597
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 159.3333282470703,
+              "y": 506.71112060546875,
+              "width": 134.6666717529297,
+              "height": 90.75555419921875,
+              "top": 506.71112060546875,
+              "right": 294,
+              "bottom": 597.4666748046875,
+              "left": 159.3333282470703
+            },
+            "visibleFraction": 0.9948578926237055
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_rider-refined",
+            "state": "paused",
+            "time": 8829.198999982698,
+            "duration": 25000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8829.198999982698,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9445.759000006736,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9445.759000006736,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 597
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "none",
+            "opacity": "1",
+            "rect": {
+              "x": 159.3333282470703,
+              "y": 506.71112060546875,
+              "width": 134.6666717529297,
+              "height": 90.75555419921875,
+              "top": 506.71112060546875,
+              "right": 294,
+              "bottom": 597.4666748046875,
+              "left": 159.3333282470703
+            },
+            "visibleFraction": 0.9948578926237055
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_rider-refined",
+            "state": "paused",
+            "time": 8829.198999982698,
+            "duration": 25000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 8829.198999982698,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9445.759000006736,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 9445.759000006736,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 390,
+      "route": "combos",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "390-combos-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 607
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -24.6521, 2.27558)",
+              "opacity": "1",
+              "rect": {
+                "x": 76.95735931396484,
+                "y": 527.81298828125,
+                "width": 130.86148071289062,
+                "height": 57.31951904296875,
+                "top": 527.81298828125,
+                "right": 207.81884002685547,
+                "bottom": 585.1325073242188,
+                "left": 76.95735931396484
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 182.4036102294922,
+                "y": 551.6060180664062,
+                "width": 12.437255859375,
+                "height": 20.00775146484375,
+                "top": 551.6060180664062,
+                "right": 194.8408660888672,
+                "bottom": 571.61376953125,
+                "left": 182.4036102294922
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 204.5175018310547,
+                "y": 540.2539672851562,
+                "width": 9.9224853515625,
+                "height": 23.23602294921875,
+                "top": 540.2539672851562,
+                "right": 214.4399871826172,
+                "bottom": 563.489990234375,
+                "left": 204.5175018310547
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 209.2425079345703,
+                "y": 540.2539672851562,
+                "width": 9.9224853515625,
+                "height": 23.23602294921875,
+                "top": 540.2539672851562,
+                "right": 219.1649932861328,
+                "bottom": 563.489990234375,
+                "left": 209.2425079345703
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 213.96749877929688,
+                "y": 540.2539672851562,
+                "width": 9.9224853515625,
+                "height": 23.23602294921875,
+                "top": 540.2539672851562,
+                "right": 223.88998413085938,
+                "bottom": 563.489990234375,
+                "left": 213.96749877929688
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3795.889000003319,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4462.491999993892,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4462.491999993892,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "390-combos-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 607
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 90.28799438476562,
+                "y": 526.58251953125,
+                "width": 130.86151123046875,
+                "height": 57.3194580078125,
+                "top": 526.58251953125,
+                "right": 221.14950561523438,
+                "bottom": 583.9019775390625,
+                "left": 90.28799438476562
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "matrix(0.12, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 206.6790313720703,
+                "y": 550.37548828125,
+                "width": 1.4924468994140625,
+                "height": 20.00775146484375,
+                "top": 550.37548828125,
+                "right": 208.17147827148438,
+                "bottom": 570.3832397460938,
+                "left": 206.6790313720703
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 39.8647, -3.70835)",
+              "opacity": "1",
+              "rect": {
+                "x": 219.1677703857422,
+                "y": 540.7286376953125,
+                "width": 9.922515869140625,
+                "height": 23.236083984375,
+                "top": 540.7286376953125,
+                "right": 229.0902862548828,
+                "bottom": 563.9647216796875,
+                "left": 219.1677703857422
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 12.2992, -1.14411)",
+              "opacity": "1",
+              "rect": {
+                "x": 213.76246643066406,
+                "y": 541.6710205078125,
+                "width": 9.922500610351562,
+                "height": 23.23602294921875,
+                "top": 541.6710205078125,
+                "right": 223.68496704101562,
+                "bottom": 564.9070434570312,
+                "left": 213.76246643066406
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 0.57475, -0.0534651)",
+              "opacity": "1",
+              "rect": {
+                "x": 214.1787109375,
+                "y": 542.0718383789062,
+                "width": 9.922500610351562,
+                "height": 23.23602294921875,
+                "top": 542.0718383789062,
+                "right": 224.10121154785156,
+                "bottom": 565.307861328125,
+                "left": 214.1787109375
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8799.98900000332,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9466.591999993892,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9466.591999993892,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 18000,
+          "file": "390-combos-18000ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 390,
+            "top": 72,
+            "bottom": 607
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, 541.319, 23.5356)",
+              "opacity": "1",
+              "rect": {
+                "x": 383.00628662109375,
+                "y": 539.3093872070312,
+                "width": 130.8614501953125,
+                "height": 57.31951904296875,
+                "top": 539.3093872070312,
+                "right": 513.8677368164062,
+                "bottom": 596.62890625,
+                "left": 383.00628662109375
+              },
+              "visibleFraction": 0.05344364874810754
+            },
+            {
+              "part": "door",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 488.45257568359375,
+                "y": 563.1024169921875,
+                "width": 12.43719482421875,
+                "height": 20.0076904296875,
+                "top": 563.1024169921875,
+                "right": 500.8897705078125,
+                "bottom": 583.110107421875,
+                "left": 488.45257568359375
+              },
+              "visibleFraction": 0
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 271.7699890136719,
+                "y": 532.5364990234375,
+                "width": 9.922515869140625,
+                "height": 23.2359619140625,
+                "top": 532.5364990234375,
+                "right": 281.6925048828125,
+                "bottom": 555.7724609375,
+                "left": 271.7699890136719
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 276.4949951171875,
+                "y": 532.5364990234375,
+                "width": 9.922515869140625,
+                "height": 23.2359619140625,
+                "top": 532.5364990234375,
+                "right": 286.4175109863281,
+                "bottom": 555.7724609375,
+                "left": 276.4949951171875
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 281.2200012207031,
+                "y": 532.5364990234375,
+                "width": 9.922515869140625,
+                "height": 23.2359619140625,
+                "top": 532.5364990234375,
+                "right": 291.14251708984375,
+                "bottom": 555.7724609375,
+                "left": 281.2200012207031
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18295.789000003322,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 18962.391999993895,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 18962.391999993895,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 607
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "matrix(1, 0, 0, 1, 545.334, 23.7102)",
+            "opacity": "1",
+            "rect": {
+              "x": 385.177490234375,
+              "y": 539.40380859375,
+              "width": 130.8614501953125,
+              "height": 57.3194580078125,
+              "top": 539.40380859375,
+              "right": 516.0389404296875,
+              "bottom": 596.7232666015625,
+              "left": 385.177490234375
+            },
+            "visibleFraction": 0.03685202753314546
+          },
+          {
+            "part": "door",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "rect": {
+              "x": 490.6236877441406,
+              "y": 563.19677734375,
+              "width": 12.437286376953125,
+              "height": 20.00775146484375,
+              "top": 563.19677734375,
+              "right": 503.06097412109375,
+              "bottom": 583.2045288085938,
+              "left": 490.6236877441406
+            },
+            "visibleFraction": 0
+          },
+          {
+            "part": "passenger-1",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 271.7699890136719,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 281.6925048828125,
+              "bottom": 555.7724609375,
+              "left": 271.7699890136719
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-2",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 276.4949951171875,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 286.4175109863281,
+              "bottom": 555.7724609375,
+              "left": 276.4949951171875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-3",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 281.2200012207031,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 291.14251708984375,
+              "bottom": 555.7724609375,
+              "left": 281.2200012207031
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_combo-bus",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_door-open",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18991.591999993892,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18991.591999993892,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 390,
+          "top": 72,
+          "bottom": 607
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "matrix(1, 0, 0, 1, 545.334, 23.7102)",
+            "opacity": "1",
+            "rect": {
+              "x": 385.177490234375,
+              "y": 539.40380859375,
+              "width": 130.8614501953125,
+              "height": 57.3194580078125,
+              "top": 539.40380859375,
+              "right": 516.0389404296875,
+              "bottom": 596.7232666015625,
+              "left": 385.177490234375
+            },
+            "visibleFraction": 0.03685202753314546
+          },
+          {
+            "part": "door",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "rect": {
+              "x": 490.6236877441406,
+              "y": 563.19677734375,
+              "width": 12.437286376953125,
+              "height": 20.00775146484375,
+              "top": 563.19677734375,
+              "right": 503.06097412109375,
+              "bottom": 583.2045288085938,
+              "left": 490.6236877441406
+            },
+            "visibleFraction": 0
+          },
+          {
+            "part": "passenger-1",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 271.7699890136719,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 281.6925048828125,
+              "bottom": 555.7724609375,
+              "left": 271.7699890136719
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-2",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 276.4949951171875,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 286.4175109863281,
+              "bottom": 555.7724609375,
+              "left": 276.4949951171875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-3",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 281.2200012207031,
+              "y": 532.5364990234375,
+              "width": 9.922515869140625,
+              "height": 23.2359619140625,
+              "top": 532.5364990234375,
+              "right": 291.14251708984375,
+              "bottom": 555.7724609375,
+              "left": 281.2200012207031
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_combo-bus",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_door-open",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18324.98900000332,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18991.591999993892,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18991.591999993892,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 1440,
+      "route": "combos",
+      "reduced": false,
+      "states": [
+        {
+          "at": 3500,
+          "file": "1440-combos-3500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 621
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, -25.5633, 2.35969)",
+              "opacity": "1",
+              "rect": {
+                "x": 743.4102783203125,
+                "y": 469.06060791015625,
+                "width": 290.7384033203125,
+                "height": 127.34820556640625,
+                "top": 469.06060791015625,
+                "right": 1034.148681640625,
+                "bottom": 596.4088134765625,
+                "left": 743.4102783203125
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 977.6830444335938,
+                "y": 521.922119140625,
+                "width": 27.63214111328125,
+                "height": 44.4517822265625,
+                "top": 521.922119140625,
+                "right": 1005.315185546875,
+                "bottom": 566.3739013671875,
+                "left": 977.6830444335938
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 1027.90869140625,
+                "y": 496.5999755859375,
+                "width": 22.0450439453125,
+                "height": 51.62408447265625,
+                "top": 496.5999755859375,
+                "right": 1049.9537353515625,
+                "bottom": 548.2240600585938,
+                "left": 1027.90869140625
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 1038.4063720703125,
+                "y": 496.5999755859375,
+                "width": 22.0450439453125,
+                "height": 51.62408447265625,
+                "top": 496.5999755859375,
+                "right": 1060.451416015625,
+                "bottom": 548.2240600585938,
+                "left": 1038.4063720703125
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 0, -5)",
+              "opacity": "0",
+              "rect": {
+                "x": 1048.904052734375,
+                "y": 496.5999755859375,
+                "width": 22.044921875,
+                "height": 51.62408447265625,
+                "top": 496.5999755859375,
+                "right": 1070.948974609375,
+                "bottom": 548.2240600585938,
+                "left": 1048.904052734375
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 3779.2829999921746,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4429.285999980094,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 4429.285999980094,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 8500,
+          "file": "1440-combos-8500ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 621
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "none",
+              "opacity": "1",
+              "rect": {
+                "x": 774.1220092773438,
+                "y": 466.2256774902344,
+                "width": 290.73834228515625,
+                "height": 127.34823608398438,
+                "top": 466.2256774902344,
+                "right": 1064.8603515625,
+                "bottom": 593.5739135742188,
+                "left": 774.1220092773438
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "door",
+              "transform": "matrix(0.12, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 1032.7109375,
+                "y": 519.0872192382812,
+                "width": 3.31591796875,
+                "height": 44.45172119140625,
+                "top": 519.0872192382812,
+                "right": 1036.02685546875,
+                "bottom": 563.5389404296875,
+                "left": 1032.7109375
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 39.0363, -3.63128)",
+              "opacity": "1",
+              "rect": {
+                "x": 1059.78125,
+                "y": 497.717529296875,
+                "width": 22.0450439453125,
+                "height": 51.62408447265625,
+                "top": 497.717529296875,
+                "right": 1081.8262939453125,
+                "bottom": 549.3416137695312,
+                "left": 1059.78125
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 11.8354, -1.10097)",
+              "opacity": "1",
+              "rect": {
+                "x": 1048.06982421875,
+                "y": 499.7834777832031,
+                "width": 22.0450439453125,
+                "height": 51.624114990234375,
+                "top": 499.7834777832031,
+                "right": 1070.1148681640625,
+                "bottom": 551.4075927734375,
+                "left": 1048.06982421875
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 0.48222, -0.0448576)",
+              "opacity": "1",
+              "rect": {
+                "x": 1049.297607421875,
+                "y": 500.6457824707031,
+                "width": 22.045166015625,
+                "height": 51.624114990234375,
+                "top": 500.6457824707031,
+                "right": 1071.3427734375,
+                "bottom": 552.2698974609375,
+                "left": 1049.297607421875
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 8783.322999992175,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9433.325999980094,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 9433.325999980094,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        },
+        {
+          "at": 18000,
+          "file": "1440-combos-18000ms.png",
+          "scrollY": 0,
+          "limits": {
+            "left": 0,
+            "right": 1440,
+            "top": 76,
+            "bottom": 621
+          },
+          "parts": [
+            {
+              "part": "vehicle",
+              "transform": "matrix(1, 0, 0, 1, 539.002, 23.4349)",
+              "opacity": "1",
+              "rect": {
+                "x": 1421.6785888671875,
+                "y": 494.3803405761719,
+                "width": 290.738525390625,
+                "height": 127.34823608398438,
+                "top": 494.3803405761719,
+                "right": 1712.4171142578125,
+                "bottom": 621.7285766601562,
+                "left": 1421.6785888671875
+              },
+              "visibleFraction": 0.06265627099715962
+            },
+            {
+              "part": "door",
+              "transform": "matrix(1, 0, 0, 1, 0, 0)",
+              "opacity": "1",
+              "rect": {
+                "x": 1655.9512939453125,
+                "y": 547.2418823242188,
+                "width": 27.632080078125,
+                "height": 44.45172119140625,
+                "top": 547.2418823242188,
+                "right": 1683.5833740234375,
+                "bottom": 591.693603515625,
+                "left": 1655.9512939453125
+              },
+              "visibleFraction": 0
+            },
+            {
+              "part": "passenger-1",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 1177.3253173828125,
+                "y": 479.45379638671875,
+                "width": 22.0450439453125,
+                "height": 51.62408447265625,
+                "top": 479.45379638671875,
+                "right": 1199.370361328125,
+                "bottom": 531.077880859375,
+                "left": 1177.3253173828125
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-2",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 1187.822998046875,
+                "y": 479.45379638671875,
+                "width": 22.0450439453125,
+                "height": 51.62408447265625,
+                "top": 479.45379638671875,
+                "right": 1209.8680419921875,
+                "bottom": 531.077880859375,
+                "left": 1187.822998046875
+              },
+              "visibleFraction": 1
+            },
+            {
+              "part": "passenger-3",
+              "transform": "matrix(1, 0, 0, 1, 183, -26)",
+              "opacity": "0",
+              "rect": {
+                "x": 1198.320556640625,
+                "y": 479.45379638671875,
+                "width": 22.045166015625,
+                "height": 51.62408447265625,
+                "top": 479.45379638671875,
+                "right": 1220.36572265625,
+                "bottom": 531.077880859375,
+                "left": 1198.320556640625
+              },
+              "visibleFraction": 1
+            }
+          ],
+          "animations": [
+            {
+              "name": "fOHAnW_combo-bus",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_door-open",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_wheel-turn",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 900
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 550
+            },
+            {
+              "name": "fOHAnW_passenger-walk",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 24000
+            },
+            {
+              "name": "fOHAnW_walk-gait",
+              "state": "running",
+              "time": 18279.222999992176,
+              "duration": 550
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 18929.225999980095,
+              "duration": 54000
+            },
+            {
+              "name": "pjLgyG_mist-drift",
+              "state": "running",
+              "time": 18929.225999980095,
+              "duration": 78000
+            },
+            {
+              "name": "pjLgyG_curtain-left",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_curtain-right",
+              "state": "finished",
+              "time": 3350,
+              "duration": 3200
+            },
+            {
+              "name": "pjLgyG_headline",
+              "state": "finished",
+              "time": 1549.9999999999998,
+              "duration": 1200
+            },
+            {
+              "name": "pjLgyG_copy-in",
+              "state": "finished",
+              "time": 1450.0000000000002,
+              "duration": 900
+            }
+          ],
+          "overflow": false,
+          "headers": 1
+        }
+      ],
+      "errors": [],
+      "pause": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 621
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "matrix(1, 0, 0, 1, 543.053, 23.611)",
+            "opacity": "1",
+            "rect": {
+              "x": 1426.545166015625,
+              "y": 494.5919189453125,
+              "width": 290.7384033203125,
+              "height": 127.34820556640625,
+              "top": 494.5919189453125,
+              "right": 1717.2835693359375,
+              "bottom": 621.9401245117188,
+              "left": 1426.545166015625
+            },
+            "visibleFraction": 0.04593650517121581
+          },
+          {
+            "part": "door",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "rect": {
+              "x": 1660.81787109375,
+              "y": 547.4534912109375,
+              "width": 27.6322021484375,
+              "height": 44.45166015625,
+              "top": 547.4534912109375,
+              "right": 1688.4500732421875,
+              "bottom": 591.9051513671875,
+              "left": 1660.81787109375
+            },
+            "visibleFraction": 0
+          },
+          {
+            "part": "passenger-1",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1177.3253173828125,
+              "y": 479.45379638671875,
+              "width": 22.0450439453125,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1199.370361328125,
+              "bottom": 531.077880859375,
+              "left": 1177.3253173828125
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-2",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1187.822998046875,
+              "y": 479.45379638671875,
+              "width": 22.0450439453125,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1209.8680419921875,
+              "bottom": 531.077880859375,
+              "left": 1187.822998046875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-3",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1198.320556640625,
+              "y": 479.45379638671875,
+              "width": 22.045166015625,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1220.36572265625,
+              "bottom": 531.077880859375,
+              "left": 1198.320556640625
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_combo-bus",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_door-open",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18958.325999980094,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18958.325999980094,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      },
+      "pauseLater": {
+        "scrollY": 0,
+        "limits": {
+          "left": 0,
+          "right": 1440,
+          "top": 76,
+          "bottom": 621
+        },
+        "parts": [
+          {
+            "part": "vehicle",
+            "transform": "matrix(1, 0, 0, 1, 543.053, 23.611)",
+            "opacity": "1",
+            "rect": {
+              "x": 1426.545166015625,
+              "y": 494.5919189453125,
+              "width": 290.7384033203125,
+              "height": 127.34820556640625,
+              "top": 494.5919189453125,
+              "right": 1717.2835693359375,
+              "bottom": 621.9401245117188,
+              "left": 1426.545166015625
+            },
+            "visibleFraction": 0.04593650517121581
+          },
+          {
+            "part": "door",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "rect": {
+              "x": 1660.81787109375,
+              "y": 547.4534912109375,
+              "width": 27.6322021484375,
+              "height": 44.45166015625,
+              "top": 547.4534912109375,
+              "right": 1688.4500732421875,
+              "bottom": 591.9051513671875,
+              "left": 1660.81787109375
+            },
+            "visibleFraction": 0
+          },
+          {
+            "part": "passenger-1",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1177.3253173828125,
+              "y": 479.45379638671875,
+              "width": 22.0450439453125,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1199.370361328125,
+              "bottom": 531.077880859375,
+              "left": 1177.3253173828125
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-2",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1187.822998046875,
+              "y": 479.45379638671875,
+              "width": 22.0450439453125,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1209.8680419921875,
+              "bottom": 531.077880859375,
+              "left": 1187.822998046875
+            },
+            "visibleFraction": 1
+          },
+          {
+            "part": "passenger-3",
+            "transform": "matrix(1, 0, 0, 1, 183, -26)",
+            "opacity": "0",
+            "rect": {
+              "x": 1198.320556640625,
+              "y": 479.45379638671875,
+              "width": 22.045166015625,
+              "height": 51.62408447265625,
+              "top": 479.45379638671875,
+              "right": 1220.36572265625,
+              "bottom": 531.077880859375,
+              "left": 1198.320556640625
+            },
+            "visibleFraction": 1
+          }
+        ],
+        "animations": [
+          {
+            "name": "fOHAnW_combo-bus",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_door-open",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_wheel-turn",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 900
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "fOHAnW_passenger-walk",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 24000
+          },
+          {
+            "name": "fOHAnW_walk-gait",
+            "state": "paused",
+            "time": 18308.322999992175,
+            "duration": 550
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18958.325999980094,
+            "duration": 54000
+          },
+          {
+            "name": "pjLgyG_mist-drift",
+            "state": "paused",
+            "time": 18958.325999980094,
+            "duration": 78000
+          },
+          {
+            "name": "pjLgyG_curtain-left",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_curtain-right",
+            "state": "finished",
+            "time": 3350,
+            "duration": 3200
+          },
+          {
+            "name": "pjLgyG_headline",
+            "state": "finished",
+            "time": 1549.9999999999998,
+            "duration": 1200
+          },
+          {
+            "name": "pjLgyG_copy-in",
+            "state": "finished",
+            "time": 1450.0000000000002,
+            "duration": 900
+          }
+        ],
+        "overflow": false,
+        "headers": 1
+      }
+    },
+    {
+      "width": 1440,
+      "route": "bus-tickets",
+      "reduced": true,
+      "file": "1440-bus-tickets-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 1440,
+        "top": 76,
+        "bottom": 566
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 837.717529296875,
+            "y": 424.1088562011719,
+            "width": 309.4530029296875,
+            "height": 135.54550170898438,
+            "top": 424.1088562011719,
+            "right": 1147.1705322265625,
+            "bottom": 559.6543579101562,
+            "left": 837.717529296875
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "door",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 1087.0701904296875,
+            "y": 480.3730163574219,
+            "width": 29.4107666015625,
+            "height": 47.313079833984375,
+            "top": 480.3730163574219,
+            "right": 1116.48095703125,
+            "bottom": 527.6860961914062,
+            "left": 1087.0701904296875
+          },
+          "visibleFraction": 1
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 1440,
+      "route": "motorbike-rentals",
+      "reduced": true,
+      "file": "1440-motorbike-rentals-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 1440,
+        "top": 76,
+        "bottom": 591
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 1015.2247924804688,
+            "y": 340.6092529296875,
+            "width": 386.28961181640625,
+            "height": 260.33123779296875,
+            "top": 340.6092529296875,
+            "right": 1401.514404296875,
+            "bottom": 600.9404907226562,
+            "left": 1015.2247924804688
+          },
+          "visibleFraction": 0.9618159894796738
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 1440,
+      "route": "easy-riders",
+      "reduced": true,
+      "file": "1440-easy-riders-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 1440,
+        "top": 76,
+        "bottom": 609
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 979.1239624023438,
+            "y": 439.61114501953125,
+            "width": 269.06634521484375,
+            "height": 181.3311767578125,
+            "top": 439.61114501953125,
+            "right": 1248.1903076171875,
+            "bottom": 620.9423217773438,
+            "left": 979.1239624023438
+          },
+          "visibleFraction": 0.9341408245902798
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 1440,
+      "route": "combos",
+      "reduced": true,
+      "file": "1440-combos-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 1440,
+        "top": 76,
+        "bottom": 621
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 774.1220092773438,
+            "y": 466.2256774902344,
+            "width": 290.73834228515625,
+            "height": 127.34823608398438,
+            "top": 466.2256774902344,
+            "right": 1064.8603515625,
+            "bottom": 593.5739135742188,
+            "left": 774.1220092773438
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "door",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 1008.3946533203125,
+            "y": 519.0872192382812,
+            "width": 27.6322021484375,
+            "height": 44.45172119140625,
+            "top": 519.0872192382812,
+            "right": 1036.02685546875,
+            "bottom": 563.5389404296875,
+            "left": 1008.3946533203125
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-1",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 1027.90869140625,
+            "y": 500.6824035644531,
+            "width": 22.0450439453125,
+            "height": 51.624114990234375,
+            "top": 500.6824035644531,
+            "right": 1049.9537353515625,
+            "bottom": 552.3065185546875,
+            "left": 1027.90869140625
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-2",
+          "transform": "matrix(1, 0, 0, 1, 45, -4)",
+          "opacity": "1",
+          "rect": {
+            "x": 1075.148193359375,
+            "y": 497.4164733886719,
+            "width": 22.044921875,
+            "height": 51.624053955078125,
+            "top": 497.4164733886719,
+            "right": 1097.193115234375,
+            "bottom": 549.04052734375,
+            "left": 1075.148193359375
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-3",
+          "transform": "matrix(1, 0, 0, 1, 80, -8)",
+          "opacity": "1",
+          "rect": {
+            "x": 1114.2227783203125,
+            "y": 494.1505126953125,
+            "width": 22.0450439453125,
+            "height": 51.62408447265625,
+            "top": 494.1505126953125,
+            "right": 1136.267822265625,
+            "bottom": 545.7745971679688,
+            "left": 1114.2227783203125
+          },
+          "visibleFraction": 1
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 390,
+      "route": "bus-tickets",
+      "reduced": true,
+      "file": "390-bus-tickets-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 390,
+        "top": 72,
+        "bottom": 577
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 112.10999298095703,
+            "y": 500.3833312988281,
+            "width": 142.77999877929688,
+            "height": 62.540008544921875,
+            "top": 500.3833312988281,
+            "right": 254.8899917602539,
+            "bottom": 562.92333984375,
+            "left": 112.10999298095703
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "door",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 227.1599884033203,
+            "y": 526.3433227539062,
+            "width": 13.570022583007812,
+            "height": 21.83001708984375,
+            "top": 526.3433227539062,
+            "right": 240.73001098632812,
+            "bottom": 548.17333984375,
+            "left": 227.1599884033203
+          },
+          "visibleFraction": 1
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 390,
+      "route": "motorbike-rentals",
+      "reduced": true,
+      "file": "390-motorbike-rentals-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 390,
+        "top": 72,
+        "bottom": 597
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 212.29998779296875,
+            "y": 486.7933349609375,
+            "width": 161.60000610351562,
+            "height": 108.90667724609375,
+            "top": 486.7933349609375,
+            "right": 373.8999938964844,
+            "bottom": 595.7000122070312,
+            "left": 212.29998779296875
+          },
+          "visibleFraction": 1
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 390,
+      "route": "easy-riders",
+      "reduced": true,
+      "file": "390-easy-riders-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 390,
+        "top": 72,
+        "bottom": 597
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 159.3333282470703,
+            "y": 506.71112060546875,
+            "width": 134.6666717529297,
+            "height": 90.75555419921875,
+            "top": 506.71112060546875,
+            "right": 294,
+            "bottom": 597.4666748046875,
+            "left": 159.3333282470703
+          },
+          "visibleFraction": 0.9948578926237055
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    },
+    {
+      "width": 390,
+      "route": "combos",
+      "reduced": true,
+      "file": "390-combos-reduced.png",
+      "scrollY": 0,
+      "limits": {
+        "left": 0,
+        "right": 390,
+        "top": 72,
+        "bottom": 607
+      },
+      "parts": [
+        {
+          "part": "vehicle",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 90.28799438476562,
+            "y": 526.58251953125,
+            "width": 130.86151123046875,
+            "height": 57.3194580078125,
+            "top": 526.58251953125,
+            "right": 221.14950561523438,
+            "bottom": 583.9019775390625,
+            "left": 90.28799438476562
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "door",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 195.73423767089844,
+            "y": 550.37548828125,
+            "width": 12.437240600585938,
+            "height": 20.00775146484375,
+            "top": 550.37548828125,
+            "right": 208.17147827148438,
+            "bottom": 570.3832397460938,
+            "left": 195.73423767089844
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-1",
+          "transform": "none",
+          "opacity": "1",
+          "rect": {
+            "x": 204.5175018310547,
+            "y": 542.0914916992188,
+            "width": 9.9224853515625,
+            "height": 23.23602294921875,
+            "top": 542.0914916992188,
+            "right": 214.4399871826172,
+            "bottom": 565.3275146484375,
+            "left": 204.5175018310547
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-2",
+          "transform": "matrix(1, 0, 0, 1, 45, -4)",
+          "opacity": "1",
+          "rect": {
+            "x": 225.77999877929688,
+            "y": 540.6214599609375,
+            "width": 9.9224853515625,
+            "height": 23.23602294921875,
+            "top": 540.6214599609375,
+            "right": 235.70248413085938,
+            "bottom": 563.8574829101562,
+            "left": 225.77999877929688
+          },
+          "visibleFraction": 1
+        },
+        {
+          "part": "passenger-3",
+          "transform": "matrix(1, 0, 0, 1, 80, -8)",
+          "opacity": "1",
+          "rect": {
+            "x": 243.3675079345703,
+            "y": 539.1514892578125,
+            "width": 9.9224853515625,
+            "height": 23.23602294921875,
+            "top": 539.1514892578125,
+            "right": 253.2899932861328,
+            "bottom": 562.3875122070312,
+            "left": 243.3675079345703
+          },
+          "visibleFraction": 1
+        }
+      ],
+      "animations": [],
+      "overflow": false,
+      "headers": 1
+    }
+  ]
+}

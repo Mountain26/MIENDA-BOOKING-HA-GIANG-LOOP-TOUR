@@ -1,0 +1,17 @@
+{
+  "before": {
+    "clip": "inset(0% 0px)",
+    "transition": "clip-path 1.1s cubic-bezier(0.7, 0, 0.2, 1)",
+    "reveal": "pending"
+  },
+  "early": {
+    "clip": "inset(9.77581% 0px)",
+    "transition": "clip-path 1.1s cubic-bezier(0.7, 0, 0.2, 1)",
+    "reveal": "visible"
+  },
+  "settled": {
+    "clip": "inset(0px)",
+    "transition": "clip-path 1.1s cubic-bezier(0.7, 0, 0.2, 1)",
+    "reveal": "visible"
+  }
+}

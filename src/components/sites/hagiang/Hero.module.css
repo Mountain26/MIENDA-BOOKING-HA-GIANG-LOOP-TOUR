@@ -1,0 +1,510 @@
+/* Scoped revision: only the hero, its decorative layers and its copy. */
+.hero:global(.hero) {
+  height: 770px;
+  isolation: isolate;
+  background: #254d40;
+}
+.hero :global(.hero-photo) {
+  object-position: 54% 48%;
+}
+.hero :global(.hero-shade) {
+  z-index: 3;
+  background:
+    linear-gradient(180deg, #0b2d256b, transparent 38%),
+    linear-gradient(90deg, #0b3025e8 0%, #0b30259c 44%, #0b302510 90%),
+    linear-gradient(0deg, #133e2c30, transparent 50%);
+  pointer-events: none;
+}
+.hero :global(.hero-content) {
+  z-index: 5;
+  padding-top: 124px;
+}
+.hero :global(.hero-coordinates) {
+  margin-bottom: 40px;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+.hero :global(.hero-eyebrow) {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  animation: copy-in 1s 0.65s both;
+}
+.hero :global(h1) {
+  font-size: 88px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -4px;
+}
+.hero :global(.hero-line) {
+  padding-bottom: 13px;
+  margin-bottom: -13px;
+}
+.hero :global(.hero-line) > span {
+  animation: line-in 1.2s 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  transform-origin: 0 100%;
+}
+.hero :global(.hero-accent-lines) {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+}
+.hero :global(.hero-line-accent) {
+  font-size: 0.83em;
+  letter-spacing: -2.5px;
+  font-weight: 400;
+  margin-top: 0;
+  line-height: 1.22;
+  color: #f5ce97;
+}
+.hero :global(.hero-line-second) > span {
+  animation-delay: 1.05s;
+}
+.hero :global(.hero-line-third) > span {
+  animation-delay: 1.2s;
+}
+.hero :global(.hero-copy) {
+  font-size: 14px;
+  line-height: 1.85;
+  margin-top: 22px;
+  max-width: 530px;
+  animation: copy-in 1s 1.4s both;
+}
+.hero :global(.hero-trip-notes) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  animation: copy-in 0.8s 1.6s both;
+}
+.hero :global(.hero-trip-notes) > span {
+  font-size: 10px;
+  line-height: 1.4;
+  color: #ecf0de;
+  padding: 6px 10px;
+  border: 1px solid #e5efcf57;
+  border-radius: 25px;
+  background: #ffffff09;
+}
+.hero :global(.hero-cta) {
+  margin-top: 20px;
+  font-size: 12px;
+  min-height: 48px;
+  background: #efd0a6;
+  color: #163e2e;
+  animation: copy-in 0.8s 1.7s both;
+}
+.hero :global(.hero-cta:hover) {
+  background: #ffe3bc;
+}
+.hero :global(.hero-bottom) {
+  margin-top: 25px;
+}
+.hero :global(.hero-bottom) > p {
+  font-size: 10px;
+}
+.hero :global(.hero-topography) {
+  z-index: 4;
+  opacity: 0.12;
+  top: 90px;
+  height: 570px;
+}
+.hero :global(.hero-edge-caption) {
+  z-index: 5;
+}
+.hero :global(.hero-cloud) {
+  z-index: 2;
+  background: none;
+  color: #f0f4e9;
+  filter: blur(2px);
+  pointer-events: none;
+  mask-image: linear-gradient(
+    0deg,
+    transparent 0%,
+    #000 18%,
+    #000 85%,
+    transparent
+  );
+  animation: mist-drift 62s linear infinite alternate;
+  will-change: transform;
+}
+.hero :global(.hero-cloud) > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: mist-bob 6s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+.hero :global(.hero-cloud-one) {
+  width: 680px;
+  height: 210px;
+  left: -15%;
+  bottom: 88px;
+  opacity: 0.66;
+  animation-duration: 54s;
+  animation-delay: -10s;
+}
+.hero :global(.hero-cloud-two) {
+  width: 640px;
+  height: 190px;
+  left: 57%;
+  right: auto;
+  bottom: 195px;
+  opacity: 0.42;
+  animation-duration: 78s;
+  animation-delay: -38s;
+}
+.hero :global(.hero-cloud-two) > svg {
+  animation-duration: 7.5s;
+  animation-delay: -1.3s;
+}
+.hero :global(.hero-cloud-three) {
+  width: 980px;
+  height: 190px;
+  left: 4%;
+  bottom: -15px;
+  opacity: 0.84;
+  animation-duration: 62s;
+  animation-delay: -26s;
+}
+.hero :global(.hero-cloud-three) > svg {
+  animation-duration: 9s;
+  animation-delay: -2.6s;
+}
+.hero :global(.hero-cloud-four) {
+  width: 490px;
+  height: 170px;
+  left: 72%;
+  bottom: 380px;
+  opacity: 0.29;
+  animation-duration: 95s;
+  animation-delay: -62s;
+}
+.hero :global(.hero-cloud-four) > svg {
+  animation-duration: 7.5s;
+  animation-delay: -4s;
+}
+.hero :global(.hero-ground-fade) {
+  z-index: 4;
+  height: 180px;
+  background: linear-gradient(
+    0deg,
+    #e7f3fa 0%,
+    #e6f2fac9 23%,
+    #d9ecf412 70%,
+    transparent
+  );
+  pointer-events: none;
+}
+.hero :global(.hero-curtain) {
+  z-index: 2;
+  top: -12%;
+  height: 125%;
+  width: 83%;
+  color: #f4f7ef;
+  filter: blur(5px);
+  background: radial-gradient(
+    ellipse at 50% 30%,
+    #fcfdf8 10%,
+    #edf4edee 38%,
+    #edf4ed80 56%,
+    transparent 72%
+  );
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+.hero :global(.hero-curtain) > svg {
+  height: 100%;
+  width: 115%;
+  opacity: 0.8;
+}
+.hero :global(.curtain-left) {
+  left: -22%;
+  animation: curtain-left-open 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.hero :global(.curtain-right) {
+  right: -22%;
+  animation: curtain-right-open 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.hero :global(.hero-curtain-veil) {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: #eef3e4;
+  pointer-events: none;
+  animation: veil-clear 1.8s 0.05s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.hero[data-active="false"] :global(.hero-cloud),
+.hero[data-active="false"] :global(.hero-cloud) > svg {
+  animation-play-state: paused;
+}
+@keyframes curtain-left-open {
+  0% {
+    transform: translateX(0) scale(1.08);
+    opacity: 1;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes curtain-right-open {
+  0% {
+    transform: translateX(0) scale(1.08);
+    opacity: 1;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes veil-clear {
+  from {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes line-in {
+  from {
+    transform: translateY(110%) rotate(3deg);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mist-drift {
+  from {
+    transform: translateX(-32%);
+  }
+  to {
+    transform: translateX(52%);
+  }
+}
+@keyframes mist-bob {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.04);
+  }
+}
+@media (min-width: 1600px) {
+  .hero:global(.hero) {
+    height: 800px;
+  }
+  .hero :global(.hero-content) {
+    padding-top: 132px;
+  }
+  .hero :global(h1) {
+    font-size: 94px;
+  }
+  .hero :global(.hero-coordinates) {
+    margin-bottom: 42px;
+  }
+}
+@media (max-width: 1100px) {
+  .hero :global(h1) {
+    font-size: 77px;
+  }
+  .hero :global(.hero-line-accent) {
+    font-size: 0.81em;
+  }
+  .hero :global(.hero-accent-lines) {
+    gap: 14px;
+  }
+}
+@media (max-width: 950px) {
+  .hero:global(.hero) {
+    height: 750px;
+  }
+  .hero :global(.hero-content) {
+    padding-top: 115px;
+  }
+  .hero :global(h1) {
+    font-size: 70px;
+  }
+  .hero :global(.hero-line-accent) {
+    font-size: 0.8em;
+  }
+  .hero :global(.hero-coordinates) {
+    margin-bottom: 35px;
+  }
+  .hero :global(.hero-cloud-four) {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .hero:global(.hero) {
+    height: 650px;
+  }
+  .hero :global(.hero-content) {
+    padding-top: 105px;
+  }
+  .hero :global(.hero-coordinates) {
+    margin-bottom: 25px;
+    font-size: 7px;
+    letter-spacing: 1.3px;
+  }
+  .hero :global(.hero-eyebrow) {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    margin-bottom: 13px;
+    max-width: 330px;
+  }
+  .hero :global(h1) {
+    font-size: 56px;
+    letter-spacing: -2.7px;
+  }
+  .hero :global(.hero-accent-lines) {
+    display: block;
+    margin-top: 9px;
+  }
+  .hero :global(.hero-line-accent) {
+    font-size: 0.82em;
+    line-height: 1.17;
+    letter-spacing: -1.8px;
+  }
+  .hero :global(.hero-copy) {
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 330px;
+    margin-top: 20px;
+  }
+  .hero :global(.hero-trip-notes) {
+    display: none;
+  }
+  .hero :global(.hero-cta) {
+    font-size: 12px;
+    min-height: 46px;
+    margin-top: 18px;
+    padding: 12px 17px;
+  }
+  .hero :global(.hero-bottom) {
+    margin-top: 22px;
+  }
+  .hero :global(.hero-bottom) > p {
+    font-size: 8px;
+  }
+  .hero :global(.hero-topography) {
+    height: 340px;
+    top: 170px;
+    width: 250px;
+  }
+  .hero :global(.hero-cloud) {
+    filter: none;
+    mask-image: linear-gradient(
+      0deg,
+      transparent,
+      #000 22%,
+      #000 80%,
+      transparent
+    );
+  }
+  .hero :global(.hero-cloud-one) {
+    width: 430px;
+    height: 135px;
+    bottom: 82px;
+    left: -65%;
+    opacity: 0.6;
+  }
+  .hero :global(.hero-cloud-two) {
+    width: 390px;
+    height: 140px;
+    bottom: 220px;
+    left: 25%;
+    opacity: 0.36;
+  }
+  .hero :global(.hero-cloud-three) {
+    width: 620px;
+    height: 150px;
+    bottom: -5px;
+    left: -28%;
+    opacity: 0.78;
+  }
+  .hero :global(.hero-ground-fade) {
+    height: 135px;
+  }
+  .hero :global(.hero-curtain) {
+    width: 110%;
+    filter: blur(3px);
+  }
+  .hero :global(.curtain-left) {
+    left: -30%;
+  }
+  .hero :global(.curtain-right) {
+    right: -30%;
+  }
+}
+@media (max-width: 370px) {
+  .hero :global(h1) {
+    font-size: 51px;
+  }
+  .hero :global(.hero-line-accent) {
+    font-size: 0.81em;
+  }
+  .hero :global(.hero-copy) {
+    font-size: 12px;
+    max-width: 300px;
+  }
+  .hero :global(.hero-eyebrow) {
+    font-size: 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero :global(.hero-curtain),
+  .hero :global(.hero-curtain-veil) {
+    display: none;
+  }
+  .hero :global(.hero-cloud),
+  .hero :global(.hero-cloud) > svg,
+  .hero :global(.hero-line) > span,
+  .hero :global(.hero-eyebrow),
+  .hero :global(.hero-copy),
+  .hero :global(.hero-trip-notes),
+  .hero :global(.hero-cta) {
+    animation: none !important;
+    transform: none;
+    opacity: 1;
+  }
+  .hero :global(.hero-trip-notes) > span {
+    opacity: 1;
+  }
+}
+.hero[data-locale="en"] :global(.hero-line-accent) {
+  font-size: 0.6em;
+  letter-spacing: -1.5px;
+}
+@media (max-width: 650px) {
+  .hero[data-locale="en"] :global(.hero-line-accent) {
+    font-size: 0.6em;
+    letter-spacing: -1px;
+  }
+  .hero[data-locale="en"] :global(.hero-copy) {
+    margin-top: 22px;
+  }
+  .hero[data-locale="en"] :global(.hero-bottom) {
+    margin-top: 24px;
+  }
+}

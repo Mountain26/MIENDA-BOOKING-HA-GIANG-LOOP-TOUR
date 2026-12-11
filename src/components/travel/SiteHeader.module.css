@@ -1,0 +1,151 @@
+.header:global(.travel-header)[data-variant][data-scrolled="true"] {
+  height: 70px;
+  color: #224c3c;
+  background: #f8fcfafc;
+  border-bottom: 1px solid #e6ece8;
+  backdrop-filter: blur(12px);
+  box-shadow: none;
+}
+.header :global(.travel-header-inner) {
+  width: min(1200px, calc(100% - 48px));
+  gap: 28px;
+}
+.header :global(.travel-brand) {
+  font-size: 29px !important;
+  letter-spacing: -1.3px !important;
+  gap: 9px;
+  flex-shrink: 0;
+}
+.header :global(.travel-brand) > svg {
+  width: 41px;
+  height: 36px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  flex-shrink: 0;
+}
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-weight: 850;
+  line-height: 1.08;
+}
+.header .wordmark small {
+  margin-top: 0;
+  font-size: 6px !important;
+  font-weight: 750;
+  line-height: 1.5;
+  letter-spacing: 2.1px;
+  text-align: center;
+}
+.header :global(.travel-nav) {
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+  font-weight: 650;
+  color: #3d495b;
+  white-space: nowrap;
+}
+.header :global(.travel-nav) > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.header :global(.travel-nav) > a[aria-current="page"] {
+  color: #0c6140;
+}
+.header :global(.travel-header-actions) {
+  gap: 25px;
+  flex-shrink: 0;
+}
+.lookup {
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.dropdown {
+  position: relative;
+  font-size: 13px;
+  font-weight: 650;
+}
+.dropdown summary {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.dropdown > div {
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  min-width: 220px;
+  background: #fff;
+  padding: 8px;
+  border: 1px solid #e0e8e1;
+  border-radius: 10px;
+  box-shadow: 0 12px 35px #183f321c;
+  color: #254d3a;
+}
+.dropdown > div a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.dropdown > div a:hover,
+.dropdown > div a:focus-visible {
+  background: #edf4ed;
+}
+.dropdown > div a[aria-current="true"] {
+  color: #0c6140;
+  background: #edf4ed;
+}
+.header :focus-visible {
+  outline: 2px solid #c27743;
+  outline-offset: 4px;
+}
+@media (max-width: 1250px) {
+  .header :global(.travel-header-inner) {
+    gap: 20px;
+  }
+  .header :global(.travel-nav) {
+    gap: 18px;
+    font-size: 12px;
+  }
+  .header :global(.travel-header-actions) {
+    gap: 17px;
+  }
+  .dropdown {
+    font-size: 12px;
+  }
+}
+@media (max-width: 1100px) {
+  .header :global(.travel-nav) {
+    display: none;
+  }
+  .header :global(.travel-menu) {
+    display: block;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .header :global(.travel-header-inner) {
+    width: calc(100% - 36px);
+  }
+}
+@media (max-width: 500px) {
+  .lookup {
+    display: none;
+  }
+  .header :global(.travel-header-actions) {
+    gap: 12px;
+  }
+}

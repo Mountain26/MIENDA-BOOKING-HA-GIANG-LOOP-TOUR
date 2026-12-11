@@ -1,0 +1,611 @@
+[
+  {
+    "route": "combos",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 1941.670000024546
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 1941.670000024546
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3062.3960000245456
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3062.3960000245456
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "bus-tickets",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2195.7429999942237
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2195.7429999942237
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3295.778999994224
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3295.778999994224
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "homestays",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2204.236000002138
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2204.236000002138
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3312.502000002138
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3312.502000002138
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "motorbike-rentals",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2174.9779999982807
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2174.9779999982807
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3291.6099999982807
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3291.6099999982807
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "easy-riders",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2208.423999997428
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2208.423999997428
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3316.5939999974275
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3316.5939999974275
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "transfers",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2204.193999999076
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2204.193999999076
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3320.7639999990765
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3320.7639999990765
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  },
+  {
+    "route": "tours",
+    "first": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2187.3909999882912
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 2187.3909999882912
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    },
+    "second": {
+      "scrollY": 0,
+      "objectTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "svgTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "animations": [
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3291.5589999882914
+        },
+        {
+          "name": "pjLgyG_landscape-mist",
+          "state": "running",
+          "currentTime": 3291.5589999882914
+        },
+        {
+          "name": "pjLgyG_object-arrive",
+          "state": "finished",
+          "currentTime": 1799.9999999999998
+        },
+        {
+          "name": "pjLgyG_landscape-veil",
+          "state": "finished",
+          "currentTime": 1850
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1000
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1100
+        },
+        {
+          "name": "pjLgyG_landscape-in",
+          "state": "finished",
+          "currentTime": 1200
+        }
+      ]
+    }
+  }
+]

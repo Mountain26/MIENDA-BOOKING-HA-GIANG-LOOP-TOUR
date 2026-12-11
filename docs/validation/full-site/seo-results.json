@@ -1,0 +1,83 @@
+{
+  "base": "http://localhost:3101",
+  "pages": [
+    {
+      "url": "/",
+      "title": "Hành trình Hà Giang theo cách của bạn | Booking Ha Giang Loop",
+      "canonical": "http://localhost:3101",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "http://localhost:3101"
+        },
+        {
+          "lang": "en",
+          "href": "http://localhost:3101/en"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "http://localhost:3101/opengraph-image",
+      "structured": []
+    },
+    {
+      "url": "/en",
+      "title": "Your journey through Ha Giang | Booking Ha Giang Loop",
+      "canonical": "http://localhost:3101/en",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "http://localhost:3101"
+        },
+        {
+          "lang": "en",
+          "href": "http://localhost:3101/en"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "http://localhost:3101/opengraph-image",
+      "structured": []
+    },
+    {
+      "url": "/tours/loop-3-ngay",
+      "title": "Hà Giang Loop · 3 ngày 2 đêm | Booking Ha Giang Loop",
+      "canonical": "http://localhost:3101/tours/loop-3-ngay",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "http://localhost:3101/tours/loop-3-ngay"
+        },
+        {
+          "lang": "en",
+          "href": "http://localhost:3101/en/tours/loop-3-ngay"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "http://localhost:3101/opengraph-image",
+      "structured": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/en/travel-guide/lich-trinh-3-ngay",
+      "title": "Three days along the Ha Giang Loop | Booking Ha Giang Loop",
+      "canonical": "http://localhost:3101/en/travel-guide/lich-trinh-3-ngay",
+      "alternates": [
+        {
+          "lang": "vi",
+          "href": "http://localhost:3101/travel-guide/lich-trinh-3-ngay"
+        },
+        {
+          "lang": "en",
+          "href": "http://localhost:3101/en/travel-guide/lich-trinh-3-ngay"
+        }
+      ],
+      "robots": "noindex, nofollow",
+      "og": "http://localhost:3101/opengraph-image",
+      "structured": [
+        "Article"
+      ]
+    }
+  ],
+  "passed": true,
+  "ogStatus": 200
+}

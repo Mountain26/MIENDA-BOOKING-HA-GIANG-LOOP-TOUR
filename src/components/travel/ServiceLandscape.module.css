@@ -1,0 +1,613 @@
+﻿.scene {
+  --landscape-depth: 0px;
+  position: relative;
+  height: 568px;
+  isolation: isolate;
+  overflow: hidden;
+  background: #b2c3ab;
+  color: #fff7e4;
+}
+.artStage {
+  position: absolute;
+  inset: 0 0 0 26%;
+  height: 100%;
+  z-index: 0;
+}
+.scene[data-mist="true"] {
+  background: #345653;
+}
+.scene[data-mist="true"] .artStage {
+  inset: 0 !important;
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    #153e32 0%,
+    #173e32ed 21%,
+    #214b3ebd 39%,
+    #214b3e24 65%,
+    transparent 85%
+  );
+}
+.content {
+  position: relative;
+  z-index: 5;
+  width: min(1200px, calc(100% - 80px));
+  margin: auto;
+  padding-top: 28px;
+  pointer-events: none;
+}
+.content a {
+  pointer-events: auto;
+}
+.content nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  color: #f2edce;
+  margin-bottom: 41px;
+}
+.content nav a:hover {
+  text-decoration: underline;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 17px;
+  color: #ecd39e;
+}
+.content h1 {
+  font-size: clamp(36px, 3.5vw, 53px);
+  line-height: 1.16;
+  letter-spacing: -1.8px;
+  font-weight: 800;
+  max-width: 540px;
+  margin: 0;
+  text-wrap: balance;
+  overflow: hidden;
+}
+.content h1 > span {
+  display: block;
+  animation: headline 1.2s 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.description {
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 430px;
+  color: #e3e7d3;
+  margin-top: 20px;
+  animation: copy-in 0.9s 0.55s both;
+}
+.explore {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 12px 0;
+  border-bottom: 1px solid #ead7af8c;
+  margin-top: 17px;
+}
+.storyLabel {
+  max-width: 390px;
+  font-size: 10px;
+  color: #e6ce9c;
+  margin-top: 30px;
+  letter-spacing: 0.4px;
+}
+.mist,
+.mistTwo {
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+  width: 140%;
+  height: 95px;
+  bottom: 34px;
+  left: -20%;
+  background: radial-gradient(ellipse, #ebedce6e, transparent 67%);
+  animation: mist-drift 54s ease-in-out infinite alternate;
+  filter: blur(4px);
+}
+.mistTwo {
+  bottom: -55px;
+  height: 145px;
+  animation-duration: 78s;
+  animation-direction: alternate-reverse;
+  background: radial-gradient(ellipse, #f7f6eeed, transparent 70%);
+  z-index: 4;
+}
+.curtainLeft,
+.curtainRight {
+  position: absolute;
+  z-index: 4;
+  pointer-events: none;
+  top: -10%;
+  width: 70%;
+  height: 120%;
+  background: radial-gradient(
+    ellipse,
+    #f1f2df 8%,
+    #e1ead5bb 42%,
+    transparent 71%
+  );
+  filter: blur(9px);
+}
+.curtainLeft {
+  left: -20%;
+  animation: curtain-left 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.curtainRight {
+  right: -20%;
+  animation: curtain-right 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.controls {
+  position: absolute;
+  bottom: 50px;
+  right: max(28px, calc((100vw - 1240px) / 2));
+  z-index: 6;
+  display: flex;
+  gap: 7px;
+}
+.controls button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #fbf3dce8;
+  color: #274f3a;
+  border: 1px solid #abbc98;
+  border-radius: 30px;
+  padding: 8px 11px;
+  font-size: 9px;
+  cursor: pointer;
+  min-height: 35px;
+}
+.controls button:focus-visible,
+.explore:focus-visible {
+  outline: 3px solid #e7bb76;
+  outline-offset: 4px;
+}
+.scene[data-paused="true"] .artStage *,
+.scene[data-active="false"] .artStage *,
+.scene[data-paused="true"] .mist,
+.scene[data-active="false"] .mist,
+.scene[data-paused="true"] .mistTwo,
+.scene[data-active="false"] .mistTwo {
+  animation-play-state: paused !important;
+}
+.scene[data-service="homestays"] {
+  height: 540px;
+  background: #d4c59c;
+}
+.scene[data-service="homestays"] .shade {
+  background: linear-gradient(
+    90deg,
+    #3e5033,
+    #435c39ed 24%,
+    #6174447a 47%,
+    transparent 74%
+  );
+}
+.scene[data-service="homestays"] .artStage {
+  left: 22%;
+}
+.scene[data-service="bus-tickets"] {
+  height: 525px;
+  background: #193c42;
+}
+.scene[data-service="bus-tickets"] .shade {
+  background: linear-gradient(
+    90deg,
+    #142f35 6%,
+    #16343ded 29%,
+    #193b4561 55%,
+    transparent 80%
+  );
+}
+.scene[data-service="motorbike-rentals"] {
+  height: 550px;
+}
+.scene[data-service="motorbike-rentals"] .artStage {
+  left: 17%;
+}
+.scene[data-service="easy-riders"] .artStage {
+  left: 15%;
+}
+.scene[data-service="transfers"] {
+  height: 510px;
+}
+.scene[data-service="transfers"] .shade {
+  background: linear-gradient(
+    90deg,
+    #264b40,
+    #31584aed 26%,
+    #4b786852 55%,
+    transparent
+  );
+}
+.scene[data-service="combos"] {
+  height: 580px;
+}
+.scene[data-service="combos"] .artStage {
+  left: 19%;
+}
+.scene[data-service="tours"] .artStage {
+  left: 24%;
+}
+@keyframes headline {
+  from {
+    transform: translateY(110%) rotate(2deg);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes mist-drift {
+  from {
+    transform: translateX(-16%);
+  }
+  to {
+    transform: translateX(16%);
+  }
+}
+@keyframes curtain-left {
+  0% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateX(-96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes curtain-right {
+  0% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateX(96%) scale(1.2);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@media (min-width: 1600px) {
+  .artStage {
+    left: 30%;
+  }
+  .content {
+    padding-top: 35px;
+  }
+}
+@media (max-width: 1050px) {
+  .content h1 {
+    font-size: 43px;
+    max-width: 450px;
+  }
+  .description {
+    max-width: 350px;
+  }
+  .artStage {
+    left: 17%;
+  }
+  .controls span {
+    display: none;
+  }
+  .content {
+    width: calc(100% - 48px);
+  }
+}
+@media (max-width: 767px) {
+  .scene,
+  .scene[data-service] {
+    height: 625px;
+  }
+  .scene[data-service="bus-tickets"],
+  .scene[data-service="transfers"] {
+    height: 600px;
+  }
+  .scene[data-service="homestays"] {
+    height: 615px;
+  }
+  .scene[data-service="combos"] {
+    height: 635px;
+  }
+  .content {
+    width: calc(100% - 36px);
+    padding-top: 20px;
+  }
+  .content nav {
+    font-size: 9px;
+    margin-bottom: 22px;
+    gap: 8px;
+  }
+  .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    margin-bottom: 13px;
+  }
+  .content h1 {
+    font-size: 34px;
+    letter-spacing: -1.2px;
+    max-width: 355px;
+    line-height: 1.16;
+  }
+  .description {
+    font-size: 12px;
+    line-height: 1.75;
+    max-width: 340px;
+    margin-top: 15px;
+  }
+  .explore {
+    font-size: 11px;
+    margin-top: 6px;
+    padding: 9px 0;
+    gap: 20px;
+  }
+  .storyLabel {
+    display: none;
+  }
+  .scene .artStage {
+    inset: auto -8% 0 -8%;
+    height: 320px;
+  }
+  .scene[data-service="homestays"] .artStage {
+    height: 340px;
+    left: -18%;
+    right: -6%;
+  }
+  .scene[data-service="bus-tickets"] .artStage {
+    height: 300px;
+    left: -18%;
+    right: -8%;
+  }
+  .scene[data-service="motorbike-rentals"] .artStage {
+    left: -18%;
+    right: -8%;
+    height: 330px;
+  }
+  .scene[data-service="easy-riders"] .artStage {
+    left: -12%;
+    right: -8%;
+    height: 330px;
+  }
+  .scene[data-service="transfers"] .artStage {
+    left: -12%;
+    height: 300px;
+  }
+  .scene .shade {
+    background: linear-gradient(
+      180deg,
+      #173e32 0%,
+      #214b3e 37%,
+      #214b3e80 48%,
+      transparent 66%
+    );
+  }
+  .scene[data-service="homestays"] .shade {
+    background: linear-gradient(
+      180deg,
+      #435539 0%,
+      #435539 37%,
+      #43553980 49%,
+      transparent 66%
+    );
+  }
+  .scene[data-service="bus-tickets"] .shade {
+    background: linear-gradient(
+      180deg,
+      #142f35 0%,
+      #142f35 39%,
+      #142f3580 51%,
+      transparent 69%
+    );
+  }
+  .scene[data-service="transfers"] .shade {
+    background: linear-gradient(
+      180deg,
+      #264b40 0%,
+      #264b40 36%,
+      #264b4080 49%,
+      transparent 65%
+    );
+  }
+  .mist,
+  .mistTwo {
+    filter: none;
+    height: 70px;
+    bottom: 12px;
+  }
+  .mistTwo {
+    bottom: -42px;
+    height: 100px;
+  }
+  .controls {
+    right: 16px;
+    bottom: 43px;
+    gap: 6px;
+  }
+  .controls button {
+    padding: 7px 9px;
+    min-height: 32px;
+  }
+  .curtainLeft,
+  .curtainRight {
+    filter: blur(4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene * {
+    animation: none !important;
+  }
+  .curtainLeft,
+  .curtainRight,
+  .controls {
+    display: none;
+  }
+  .content h1 > span,
+  .description {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* Iteration 2: keep the complete focal object inside the phone crop, reduce empty sky. */
+@media (max-width: 767px) {
+  .scene,
+  .scene[data-service] {
+    height: 555px;
+  }
+  .scene[data-service="homestays"] {
+    height: 550px;
+  }
+  .scene[data-service="bus-tickets"],
+  .scene[data-service="transfers"] {
+    height: 535px;
+  }
+  .scene[data-service="combos"] {
+    height: 565px;
+  }
+  .scene .artStage {
+    height: 320px;
+    left: -8%;
+    right: -8%;
+  }
+  .scene[data-service="homestays"] .artStage {
+    height: 330px;
+    left: -8%;
+    right: -8%;
+  }
+  .scene[data-service="bus-tickets"] .artStage,
+  .scene[data-service="transfers"] .artStage {
+    height: 295px;
+    left: -8%;
+    right: -8%;
+  }
+  .scene[data-service="motorbike-rentals"] .artStage,
+  .scene[data-service="easy-riders"] .artStage {
+    height: 320px;
+    left: -8%;
+    right: -8%;
+  }
+  .scene .shade {
+    background: linear-gradient(
+      180deg,
+      #173e32 0%,
+      #214b3e 35%,
+      #214b3e99 48%,
+      transparent 69%
+    );
+  }
+  .scene[data-service="homestays"] .shade {
+    background: linear-gradient(
+      180deg,
+      #435539 0%,
+      #435539 35%,
+      #43553988 50%,
+      transparent 70%
+    );
+  }
+  .scene[data-service="bus-tickets"] .shade {
+    background: linear-gradient(
+      180deg,
+      #142f35 0%,
+      #142f35 36%,
+      #142f3588 50%,
+      transparent 72%
+    );
+  }
+  .scene[data-service="transfers"] .shade {
+    background: linear-gradient(
+      180deg,
+      #264b40 0%,
+      #264b40 35%,
+      #264b4088 49%,
+      transparent 70%
+    );
+  }
+  .controls {
+    bottom: 35px;
+  }
+  .description {
+    font-size: 11px;
+  }
+  .content h1 {
+    font-size: 32px;
+  }
+  .explore {
+    font-size: 10px;
+    padding: 7px 0;
+  }
+}
+/* Independent review repairs: complete moon, grounded wheels, clear scene controls. */
+@media (max-width: 767px) {
+  .scene .artStage,
+  .scene[data-service] .artStage {
+    left: 0;
+    right: 0;
+    bottom: 25px;
+  }
+  .scene[data-service="combos"] .artStage {
+    height: 315px;
+  }
+  .scene .controls {
+    left: 16px;
+    right: auto;
+    bottom: 43px;
+  }
+  .controls button {
+    background: #fcf4e1f5;
+    box-shadow: 0 2px 8px #153d2914;
+  }
+  .scene[data-service="motorbike-rentals"] .artStage {
+    height: 300px;
+  }
+}
+/* Third-pass staging: reveal the subject above the form rather than in its shadow. */
+.mist {
+  opacity: 0.55;
+}
+.mistTwo {
+  opacity: 0.62;
+}
+.scene[data-service="easy-riders"] .artStage {
+  left: 26%;
+}
+@media (min-width: 768px) {
+  .scene[data-service="easy-riders"] .artStage {
+    transform: translateY(-14px);
+  }
+  .scene[data-service="motorbike-rentals"] .artStage {
+    transform: translateY(-10px);
+  }
+}
+@media (max-width: 767px) {
+  .scene[data-service="easy-riders"] .artStage {
+    left: 0;
+    right: 0;
+  }
+  .scene .artStage {
+    bottom: 32px;
+  }
+  .scene .mistTwo {
+    opacity: 0.45;
+  }
+  .controls {
+    bottom: 39px;
+  }
+}

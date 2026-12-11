@@ -1,0 +1,33 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import { chromium } from '../temp/browser/node_modules/playwright/index.mjs';
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const out = process.env.QA_OUTPUT || 'docs/research/stay-local';
+await fs.mkdir(out, { recursive: true });
+await fs.mkdir(out,{recursive:true});
+const base=process.env.PREVIEW_URL||'http://localhost:3102';
+const results=[];
+const date=offset=>{const value=new Date();value.setDate(value.getDate()+offset);return `${value.getFullYear()}-${String(value.getMonth()+1).padStart(2,'0')}-${String(value.getDate()).padStart(2,'0')}`;};
+for(const width of [1440,390]){
+ const page=await browser.newPage({viewport:{width,height:1000}});
+ const errors=[];page.on('pageerror',error=>errors.push(error.message));
+ await page.goto(`${base}/homestays`);await page.locator('#stay-title').waitFor({state:'visible'});await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(600);
+ assert.equal(await page.locator('[data-product-id]').count(),2);
+ await page.screenshot({path:`${out}/${width}-local-top.png`});await page.screenshot({path:`${out}/${width}-local-full.png`,fullPage:true});
+ const form=page.locator('#service-search');await form.getByRole('button',{name:'Tìm homestay mẫu',exact:true}).click();await form.getByRole('alert').waitFor({state:'visible'});
+ await form.getByLabel('Ngày nhận phòng',{exact:true}).fill(date(10));await form.getByLabel('Ngày trả phòng',{exact:true}).fill(date(13));await form.getByRole('button',{name:'Tìm homestay mẫu',exact:true}).click();assert.equal(await form.getByRole('alert').count(),0);
+ await page.getByRole('button',{name:/^Theo phòng/}).click();assert.equal(await page.locator('[data-room-id]').count(),4);
+ if(width===390)await page.getByRole('button',{name:'Bộ lọc',exact:true}).click();
+ await page.getByLabel('Sức chứa phòng',{exact:true}).selectOption('3');assert.equal(await page.locator('[data-room-id]').count(),2);
+ await page.getByRole('button',{name:'Xóa bộ lọc',exact:true}).click();assert.equal(await page.locator('[data-room-id]').count(),4);
+ await page.getByRole('button',{name:/^Theo nơi ở/}).click();assert.equal(await page.locator('[data-product-id]').count(),2);
+ const sidebar=page.getByRole('complementary',{name:'Bộ lọc nơi ở'});await sidebar.getByLabel('Du Già',{exact:true}).check();assert.equal(await page.locator('[data-product-id]').count(),1);
+ await page.getByRole('button',{name:'Xóa bộ lọc',exact:true}).click();assert.equal(await page.locator('[data-product-id]').count(),2);
+ await page.getByRole('button',{name:'Sơ đồ khu vực',exact:true}).click();const overview=page.getByRole('region',{name:'Sơ đồ khu vực minh họa'});await overview.getByRole('button',{name:/Du Già/}).click();assert.equal(await page.locator('[data-product-id]').count(),1);
+ const card=page.locator('[data-product-id]').first();const before=await card.locator('img').getAttribute('src');await card.getByRole('button',{name:'Ảnh tiếp',exact:true}).click();assert.notEqual(await card.locator('img').getAttribute('src'),before);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await page.goto(`${base}/en/homestays`);await page.locator('#stay-title').waitFor({state:'visible'});assert.equal(await page.locator('[data-product-id]').count(),2);await page.getByRole('button',{name:/^By room/}).click();assert.equal(await page.locator('[data-room-id]').count(),4);
+ await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('[aria-labelledby="stay-title"]').evaluate(el=>el.getAnimations({subtree:true}).filter(a=>a.playState==='running').length),0);
+ assert.deepEqual(errors,[]);results.push({width,overflow:false,errors,checks:['date-validation','stay-dates','room-view','capacity-filter','reset','area-filter','illustrative-area-selector','gallery','English','reduced-motion']});await page.close();console.log(`PASS stay ${width}`);
+}
+await browser.close();await fs.writeFile(`${out}/local-results.json`,JSON.stringify({base,results},null,2));

@@ -1,0 +1,27 @@
+.lab { background: #f7f6ee; color: #163e2e; min-height: 100vh; }
+.header { max-width: 1320px; margin: auto; padding: 28px 24px; }
+.header h1 { font-size: clamp(25px, 4vw, 40px); margin: 16px 0 8px; }
+.header p { font-size: 14px; line-height: 1.7; }
+.header a { text-decoration: underline; text-underline-offset: 4px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 10px; }
+.controls button { border: 1px solid #163e2e55; border-radius: 8px; padding: 10px 14px; cursor: pointer; background: #fffdf8; font-size: 13px; min-height: 44px; }
+.controls button[aria-pressed="true"] { background: #163e2e; color: white; }
+.controls button:focus-visible, .lab a:focus-visible { outline: 3px solid #bd653e; outline-offset: 4px; }
+.note { min-height: 24px; }
+.grid { display: grid; gap: 16px; padding: 0 16px; }
+.grid[data-comparison="true"] { grid-template-columns: 1fr 1fr; }
+.frame { position: relative; isolation: isolate; overflow: hidden; height: 580px; border-radius: 12px; background: #254d40; }
+.frame > img { object-fit: cover; object-position: 54% 48%; }
+.shade { position: absolute; inset: 0; z-index: 3; pointer-events: none; background: linear-gradient(90deg, #0b3025ad, #0b302510); }
+.copy { position: relative; z-index: 5; padding: clamp(24px, 5vw, 72px); padding-top: 140px; color: #fffdf3; }
+.copy > span { font-size: 11px; letter-spacing: 3px; }
+.copy h2 { font-size: clamp(30px, 4.3vw, 64px); line-height: 1.22; margin: 24px 0 28px; letter-spacing: -1px; }
+.copy em { color: #f5ce97; font-family: var(--font-lora), Georgia, serif; font-weight: 400; }
+.copy a { display: inline-flex; padding: 13px 18px; background: #efd0a6; color: #163e2e; border-radius: 6px; font-size: 13px; }
+.label { position: absolute; bottom: 20px; right: 20px; z-index: 5; background: #163e2ee8; color: #fffdf3; border-radius: 20px; padding: 8px 14px; font-size: 11px; }
+@media (max-width: 800px) {
+  .grid[data-comparison="true"] { grid-template-columns: 1fr; }
+  .frame { height: 530px; }
+  .copy { padding-top: 130px; }
+  .copy h2 { font-size: 36px; }
+}

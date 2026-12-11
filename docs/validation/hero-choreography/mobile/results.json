@@ -1,0 +1,35 @@
+{
+  "pages": [
+    [
+      "stay",
+      "/homestays"
+    ],
+    [
+      "cabin",
+      "/bus-tickets"
+    ],
+    [
+      "rental",
+      "/motorbike-rentals"
+    ],
+    [
+      "tours",
+      "/en/tours"
+    ],
+    [
+      "riders",
+      "/en/easy-riders"
+    ],
+    [
+      "transfers",
+      "/en/transfers"
+    ]
+  ],
+  "times": [
+    1000,
+    6000,
+    12000,
+    22000
+  ],
+  "errors": []
+}

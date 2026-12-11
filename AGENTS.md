@@ -1,6 +1,6 @@
 <!-- BEGIN:nextjs-agent-rules -->
 
-# This is NOT the Next.js you know
+## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
@@ -68,3 +68,21 @@ scripts/            # Asset download scripts
 ## Agent Workflow
 - Edit `.agents/skills/clone-website/` for cloning-workflow changes. It is the canonical skill used by Codex, Cursor, and OpenCode.
 - Keep `.claude/commands/clone-website.md` as a thin Claude Code bridge to the canonical skill; do not duplicate the workflow there.
+
+## Persistent project context — read before working
+
+This repository is now an original Ha Giang frontend project. The template descriptions above are scaffolding history, not proof of deployed services or approved business operations. Preserve the generated Next.js rules and the canonical skill instructions.
+
+- Start with [SESSION_HANDOFF](docs/SESSION_HANDOFF.md) and [PROJECT_CONTEXT](docs/PROJECT_CONTEXT.md), then read [PROGRESS](docs/PROGRESS.md), [ARCHITECTURE](docs/ARCHITECTURE.md) and [DECISIONS](docs/DECISIONS.md).
+- Verify `git status --short` and relevant code before editing. Much of the current implementation is uncommitted/untracked; preserve it. Work inside `hagiang-booking`, even if the terminal opens in its parent directory.
+- For visual/motion work, read [the existing animation audit](docs/research/animation-audit.md) and [Phase 1 implementation notes](docs/implementation/phase1-homepage.md). Reuse captured evidence; do not copy the audit into new documents or present inferred behavior as observed.
+- Latest hero/journey changes and reference/before/after evidence are in [the scoped revision](docs/implementation/hero-journey-revision.md). Its 24s scene cycle is original choreography, not an audited source duration.
+- Latest user-authorized scope is the full bilingual customer site and isolated local demo administration; see [full-site plan](docs/implementation/full-site-plan.md). Public launch brand is **Booking Ha Giang Loop**. MIENDA is a future independent brand, not public branding. Preserve the original homepage motion.
+- No online payments or live provider integration. Booking requests persist only non-sensitive synthetic demo selections locally; never collect real customer details or imply delivery to staff/reservation confirmation. Thuận Thực is the confirmed strategic partner operated by the owner's brother; routes, inventory, timetables, fares and fleet data remain unverified. Do not invent them.
+- Current user instructions take precedence over historical plans and template emulation defaults. Context files record evidence and scope; they do not authorize additional implementation or publication.
+
+### Required session maintenance
+
+After **each substantial implementation task**, update `docs/PROGRESS.md` and `docs/SESSION_HANDOFF.md` before the final response. Update `docs/DECISIONS.md` whenever a significant architectural/design decision changes. Keep `PROJECT_CONTEXT.md` and `ARCHITECTURE.md` aligned when requirements or implemented structure change.
+
+Record the date, completed work, unfinished work, actual tests/results, blockers and precise next steps. Label confirmed requirements, implementation choices, assumptions and proposals separately. Link evidence instead of duplicating it; never turn a proposal into a completed feature or a passing mock test into a production-readiness claim. Do not record secrets, private endpoints, customer data or personal information in these documents.

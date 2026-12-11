@@ -1,0 +1,2270 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 1000,
+      "name": "desktop"
+    },
+    "url": "https://taxuabooking.com/homestay",
+    "samples": [
+      {
+        "label": "top",
+        "screenshot": "screenshots/homestay-adaptive-desktop-top.png",
+        "scrollY": 0,
+        "height": 9456,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 178
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6026.75
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 8087.515625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 8087.515625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Khám phá",
+            "y": 8735.890625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 9180.890625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 9180.890625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-660",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-660.png",
+        "scrollY": 660,
+        "height": 9456,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6026.75
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 8087.515625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 8087.515625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Khám phá",
+            "y": 8735.890625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 9180.890625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 9180.890625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-1760",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-1760.png",
+        "scrollY": 1760,
+        "height": 9456,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6026.75
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 8087.515625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 8087.515625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Khám phá",
+            "y": 8735.890625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 9180.890625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 9180.890625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-2860",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-2860.png",
+        "scrollY": 2860,
+        "height": 9456,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6026.75
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 8087.515625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 8087.515625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Khám phá",
+            "y": 8735.890625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 9180.890625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 9180.890625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-3960",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-3960.png",
+        "scrollY": 3960,
+        "height": 9456,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6026.75
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 8087.515625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 8087.515625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 8735.890625
+          },
+          {
+            "text": "Khám phá",
+            "y": 8735.890625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 9180.890625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 9180.890625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-5060",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-5060.png",
+        "scrollY": 5060,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-6160",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-6160.png",
+        "scrollY": 6160,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-7260",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-7260.png",
+        "scrollY": 7260,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-8360",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-8360.png",
+        "scrollY": 8360,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-9460",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-9460.png",
+        "scrollY": 9460,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-10560",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-10560.png",
+        "scrollY": 10560,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-11660",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-11660.png",
+        "scrollY": 11660,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-12760",
+        "screenshot": "screenshots/homestay-adaptive-desktop-y-12760.png",
+        "scrollY": 12760,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "bottom",
+        "screenshot": "screenshots/homestay-adaptive-desktop-bottom.png",
+        "scrollY": 13204,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-0",
+        "screenshot": "screenshots/homestay-adaptive-desktop-reverse-0.png",
+        "scrollY": 13204,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-1",
+        "screenshot": "screenshots/homestay-adaptive-desktop-reverse-1.png",
+        "scrollY": 13204,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-2",
+        "screenshot": "screenshots/homestay-adaptive-desktop-reverse-2.png",
+        "scrollY": 13204,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-3",
+        "screenshot": "screenshots/homestay-adaptive-desktop-reverse-3.png",
+        "scrollY": 13204,
+        "height": 14204,
+        "width": 1440,
+        "viewportHeight": 1000,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 343
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 810
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 10774.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 12835.015625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 12835.015625
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Liên hệ",
+            "y": 13483.390625
+          },
+          {
+            "text": "Khám phá",
+            "y": 13483.390625
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 13928.390625
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13928.390625
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "status": 200,
+    "reachedBottom": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "name": "mobile"
+    },
+    "url": "https://taxuabooking.com/homestay",
+    "samples": [
+      {
+        "label": "top",
+        "screenshot": "screenshots/homestay-adaptive-mobile-top.png",
+        "scrollY": 0,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 140
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-660",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-660.png",
+        "scrollY": 660,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-1540",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-1540.png",
+        "scrollY": 1540,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-2420",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-2420.png",
+        "scrollY": 2420,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-3300",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-3300.png",
+        "scrollY": 3300,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-4180",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-4180.png",
+        "scrollY": 4180,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-5060",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-5060.png",
+        "scrollY": 5060,
+        "height": 13525,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 6788.25
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 10675.4375
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 11288.3125
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 12038.8125
+          },
+          {
+            "text": "Liên hệ",
+            "y": 12274.8125
+          },
+          {
+            "text": "Khám phá",
+            "y": 12454.8125
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 12899.8125
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 13115.8125
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-5940",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-5940.png",
+        "scrollY": 5940,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-6820",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-6820.png",
+        "scrollY": 6820,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-7700",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-7700.png",
+        "scrollY": 7700,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-8580",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-8580.png",
+        "scrollY": 8580,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-9460",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-9460.png",
+        "scrollY": 9460,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-10340",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-10340.png",
+        "scrollY": 10340,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-11220",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-11220.png",
+        "scrollY": 11220,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-12100",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-12100.png",
+        "scrollY": 12100,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-12980",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-12980.png",
+        "scrollY": 12980,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-13860",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-13860.png",
+        "scrollY": 13860,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-14740",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-14740.png",
+        "scrollY": 14740,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-15620",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-15620.png",
+        "scrollY": 15620,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-16500",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-16500.png",
+        "scrollY": 16500,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "y-17380",
+        "screenshot": "screenshots/homestay-adaptive-mobile-y-17380.png",
+        "scrollY": 17380,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "bottom",
+        "screenshot": "screenshots/homestay-adaptive-mobile-bottom.png",
+        "scrollY": 17477,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-0",
+        "screenshot": "screenshots/homestay-adaptive-mobile-reverse-0.png",
+        "scrollY": 17477,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-1",
+        "screenshot": "screenshots/homestay-adaptive-mobile-reverse-1.png",
+        "scrollY": 17477,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-2",
+        "screenshot": "screenshots/homestay-adaptive-mobile-reverse-2.png",
+        "scrollY": 16997,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      },
+      {
+        "label": "reverse-3",
+        "screenshot": "screenshots/homestay-adaptive-mobile-reverse-3.png",
+        "scrollY": 16757,
+        "height": 18321,
+        "width": 390,
+        "viewportHeight": 844,
+        "headings": [
+          {
+            "text": "Homestay Tà Xùa · giá & phòng trống theo ngày",
+            "y": 305
+          },
+          {
+            "text": "46 homestay phù hợp",
+            "y": 1067.25
+          },
+          {
+            "text": "Tất cả homestay tại Tà Xùa",
+            "y": 11583.875
+          },
+          {
+            "text": "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+            "y": 15471.0625
+          },
+          {
+            "text": "Câu hỏi thường gặp",
+            "y": 16083.9375
+          },
+          {
+            "text": "Dịch vụ",
+            "y": 16834.4375
+          },
+          {
+            "text": "Liên hệ",
+            "y": 17070.4375
+          },
+          {
+            "text": "Khám phá",
+            "y": 17250.4375
+          },
+          {
+            "text": "Homestay mới tại Tà Xùa",
+            "y": 17695.4375
+          },
+          {
+            "text": "Điểm tham quan Tà Xùa",
+            "y": 17911.4375
+          }
+        ],
+        "overflow": false
+      }
+    ],
+    "status": 200,
+    "reachedBottom": true
+  }
+]

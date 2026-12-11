@@ -1,0 +1,390 @@
+﻿.canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+.lamp {
+  filter: drop-shadow(0 0 4px #ffe6a3);
+}
+.beam {
+  animation: lamp-beam 4.5s ease-in-out infinite alternate;
+}
+@keyframes lamp-beam {
+  from {
+    opacity: 0.1;
+  }
+  to {
+    opacity: 0.22;
+  }
+}
+.far {
+  transform: translateY(calc(var(--landscape-depth, 0px) * 0.12));
+}
+.middle {
+  transform: translateY(calc(var(--landscape-depth, 0px) * 0.06));
+}
+.foreground {
+  transform: translateY(calc(var(--landscape-depth, 0px) * -0.08));
+}
+.busTravel {
+  offset-path: path("M-50 605L1060 451");
+  --dwell: 66%;
+}
+.bikeDepart {
+  offset-path: path("M239 650Q540 432 1060 490");
+  --dwell: 62%;
+}
+.riderJourney {
+  offset-path: path("M-40 650C300 540 720 610 1080 470");
+  --dwell: 65%;
+}
+.carPickup {
+  offset-path: path("M-30 584Q510 438 1080 527");
+  --dwell: 65%;
+}
+.busTravel,
+.bikeDepart,
+.riderJourney,
+.carPickup {
+  offset-rotate: auto;
+  offset-distance: var(--dwell, 50%);
+  animation: road-run 24s cubic-bezier(0.3, 0, 0.2, 1) infinite both;
+}
+@keyframes road-run {
+  0%,
+  3% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  20%,
+  64% {
+    offset-distance: var(--dwell, 50%);
+    opacity: 1;
+  }
+  84% {
+    opacity: 1;
+  }
+  88%,
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+.pickupGuest {
+  opacity: 0;
+  animation: guest-pickup 24s ease-in-out infinite both;
+}
+.hostWalk {
+  opacity: 0;
+  animation: host-arrive 24s ease-in-out infinite both;
+}
+.bikeGuest {
+  opacity: 0;
+  animation: bike-guest 24s ease-in-out infinite both;
+}
+.stayGuest {
+  opacity: 0;
+  animation: stay-guest 24s ease-in-out infinite both;
+}
+.laundry {
+  transform-origin: 545px 399px;
+  animation: cloth-sway 5s ease-in-out infinite alternate;
+}
+.explorer {
+  opacity: 0;
+  animation: explorer-arrive 24s ease-in-out infinite both;
+}
+.routeDot {
+  animation: route-glow 4s ease-in-out infinite alternate;
+}
+.comboBus {
+  animation: combo-bus 24s cubic-bezier(0.3, 0, 0.2, 1) infinite both;
+}
+.busDoor {
+  transform-box: fill-box;
+  transform-origin: right;
+  animation: door-open 24s linear infinite both;
+}
+.passenger {
+  opacity: 0;
+  animation: passenger-walk 24s ease-in-out infinite both;
+}
+.person1 {
+  animation-delay: 0.7s;
+}
+.person2 {
+  animation-delay: 1.4s;
+}
+@keyframes combo-bus {
+  0%,
+  3% {
+    transform: translate(-650px, 60px);
+  }
+  20%,
+  65% {
+    transform: none;
+  }
+  88%,
+  100% {
+    transform: translate(690px, 30px);
+  }
+}
+@keyframes door-open {
+  0%,
+  23%,
+  60%,
+  100% {
+    transform: scaleX(1);
+  }
+  27%,
+  57% {
+    transform: scaleX(0.12);
+  }
+}
+@keyframes passenger-walk {
+  0%,
+  28% {
+    opacity: 0;
+    transform: translate(0, -5px);
+  }
+  30% {
+    opacity: 1;
+    transform: none;
+  }
+  50% {
+    opacity: 1;
+    transform: translate(172px, -16px);
+  }
+  58%,
+  100% {
+    opacity: 0;
+    transform: translate(183px, -26px);
+  }
+}
+@keyframes guest-pickup {
+  0%,
+  24% {
+    opacity: 0;
+    transform: translate(40px, 0);
+  }
+  30% {
+    opacity: 1;
+    transform: translate(40px, 0);
+  }
+  48%,
+  60% {
+    opacity: 1;
+    transform: translate(-120px, 4px);
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: translate(-140px, 6px);
+  }
+}
+@keyframes host-arrive {
+  0%,
+  4% {
+    opacity: 0;
+    transform: translate(-240px, 18px);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-240px, 18px);
+  }
+  26%,
+  62% {
+    opacity: 1;
+    transform: none;
+  }
+  76%,
+  100% {
+    opacity: 0;
+    transform: translate(84px, -6px);
+  }
+}
+@keyframes bike-guest {
+  0%,
+  24% {
+    opacity: 0;
+    transform: translate(150px, 0);
+  }
+  30% {
+    opacity: 1;
+    transform: translate(150px, 0);
+  }
+  48%,
+  60% {
+    opacity: 1;
+    transform: none;
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: translate(-40px, -8px);
+  }
+}
+@keyframes stay-guest {
+  0%,
+  6% {
+    opacity: 0;
+    transform: translate(-190px, 26px);
+  }
+  14% {
+    opacity: 1;
+    transform: translate(-190px, 26px);
+  }
+  32%,
+  60% {
+    opacity: 1;
+    transform: none;
+  }
+  72%,
+  100% {
+    opacity: 0;
+    transform: translate(96px, -26px);
+  }
+}
+@keyframes explorer-arrive {
+  0%,
+  4% {
+    opacity: 0;
+    transform: translate(-260px, 24px);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-260px, 24px);
+  }
+  26%,
+  64% {
+    opacity: 1;
+    transform: none;
+  }
+  78%,
+  100% {
+    opacity: 0;
+    transform: translate(170px, -26px);
+  }
+}
+@keyframes cloth-sway {
+  to {
+    transform: skewX(-4deg);
+  }
+}
+@keyframes explore-walk {
+  to {
+    transform: translate(42px, -13px);
+  }
+}
+@keyframes route-glow {
+  to {
+    opacity: 0.55;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .canvas * {
+    animation: none !important;
+  }
+  .passenger {
+    opacity: 1;
+  }
+  .person1 {
+    transform: translate(45px, -4px) !important;
+  }
+  .person2 {
+    transform: translate(80px, -8px) !important;
+  }
+  .far,
+  .middle,
+  .foreground {
+    transform: none;
+  }
+}
+/* Wheels and walking rigs have separate local articulation. Door only opens at combo stop. */
+.wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheel-turn 0.9s linear infinite;
+}
+.legs {
+  transform-box: fill-box;
+  transform-origin: top;
+  animation: walk-gait 0.55s ease-in-out infinite alternate;
+}
+.busTravel .wheel,
+.bikeDepart .wheel,
+.riderJourney .wheel {
+  animation: travel-wheel 24s linear infinite;
+}
+@keyframes wheel-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes travel-wheel {
+  0% {
+    transform: rotate(0);
+  }
+  20%,
+  64% {
+    transform: rotate(900deg);
+  }
+  88%,
+  100% {
+    transform: rotate(1800deg);
+  }
+}
+@keyframes walk-gait {
+  from {
+    transform: skewX(-7deg);
+  }
+  to {
+    transform: skewX(7deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .canvas .wheel,
+  .canvas .legs {
+    animation: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .busTravel,
+  .bikeDepart,
+  .riderJourney,
+  .carPickup,
+  .pickupGuest,
+  .hostWalk,
+  .laundry,
+  .explorer,
+  .routeDot,
+  .comboBus,
+  .busDoor,
+  .passenger,
+  .bikeGuest,
+  .stayGuest,
+  .wheel,
+  .legs {
+    animation: none !important;
+    transform: none;
+  }
+  .pickupGuest,
+  .hostWalk,
+  .bikeGuest,
+  .stayGuest,
+  .explorer,
+  .passenger {
+    opacity: 1;
+  }
+  .person1 {
+    transform: translate(45px, -4px) !important;
+  }
+  .person2 {
+    transform: translate(80px, -8px) !important;
+  }
+}

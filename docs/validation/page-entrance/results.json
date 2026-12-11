@@ -1,0 +1,477 @@
+{
+  "results": [
+    {
+      "path": "/motorbike-rentals",
+      "label": "rental",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.996053",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0868396)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.986373",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.299805)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0.968088",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.702074)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0.936606",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.39466)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "RentalPage-module__zlylZG__search page-in page-in-5",
+          "opacity": "0.883129",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.57116)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "RentalPage-module__zlylZG__heading page-in page-in-6",
+          "opacity": "0.788427",
+          "transform": "matrix(1, 0, 0, 1, 0, 4.65461)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/homestays",
+      "label": "stay",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.888684",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.44894)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.798567",
+          "transform": "matrix(1, 0, 0, 1, 0, 4.43152)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0.625907",
+          "transform": "matrix(1, 0, 0, 1, 0, 8.23005)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0.299928",
+          "transform": "matrix(1, 0, 0, 1, 0, 15.4016)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "StayPage-module__0loSJa__search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "StayPage-module__0loSJa__heading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/bus-tickets",
+      "label": "cabin",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.948949",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.12312)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.904197",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.10767)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0.826495",
+          "transform": "matrix(1, 0, 0, 1, 0, 3.81711)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0.681034",
+          "transform": "matrix(1, 0, 0, 1, 0, 7.01725)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "CabinPage-module__mfKOqq__search page-in page-in-5",
+          "opacity": "0.396189",
+          "transform": "matrix(1, 0, 0, 1, 0, 13.2839)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "CabinPage-module__mfKOqq__resultHeading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/combos",
+      "label": "combo",
+      "early": [
+        {
+          "cls": "page-in page-in-1",
+          "opacity": "0.51038",
+          "transform": "matrix(1, 0, 0, 1, 0, 10.7716)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "page-in page-in-2",
+          "opacity": "0.131564",
+          "transform": "matrix(1, 0, 0, 1, 0, 19.1056)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "page-in page-in-3",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "cls": "ComboPage-module__c2E2Zq__search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "ComboPage-module__c2E2Zq__resultHeading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/en/tours",
+      "label": "tours",
+      "early": [
+        {
+          "cls": "Catalog-module__xz_Tha__search page-in page-in-5",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "cls": "Catalog-module__xz_Tha__heading page-in page-in-6",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/motorbike-rentals/honda-wave",
+      "label": "rental-detail",
+      "early": [
+        {
+          "cls": "ProductDetail-module__whzhLq__breadcrumb page-in",
+          "opacity": "0.705347",
+          "transform": "matrix(1, 0, 0, 1, 0, 6.48238)",
+          "anim": "page-in",
+          "delay": "0s"
+        },
+        {
+          "cls": "ProductDetail-module__whzhLq__heading page-in page-in-1",
+          "opacity": "0.441738",
+          "transform": "matrix(1, 0, 0, 1, 0, 12.2818)",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "cls": "ProductDetail-module__whzhLq__gallery page-in page-in-2",
+          "opacity": "0.0490432",
+          "transform": "matrix(1, 0, 0, 1, 0, 20.9211)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "ProductDetail-module__whzhLq__galleryNote page-in page-in-2",
+          "opacity": "0.0490432",
+          "transform": "matrix(1, 0, 0, 1, 0, 20.9211)",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "cls": "ProductDetail-module__whzhLq__sectionNav page-in page-in-3",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "cls": "ProductDetail-module__whzhLq__columns page-in page-in-4",
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 22)",
+          "anim": "page-in",
+          "delay": "0.4s"
+        }
+      ],
+      "settled": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ]
+    },
+    {
+      "path": "/travel-guide",
+      "label": "guide",
+      "early": [],
+      "settled": []
+    },
+    {
+      "clientNav": "combos->homestays",
+      "navEarly": [
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.1s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.2s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.3s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.4s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.5s"
+        },
+        {
+          "opacity": "0",
+          "anim": "page-in",
+          "delay": "0.6s"
+        }
+      ]
+    }
+  ],
+  "reducedMotion": [
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    },
+    {
+      "opacity": "1",
+      "anim": "none"
+    }
+  ],
+  "errors": [
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <RedirectErrorBoundary router={{...}}>\n      <InnerLayoutRouter url=\"/motorbike...\" tree={[...]} params={{path:[...]}} renderTree={{...}} segmentPath={[...]} ...>\n        <SegmentViewNode type=\"page\" pagePath=\"[...path]/...\">\n          <SegmentTrieNode>\n          <Page>\n            <SiteShell locale=\"vi\">\n              <div className=\"travel-site\" lang=\"vi\">\n                <SiteHeader>\n                <main id=\"page-content\" className=\"travel-main\">\n                  <script>\n                  <CatalogPage service=\"motorbike-...\" locale=\"vi\">\n                    <RentalPage locale=\"vi\">\n                      <div className=\"RentalPage...\">\n                        <RentalScene>\n                        <div className=\"RentalPage...\">\n                          <form id=\"service-se...\" className=\"RentalPage...\" onSubmit={function onSubmit}>\n                            <div>\n                            <div className=\"RentalPage...\">\n                              <label>\n                                <input\n                                  aria-label=\"Ngày nhận xe\"\n                                  type=\"date\"\n                                  min=\"2026-12-12\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              <label>\n                                <input\n                                  aria-label=\"Ngày trả xe\"\n                                  type=\"date\"\n                                  min=\"2026-12-12\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              ...\n                          <div>\n                          <p>\n                          <div className=\"RentalPage...\">\n                            <RentalCard product={{id:\"honda-...\", ...}} locale=\"vi\" plan={{start:\"\",end:\"\", ...}} ...>\n                              <article className=\"RentalPage...\" data-product-id=\"honda-wave\">\n                                <div>\n                                <div className=\"RentalPage...\">\n                                  <h3>\n                                  <p>\n                                  <div>\n                                  <div>\n                                  <div>\n                                  <p>\n                                  <LinkComponent>\n                                  <label className=\"RentalPage...\">\n                                    <input\n                                      type=\"checkbox\"\n                                      checked={false}\n                                      onChange={function onCompare}\n-                                     style={{caret-color:\"transparent\"}}\n                                    >\n                                    ...\n                            <RentalCard product={{id:\"honda-xr\", ...}} locale=\"vi\" plan={{start:\"\",end:\"\", ...}} ...>\n                              <article className=\"RentalPage...\" data-product-id=\"honda-xr\">\n                                <div>\n                                <div className=\"RentalPage...\">\n                                  <h3>\n                                  <p>\n                                  <div>\n                                  <div>\n                                  <div>\n                                  <p>\n                                  <LinkComponent>\n                                  <label className=\"RentalPage...\">\n                                    <input\n                                      type=\"checkbox\"\n                                      checked={false}\n                                      onChange={function onCompare}\n-                                     style={{caret-color:\"transparent\"}}\n                                    >\n                                    ...\n                          ...\n                ...\n        ...\n      ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <RedirectErrorBoundary router={{...}}>\n      <InnerLayoutRouter url=\"/bus-tickets\" tree={[...]} params={{path:[...]}} renderTree={{...}} segmentPath={[...]} ...>\n        <SegmentViewNode type=\"page\" pagePath=\"[...path]/...\">\n          <SegmentTrieNode>\n          <Page>\n            <SiteShell locale=\"vi\">\n              <div className=\"travel-site\" lang=\"vi\">\n                <SiteHeader>\n                <main id=\"page-content\" className=\"travel-main\">\n                  <script>\n                  <CatalogPage service=\"bus-tickets\" locale=\"vi\">\n                    <CabinPage locale=\"vi\">\n                      <div className=\"CabinPage-...\">\n                        <CabinScene>\n                        <div className=\"CabinPage-...\">\n                          <form className=\"CabinPage-...\" id=\"service-se...\" noValidate={true} ...>\n                            <div>\n                            <div className=\"CabinPage-...\">\n                              <label>\n                              <button>\n                              <label>\n                              <label>\n                                <input\n                                  aria-label=\"Ngày đi\"\n                                  type=\"date\"\n                                  min=\"2026-12-12\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              <label>\n                                <input\n                                  aria-label=\"Ngày về\"\n                                  type=\"date\"\n                                  min=\"2026-12-12\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              ...\n                          ...\n                ...\n        ...\n      ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <InnerLayoutRouter url=\"/combos\" tree={[...]} params={{path:[...]}} renderTree={{...}} segmentPath={[...]} ...>\n      <SegmentViewNode type=\"page\" pagePath=\"[...path]/...\">\n        <SegmentTrieNode>\n        <Page>\n          <SiteShell locale=\"vi\">\n            <div className=\"travel-site\" lang=\"vi\">\n              <SiteHeader>\n              <main id=\"page-content\" className=\"travel-main\">\n                <script>\n                <CatalogPage service=\"combos\" locale=\"vi\">\n                  <ComboPage locale=\"vi\">\n                    <div className=\"ComboPage-...\">\n                      <ComboScene>\n                      <div className=\"ComboPage-...\">\n                        <form id=\"service-se...\" className=\"ComboPage-...\" onSubmit={function onSubmit}>\n                          <div className=\"ComboPage-...\">\n                            <fieldset className=\"ComboPage-...\">\n                              <legend>\n                              <div className=\"ComboPage-...\">\n                                <label>\n                                <label>\n                                  <input\n                                    aria-label=\"Ngày đi (lên xe)\"\n                                    type=\"date\"\n                                    min=\"2026-12-12\"\n                                    value=\"\"\n                                    onChange={function onChange}\n-                                   style={{caret-color:\"transparent\"}}\n                                  >\n                                <label>\n                                  <input\n                                    aria-label=\"Ngày về dự kiến\"\n                                    type=\"date\"\n                                    min=\"2026-12-13\"\n                                    value=\"\"\n                                    onChange={function onChange}\n-                                   style={{caret-color:\"transparent\"}}\n                                  >\n                              ...\n                            ...\n                          ...\n                        <p>\n                        <div>\n                        <div className=\"ComboPage-...\">\n                          <aside className=\"ComboPage-...\">\n                            <h3>\n                            <fieldset>\n                              <legend>\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-package\"\n                                  checked={false}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-package\"\n                                  checked={false}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-package\"\n                                  checked={true}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                            <fieldset>\n                              <legend>\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-area\"\n                                  checked={false}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-area\"\n                                  checked={false}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                              <label>\n                                <input\n                                  type=\"radio\"\n                                  name=\"combo-area\"\n                                  checked={true}\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                            ...\n                          ...\n                        ...\n              ...\n      ...\n",
+    "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <RedirectErrorBoundary router={{...}}>\n      <InnerLayoutRouter url=\"/en/tours\" tree={[...]} params={{path:[...]}} renderTree={{...}} segmentPath={[...]} ...>\n        <SegmentViewNode type=\"page\" pagePath=\"[...path]/...\">\n          <SegmentTrieNode>\n          <Page>\n            <SiteShell locale=\"en\">\n              <div className=\"travel-site\" lang=\"en\">\n                <SiteHeader>\n                <main id=\"page-content\" className=\"travel-main\">\n                  <script>\n                  <CatalogPage service=\"tours\" locale=\"en\">\n                    <GenericCatalogPage service=\"tours\" locale=\"en\">\n                      <div className=\"Catalog-mo...\">\n                        <ServiceLandscape>\n                        <div className=\"Catalog-mo...\">\n                          <form id=\"service-se...\" className=\"Catalog-mo...\" onSubmit={function onSubmit}>\n                            <div>\n                            <ServiceDiscovery>\n                            <div className=\"Catalog-mo...\">\n                              <label>\n                                <span>\n                                <input\n                                  value=\"\"\n                                  onChange={function onChange}\n                                  maxLength={80}\n                                  placeholder=\"e.g. Dong Van\"\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              <label>\n                              <label>\n                                <span>\n                                <input\n                                  type=\"date\"\n                                  min=\"2026-12-12\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              <label>\n                                <span>\n                                <input\n                                  type=\"number\"\n                                  min={1}\n                                  max={20}\n                                  value={1}\n                                  onChange={function onChange}\n                                  required={true}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                              ...\n                            ...\n                          ...\n                ...\n        ...\n      ...\n"
+  ]
+}

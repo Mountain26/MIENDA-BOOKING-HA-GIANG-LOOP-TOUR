@@ -1,0 +1,64 @@
+﻿# Implemented architecture
+
+Verified 2026-12-11 against full-site source. This describes a navigable bilingual website and isolated browser demo, not a live booking platform. Validation status is in [PROGRESS](PROGRESS.md).
+
+## Stack
+
+Next.js 16.4.6 App Router, React 19.3.1, strict TypeScript; Node 24+, npm lockfile and standalone output. Be Vietnam Pro/Lora served through next/font, next/image with local licensed photos/original SVGs, Lucide icons. Authored shared CSS and scoped CSS modules. Native forms/dialog/details, CSS animation, IntersectionObserver and queued passive-scroll frames; no GSAP dependency. No new runtime dependency was needed.
+
+## Route and component structure
+
+2026-12-11/12 materials completion: `CatalogPage` now dispatches homestays → `StayPage`, bus-tickets → `CabinPage`, motorbike-rentals → `RentalPage` (with `RentalScene`), each with a dedicated CSS module and unchanged VI/EN route resolution. ComboPage and generic fallback remain. `BookingRequest` accepts only existing product option IDs from `?option=` when entering details. Eight temporary AI WebP assets under `public/sites/hagiang/generated/` are centrally mapped in travel catalog and homepage data; manifest records exact prompts/replacement names. Product galleries and AI captions follow those mappings. [Report](implementation/materials-completion.md).
+
+| Area | Actual files / behavior |
+| --- | --- |
+| Vietnamese home | `src/app/page.tsx` → existing `sites/hagiang/Homepage.tsx` |
+| Other/localized routes | `src/app/[...path]/page.tsx`; static params from typed catalog/editorial data; Vietnamese unprefixed, English `/en`; unknown params return404 |
+| Route/content resolution | `src/lib/travel/{routes,metadata,editorial,i18n,types,catalog}.ts` |
+| Shared shell | `src/components/travel/SiteShell.tsx`, `src/app/travel.css`; navigation, mobile dialog, language switch, footer |
+| Services | `Catalog.tsx`, `ProductDetail.tsx`, `ServiceLandscape.tsx` and scoped CSS; seven service listings, fourteen products, native gallery, filters/sort, detail sections/options/schedules |
+| Booking demo | `BookingRequest.tsx`, `BookingLookup.tsx`, `DemoAdmin.tsx`, `Booking.module.css` |
+| Local repository | `src/lib/demo/{repository,use-demo,copy}.ts` |
+| Editorial/support | `Editorial.tsx` and module CSS; three bilingual articles, guide filters, about/contact/FAQ and draft policies |
+| Homepage | `sites/hagiang/` retains original hero/mist/24s journey, six search tabs and cards; `homepage-copy.tsx` supplies locale context and route/product translation mapping; detail/article links replace old confirmation modals |
+| Metadata/states | root layout/page metadata, `sitemap.ts`, `robots.ts`, `opengraph-image.tsx`; `not-found.tsx`, `loading.tsx`, `error.tsx` |
+| Assets/evidence | `public/sites/hagiang`, credits/licenses; `docs/research` retained audit, `docs/validation/full-site` current evidence; earlier phase evidence historical |
+
+68 enumerated locale routes: two homes; seven listings + fourteen details + guide index + three articles + eight support/admin pages per language. Sitemap excludes demo admin/lookup (64 URLs). SEO has canonical/locale alternates, OG image and article/breadcrumb structured data. No invented reviews/ratings/availability markup. Demo remains noindex and robots disallows crawling. Approved origin can be set with `NEXT_PUBLIC_SITE_URL`; fallback localhost:3101.
+
+`LocaleSync` sets document language after hydration; localized main/shell containers have lang attributes. The root HTML initially declares Vietnamese, a known SSR language limitation before commercial indexing. See [production checklist](PRODUCTION_READINESS.md).
+
+## Domain and data flow
+
+Scoped cloud revision (2026-12-11): `sites/hagiang/MiendaCloudCurtain.tsx`, `MiendaAmbientClouds.tsx` and `MiendaClouds.module.css` now replace the hero's SVG clouds/curtains with independent gradient lobes. Existing hero observer controls ambient offscreen pause; reduced motion hides entrances and disables ambient animation. `CloudLab.tsx` / `CloudLab.module.css` power static noindex `/cloud-lab`, replay/pause, Web Animations timeline sampling and same-photo effects/plain comparison. This adds one isolated route beyond the 68 locale URLs above; lab is excluded from sitemap. [Research/choices](research/local-clouds.md), [report](implementation/cloud-lab.md).
+
+`catalog.ts` contains bilingual service definitions, synthetic providers, ownership (`partner` / future `direct`) and fourteen explicitly sample products. Product options represent rooms/vehicle classes/packages; routes have sample departure/arrival/class data. Dates filter planning choices but do not query live availability. Actual Thuận Thực schedules/inventory are not represented.
+
+Listing controls → local React filtering/sorting → actual detail URL → shared `BookingRequest`. Requests select catalog/option/schedule IDs, dates, quantity, synthetic traveller preset, pickup mode/location presets and optional combo components. They never ask for names, contact data or personal free text. Date/end-date/quantity/capacity/preset validation and illustrative totals run in UI/domain logic.
+
+`browserRepository()` implements the synchronous `BookingRepository` over versioned same-origin localStorage key `booking-ha-giang-loop.demo.v1`. Random `DEMO-` references; max100 requests. Read/create whitelist and validate fields; unknown/malformed records are ignored with a warning, totals recomputed from catalog. Denied/quota storage gets explicit failure UX. Same-tab events and storage events refresh UI; no cross-tab transaction lock.
+
+Lookup and demo admin read the same browser repository. State machine: submitted → reviewing → accepted/declined, with cancellation on eligible states. Every status is explicitly simulated; nothing is sent to staff/providers, held or truly confirmed. Dashboard processes request states; products/suppliers have read-only search/filter/detail views. Reload persists valid synthetic requests on the same origin/browser; there is no cross-device account/storage.
+
+`server-contracts.ts` contains **design-only asynchronous ports and records**, including staff roles, ownership/source, route/vehicle class/schedule, inventory revision, booking items/request and manual confirmation. These are not endpoints or server implementations. A future authenticated durable adapter requires separate reviewed work. The demo deliberately excludes protected contact records.
+
+## Motion / responsive boundaries
+
+Cloud edge still-reference update (2026-12-11): `MiendaAmbientClouds.edgeMist` is an optional static decorative sibling bank above the hero shade, with nine original radial lobes and paper fade. Home and lab enable it; combo/default consumers do not. It changes no layout height or interaction and adds no animation/dependency. [Report](implementation/cloud-edge-revision.md).
+
+Latest follow-up (2026-12-11): `SiteHeader.module.css` now owns pale70px direct-service navigation and native dropdown styling shared across home/service routes; mobile dialog below1100px. `CatalogPage` delegates combos to new `ComboPage.tsx` / `ComboScene.tsx` / `ComboPage.module.css`; generic catalogs and existing details/repository remain. Combo has local planning/filter state and a24s infinite original SVG bus/door/passenger cycle. Homepage's journey control UI/state was removed while its existing24s infinite sequence remains; offscreen/reduced handling persists. Cloud curtains now have12lobes/side and slightly denser gradients. [Current implementation/evidence](implementation/navbar-combo-revision.md). Historical pause/replay descriptions below apply to the earlier homepage revision; lab controls remain available.
+
+Homepage curtain timings and depth start from the retained audit. Its 24s bus/door/three-passenger story is original choreography, separate from ambient mist and bounded desktop scroll parallax. Pause/replay preserves focus; offscreen/reduced-motion behavior retained. Shared service scenery uses newly drawn mountains/service objects, 900ms text entrances, an original 1.4s object entrance and ambient 40/65s mist; it does not claim the source has the same narrative. Mobile disables parallax/expensive blur; reduced motion is static. Native page scrolling is preserved.
+
+Mist-scene revision (2026-12-12, reference video): `ServiceMistScene`/`.module.css` now powers combos, cabin, homestay, motorbike, easy riders and transfers with a darker road-less dusk scene (large moon, fireflies rising from the ground, flapping/drifting birds, soft layered ridges and mist) and a small vehicle/object/flag vignette with at most two walking guests. `ComboScene` uses it (old road art removed); `ServiceLandscape` swaps to it for easy riders/transfers (controls hidden) and keeps the road scene for tours. `RouteCloudReveal` + `.route-cloud` render a fixed white cloud on the **homepage only** that covers the hero and parts from the centre (reduced motion hides it); the six service pages have no route cloud. [Sample frames](validation/sample-video-full/contact-sheet.png), [production](validation/hero-choreography/production/results.json), [homepage cloud](validation/cloud-reveal/production/).
+
+Hero choreography revision (2026-12-11, user-selected direction): shared `RouteArtwork` scenes now use combo's 24s arrive-from-offscreen → dwell → person steps out/walks in → depart rhythm. Vehicles follow the drawn road with CSS `offset-path`/`offset-distance` (per-service `--dwell`, `offset-rotate: auto`, edge fades) so wheels stay on the curve; cabin bus opens its door with two passengers, motorbike has a guest, homestay adds an arriving guest beside the host, tours has a hiker, easy riders/transfers are retimed. A jagged karst ridge layer and a left-only 7% art widening enlarge the backdrop without cropping right-side objects. The combo scene and page-in text entrance are unchanged; reduced motion shows a static dwell scene. [Desktop frames](validation/hero-choreography/production/results.json), [mobile](validation/hero-choreography/mobile/).
+
+Route-entrance revision (2026-12-11): `.page-in`/`page-in-1…6` in `src/app/travel.css` provide a shared 900ms fade/rise with 100–600ms stagger on mount. They are applied to hero breadcrumb/kicker/title/lead, search panels and result headings across the four dedicated listings, generic catalogs, product detail, editorial/static pages and demo lookup/admin; `.travel-page-heading > *` receives the same stagger for editorial headers. Each hero keeps its existing scene loop. Remount keys in `src/app/[...path]/page.tsx` replay the CSS transition on same-type route changes; `prefers-reduced-motion` sets the entrance to none. Homepage/navbar/cloud choreography is unchanged. [Evidence](validation/page-entrance/production/results.json).
+
+## Tooling / limits
+
+- `npm run check`: ESLint + strict TS + optimized build. `npm test`: meaningful demo-domain tests using the actual sample catalog, malformed/denied storage and transitions.
+- `scripts/check-full-site.mjs`: local Playwright flow/screenshots/axe at1440/390/768/1920. Browser tools still import ignored `temp/browser/node_modules`; Chrome is required. A clean checkout needs tooling recreated. Legacy Phase1 scripts retain stale January2027 dates and should not be used as current full-site tests.
+- Stop only this project's standalone preview before rebuilding on Windows to avoid output locks. Copy public and .next/static contents into standalone output before starting its server.
+- No route handlers/server actions, customer database, staff authentication, live suppliers, delivery/notifications, real reservations, payment or deployment. Draft policies/contacts and security requirements are explicit in [PRODUCTION_READINESS](PRODUCTION_READINESS.md).

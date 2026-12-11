@@ -1,0 +1,1467 @@
+{
+  "base": "http://localhost:3100",
+  "iteration": "iteration-2",
+  "date": "2026-12-11T15:29:18.225Z",
+  "states": [
+    {
+      "width": 1440,
+      "route": "/",
+      "state": "initial",
+      "file": "1440-home-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:20.619Z"
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "state": "settled",
+      "file": "1440-home-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:24.761Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "initial",
+      "file": "1440-tours-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:27.427Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "settled",
+      "file": "1440-tours-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:31.385Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "story-8s",
+      "file": "1440-tours-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:35.981Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "search",
+      "file": "1440-tours-search.png",
+      "scrollY": 514,
+      "at": "2026-12-11T15:29:37.944Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "cards",
+      "file": "1440-tours-cards.png",
+      "scrollY": 789,
+      "at": "2026-12-11T15:29:39.169Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "hover",
+      "file": "1440-tours-hover.png",
+      "scrollY": 789,
+      "at": "2026-12-11T15:29:40.062Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "faq",
+      "file": "1440-tours-faq.png",
+      "scrollY": 1835,
+      "at": "2026-12-11T15:29:40.145Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "initial",
+      "file": "1440-combos-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:41.185Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "settled",
+      "file": "1440-combos-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:45.169Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "story-8s",
+      "file": "1440-combos-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:49.781Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "search",
+      "file": "1440-combos-search.png",
+      "scrollY": 526,
+      "at": "2026-12-11T15:29:51.698Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "alternate-mode",
+      "file": "1440-combos-alternate-mode.png",
+      "scrollY": 526,
+      "at": "2026-12-11T15:29:51.855Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "cards",
+      "file": "1440-combos-cards.png",
+      "scrollY": 946,
+      "at": "2026-12-11T15:29:53.315Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "hover",
+      "file": "1440-combos-hover.png",
+      "scrollY": 946,
+      "at": "2026-12-11T15:29:54.183Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "faq",
+      "file": "1440-combos-faq.png",
+      "scrollY": 1992,
+      "at": "2026-12-11T15:29:54.290Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "initial",
+      "file": "1440-bus-tickets-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:54.890Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "settled",
+      "file": "1440-bus-tickets-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:29:58.822Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "story-8s",
+      "file": "1440-bus-tickets-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:03.418Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "search",
+      "file": "1440-bus-tickets-search.png",
+      "scrollY": 471,
+      "at": "2026-12-11T15:30:05.326Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "alternate-mode",
+      "file": "1440-bus-tickets-alternate-mode.png",
+      "scrollY": 471,
+      "at": "2026-12-11T15:30:05.517Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "cards",
+      "file": "1440-bus-tickets-cards.png",
+      "scrollY": 927,
+      "at": "2026-12-11T15:30:06.789Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "hover",
+      "file": "1440-bus-tickets-hover.png",
+      "scrollY": 927,
+      "at": "2026-12-11T15:30:07.631Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "faq",
+      "file": "1440-bus-tickets-faq.png",
+      "scrollY": 2343,
+      "at": "2026-12-11T15:30:07.720Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "initial",
+      "file": "1440-homestays-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:08.540Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "settled",
+      "file": "1440-homestays-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:12.510Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "story-8s",
+      "file": "1440-homestays-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:17.122Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "search",
+      "file": "1440-homestays-search.png",
+      "scrollY": 486,
+      "at": "2026-12-11T15:30:19.028Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "alternate-mode",
+      "file": "1440-homestays-alternate-mode.png",
+      "scrollY": 486,
+      "at": "2026-12-11T15:30:19.233Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "cards",
+      "file": "1440-homestays-cards.png",
+      "scrollY": 822,
+      "at": "2026-12-11T15:30:20.412Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "hover",
+      "file": "1440-homestays-hover.png",
+      "scrollY": 822,
+      "at": "2026-12-11T15:30:21.244Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "faq",
+      "file": "1440-homestays-faq.png",
+      "scrollY": 1928,
+      "at": "2026-12-11T15:30:21.330Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "initial",
+      "file": "1440-motorbike-rentals-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:22.236Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "settled",
+      "file": "1440-motorbike-rentals-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:26.242Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "story-8s",
+      "file": "1440-motorbike-rentals-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:31.088Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "search",
+      "file": "1440-motorbike-rentals-search.png",
+      "scrollY": 496,
+      "at": "2026-12-11T15:30:32.983Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "alternate-mode",
+      "file": "1440-motorbike-rentals-alternate-mode.png",
+      "scrollY": 496,
+      "at": "2026-12-11T15:30:33.106Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "cards",
+      "file": "1440-motorbike-rentals-cards.png",
+      "scrollY": 809,
+      "at": "2026-12-11T15:30:34.279Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "hover",
+      "file": "1440-motorbike-rentals-hover.png",
+      "scrollY": 809,
+      "at": "2026-12-11T15:30:35.122Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "faq",
+      "file": "1440-motorbike-rentals-faq.png",
+      "scrollY": 1881,
+      "at": "2026-12-11T15:30:35.199Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "initial",
+      "file": "1440-easy-riders-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:35.821Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "settled",
+      "file": "1440-easy-riders-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:39.798Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "story-8s",
+      "file": "1440-easy-riders-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:44.401Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "search",
+      "file": "1440-easy-riders-search.png",
+      "scrollY": 514,
+      "at": "2026-12-11T15:30:46.303Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "alternate-mode",
+      "file": "1440-easy-riders-alternate-mode.png",
+      "scrollY": 514,
+      "at": "2026-12-11T15:30:46.444Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "cards",
+      "file": "1440-easy-riders-cards.png",
+      "scrollY": 934,
+      "at": "2026-12-11T15:30:47.745Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "hover",
+      "file": "1440-easy-riders-hover.png",
+      "scrollY": 934,
+      "at": "2026-12-11T15:30:48.572Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "faq",
+      "file": "1440-easy-riders-faq.png",
+      "scrollY": 2056,
+      "at": "2026-12-11T15:30:48.655Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "initial",
+      "file": "1440-transfers-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:49.402Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "settled",
+      "file": "1440-transfers-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:53.384Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "story-8s",
+      "file": "1440-transfers-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:30:57.971Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "search",
+      "file": "1440-transfers-search.png",
+      "scrollY": 456,
+      "at": "2026-12-11T15:30:59.808Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "alternate-mode",
+      "file": "1440-transfers-alternate-mode.png",
+      "scrollY": 456,
+      "at": "2026-12-11T15:30:59.941Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "cards",
+      "file": "1440-transfers-cards.png",
+      "scrollY": 876,
+      "at": "2026-12-11T15:31:01.211Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "hover",
+      "file": "1440-transfers-hover.png",
+      "scrollY": 876,
+      "at": "2026-12-11T15:31:02.042Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "faq",
+      "file": "1440-transfers-faq.png",
+      "scrollY": 1998,
+      "at": "2026-12-11T15:31:02.118Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/tours/loop-3-ngay",
+      "state": "page",
+      "file": "1440-en_tours_loop-3-ngay-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:03.406Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/travel-guide",
+      "state": "page",
+      "file": "1440-en_travel-guide-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:04.217Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/about",
+      "state": "page",
+      "file": "1440-en_about-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:04.973Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/contact",
+      "state": "page",
+      "file": "1440-en_contact-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:05.721Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/booking-lookup",
+      "state": "page",
+      "file": "1440-en_booking-lookup-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:06.666Z"
+    },
+    {
+      "width": 1440,
+      "route": "/en/demo-admin",
+      "state": "page",
+      "file": "1440-en_demo-admin-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:07.404Z"
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "state": "initial",
+      "file": "390-home-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:07.955Z"
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "state": "settled",
+      "file": "390-home-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:11.779Z"
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "state": "menu",
+      "file": "390-home-menu.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:11.880Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "initial",
+      "file": "390-tours-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:13.584Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "settled",
+      "file": "390-tours-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:17.338Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "story-8s",
+      "file": "390-tours-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:21.707Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "search",
+      "file": "390-tours-search.png",
+      "scrollY": 502,
+      "at": "2026-12-11T15:31:23.540Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "cards",
+      "file": "390-tours-cards.png",
+      "scrollY": 871,
+      "at": "2026-12-11T15:31:24.724Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "faq",
+      "file": "390-tours-faq.png",
+      "scrollY": 3154,
+      "at": "2026-12-11T15:31:24.767Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "initial",
+      "file": "390-combos-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:25.357Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "settled",
+      "file": "390-combos-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:29.104Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "story-8s",
+      "file": "390-combos-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:33.510Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "search",
+      "file": "390-combos-search.png",
+      "scrollY": 512,
+      "at": "2026-12-11T15:31:35.339Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "alternate-mode",
+      "file": "390-combos-alternate-mode.png",
+      "scrollY": 512,
+      "at": "2026-12-11T15:31:35.416Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "cards",
+      "file": "390-combos-cards.png",
+      "scrollY": 1104,
+      "at": "2026-12-11T15:31:36.660Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "faq",
+      "file": "390-combos-faq.png",
+      "scrollY": 3403,
+      "at": "2026-12-11T15:31:36.698Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "initial",
+      "file": "390-bus-tickets-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:37.319Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "settled",
+      "file": "390-bus-tickets-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:41.068Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "story-8s",
+      "file": "390-bus-tickets-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:45.456Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "search",
+      "file": "390-bus-tickets-search.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:31:47.277Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "alternate-mode",
+      "file": "390-bus-tickets-alternate-mode.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:31:47.351Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "cards",
+      "file": "390-bus-tickets-cards.png",
+      "scrollY": 1072,
+      "at": "2026-12-11T15:31:48.599Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "faq",
+      "file": "390-bus-tickets-faq.png",
+      "scrollY": 4292,
+      "at": "2026-12-11T15:31:48.635Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "initial",
+      "file": "390-homestays-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:49.303Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "settled",
+      "file": "390-homestays-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:53.044Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "story-8s",
+      "file": "390-homestays-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:31:57.402Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "search",
+      "file": "390-homestays-search.png",
+      "scrollY": 497,
+      "at": "2026-12-11T15:31:59.225Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "alternate-mode",
+      "file": "390-homestays-alternate-mode.png",
+      "scrollY": 497,
+      "at": "2026-12-11T15:31:59.306Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "cards",
+      "file": "390-homestays-cards.png",
+      "scrollY": 991,
+      "at": "2026-12-11T15:32:00.559Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "faq",
+      "file": "390-homestays-faq.png",
+      "scrollY": 3301,
+      "at": "2026-12-11T15:32:00.605Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "initial",
+      "file": "390-motorbike-rentals-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:01.223Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "settled",
+      "file": "390-motorbike-rentals-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:04.981Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "story-8s",
+      "file": "390-motorbike-rentals-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:09.361Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "search",
+      "file": "390-motorbike-rentals-search.png",
+      "scrollY": 502,
+      "at": "2026-12-11T15:32:11.169Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "alternate-mode",
+      "file": "390-motorbike-rentals-alternate-mode.png",
+      "scrollY": 502,
+      "at": "2026-12-11T15:32:11.251Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "cards",
+      "file": "390-motorbike-rentals-cards.png",
+      "scrollY": 936,
+      "at": "2026-12-11T15:32:12.502Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "faq",
+      "file": "390-motorbike-rentals-faq.png",
+      "scrollY": 3197,
+      "at": "2026-12-11T15:32:12.542Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "initial",
+      "file": "390-easy-riders-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:13.266Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "settled",
+      "file": "390-easy-riders-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:17.014Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "story-8s",
+      "file": "390-easy-riders-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:21.421Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "search",
+      "file": "390-easy-riders-search.png",
+      "scrollY": 502,
+      "at": "2026-12-11T15:32:23.230Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "alternate-mode",
+      "file": "390-easy-riders-alternate-mode.png",
+      "scrollY": 502,
+      "at": "2026-12-11T15:32:23.311Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "cards",
+      "file": "390-easy-riders-cards.png",
+      "scrollY": 1094,
+      "at": "2026-12-11T15:32:24.559Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "faq",
+      "file": "390-easy-riders-faq.png",
+      "scrollY": 3263,
+      "at": "2026-12-11T15:32:24.605Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "initial",
+      "file": "390-transfers-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:25.240Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "settled",
+      "file": "390-transfers-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:28.981Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "story-8s",
+      "file": "390-transfers-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:33.373Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "search",
+      "file": "390-transfers-search.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:32:35.222Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "alternate-mode",
+      "file": "390-transfers-alternate-mode.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:32:35.307Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "cards",
+      "file": "390-transfers-cards.png",
+      "scrollY": 1074,
+      "at": "2026-12-11T15:32:36.545Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "faq",
+      "file": "390-transfers-faq.png",
+      "scrollY": 3352,
+      "at": "2026-12-11T15:32:36.599Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/tours/loop-3-ngay",
+      "state": "page",
+      "file": "390-en_tours_loop-3-ngay-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:37.691Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/travel-guide",
+      "state": "page",
+      "file": "390-en_travel-guide-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:38.686Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/about",
+      "state": "page",
+      "file": "390-en_about-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:39.707Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/contact",
+      "state": "page",
+      "file": "390-en_contact-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:40.473Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/booking-lookup",
+      "state": "page",
+      "file": "390-en_booking-lookup-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:41.435Z"
+    },
+    {
+      "width": 390,
+      "route": "/en/demo-admin",
+      "state": "page",
+      "file": "390-en_demo-admin-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:42.216Z"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "state": "initial",
+      "file": "768-home-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:43.409Z"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "state": "settled",
+      "file": "768-home-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:47.374Z"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "state": "menu",
+      "file": "768-home-menu.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:47.574Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "initial",
+      "file": "768-combos-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:49.701Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "settled",
+      "file": "768-combos-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:53.593Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "story-8s",
+      "file": "768-combos-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:32:58.124Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "search",
+      "file": "768-combos-search.png",
+      "scrollY": 522,
+      "at": "2026-12-11T15:32:59.999Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "alternate-mode",
+      "file": "768-combos-alternate-mode.png",
+      "scrollY": 522,
+      "at": "2026-12-11T15:33:00.106Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "cards",
+      "file": "768-combos-cards.png",
+      "scrollY": 1024,
+      "at": "2026-12-11T15:33:01.392Z"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "state": "faq",
+      "file": "768-combos-faq.png",
+      "scrollY": 2156,
+      "at": "2026-12-11T15:33:01.454Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "initial",
+      "file": "768-homestays-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:02.285Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "settled",
+      "file": "768-homestays-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:06.134Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "story-8s",
+      "file": "768-homestays-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:10.601Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "search",
+      "file": "768-homestays-search.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:33:12.473Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "alternate-mode",
+      "file": "768-homestays-alternate-mode.png",
+      "scrollY": 482,
+      "at": "2026-12-11T15:33:12.594Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "cards",
+      "file": "768-homestays-cards.png",
+      "scrollY": 900,
+      "at": "2026-12-11T15:33:13.864Z"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "state": "faq",
+      "file": "768-homestays-faq.png",
+      "scrollY": 2070,
+      "at": "2026-12-11T15:33:13.924Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "initial",
+      "file": "768-motorbike-rentals-initial.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:14.761Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "settled",
+      "file": "768-motorbike-rentals-settled.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:18.636Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "story-8s",
+      "file": "768-motorbike-rentals-story-8s.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:23.161Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "search",
+      "file": "768-motorbike-rentals-search.png",
+      "scrollY": 492,
+      "at": "2026-12-11T15:33:25.014Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "alternate-mode",
+      "file": "768-motorbike-rentals-alternate-mode.png",
+      "scrollY": 492,
+      "at": "2026-12-11T15:33:25.119Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "cards",
+      "file": "768-motorbike-rentals-cards.png",
+      "scrollY": 888,
+      "at": "2026-12-11T15:33:26.268Z"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "state": "faq",
+      "file": "768-motorbike-rentals-faq.png",
+      "scrollY": 2030,
+      "at": "2026-12-11T15:33:26.340Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/tours/loop-3-ngay",
+      "state": "page",
+      "file": "768-en_tours_loop-3-ngay-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:27.745Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/travel-guide",
+      "state": "page",
+      "file": "768-en_travel-guide-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:28.532Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/about",
+      "state": "page",
+      "file": "768-en_about-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:29.282Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/contact",
+      "state": "page",
+      "file": "768-en_contact-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:30.042Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/booking-lookup",
+      "state": "page",
+      "file": "768-en_booking-lookup-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:30.803Z"
+    },
+    {
+      "width": 768,
+      "route": "/en/demo-admin",
+      "state": "page",
+      "file": "768-en_demo-admin-page.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:31.535Z"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "state": "reduced",
+      "file": "1440-tours-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:35.047Z"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "state": "reduced",
+      "file": "1440-combos-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:36.135Z"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "state": "reduced",
+      "file": "1440-bus-tickets-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:37.160Z"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "state": "reduced",
+      "file": "1440-homestays-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:38.228Z"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "state": "reduced",
+      "file": "1440-motorbike-rentals-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:39.266Z"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "state": "reduced",
+      "file": "1440-easy-riders-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:40.355Z"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "state": "reduced",
+      "file": "1440-transfers-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:41.414Z"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "state": "reduced",
+      "file": "390-tours-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:42.769Z"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "state": "reduced",
+      "file": "390-combos-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:43.694Z"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "state": "reduced",
+      "file": "390-bus-tickets-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:44.472Z"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "state": "reduced",
+      "file": "390-homestays-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:45.291Z"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "state": "reduced",
+      "file": "390-motorbike-rentals-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:46.097Z"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "state": "reduced",
+      "file": "390-easy-riders-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:46.875Z"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "state": "reduced",
+      "file": "390-transfers-reduced.png",
+      "scrollY": 0,
+      "at": "2026-12-11T15:33:47.680Z"
+    }
+  ],
+  "errors": [],
+  "tests": [
+    {
+      "width": 1440,
+      "route": "/",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/tours",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/combos",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/bus-tickets",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/homestays",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/motorbike-rentals",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/easy-riders",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 1440,
+      "route": "/transfers",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/tours",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/combos",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/bus-tickets",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/homestays",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/motorbike-rentals",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/easy-riders",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 390,
+      "route": "/transfers",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 768,
+      "route": "/combos",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 768,
+      "route": "/homestays",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "width": 768,
+      "route": "/motorbike-rentals",
+      "navigation": 1,
+      "overflow": false,
+      "narrative": "Visible animated stage; controls checked where present"
+    },
+    {
+      "searchHandoff": "dates,quantity and roundtrip preserved from listing to request"
+    }
+  ],
+  "accessibility": [],
+  "passed": true
+}

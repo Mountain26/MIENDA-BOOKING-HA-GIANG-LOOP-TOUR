@@ -1,0 +1,735 @@
+[
+  {
+    "width": 1440,
+    "text": "TX\nTà Xùa Booking\nCombo\nXe cabin\nHomestay\nThuê xe máy\nXe ôm\nTaxi\nCẩm nang\n▼\nVề chúng tôi\n▼\nVI\n▼\nTiếng Việt\n✓\nEnglish\nEN\n中文\n中文\n한국어\n한국어\nĐăng nhập\nĐi Tà Xùa thôii\nTrang chủ\n/\nThuê xe máy\nTHUÊ XE MÁY TÀ XÙA · GIÁ THUÊ & XE TRỐNG THEO NGÀY\n\nVặn ga qua đèo, đón biển mây trên đỉnh\n\nThuê xe máy Tà Xùa bền khoẻ, leo đèo tốt. Kèm mũ bảo hiểm, áo mưa, giao tận homestay.\n\nTất cả\nXe số\nXe côn tay\nXe địa hình\nNhận tại cửa hàng\nGiao tận nơi\nNgày nhận xe\n18/12/2026\nNgày trả xe\n20/12/2026\nSố xe\n−\n1\n+\nTìm xe\nXe trống T6, 18/12/2026 → CN, 20/12/2026\n2 loại xe · nhận tại trung tâm Tà Xùa · cần CCCD hoặc bằng lái khi nhận xe\nNổi bật\nGiá thấp\nXe số\nNổi bật\nChưa cập nhật\nHonda PG1\nG-Bike\nGiá / ngày\n300k\nCòn trống\n10 xe\n2 ngày × 1 xe\n600.000đ\nNhận tại trung tâm Tà Xùa, miễn phí\nĐặt xe\nXe số\n−10%\nChưa cập nhật\nHonda Wave\nAnh Đạt Tà Xùa\nGiá / ngày\n180k\nCòn trống\n20 xe\n2 ngày × 1 xe\n400.000đ\n−10%\n360.000đ\nNhận tại trung tâm Tà Xùa, miễn phí\nĐặt xe\nDịch vụ khác tại Tà Xùa\nXe cabin đi Tà Xùa\nHomestay & Bungalow\nXe ôm\nTaxi\nCombo du lịch\nThuê xe máy ở Tà Xùa: giá, loại xe và lưu ý\n\nThuê xe máy là cách tự do nhất để đi các điểm gần trung tâm Tà Xùa như Đỉnh Gió, Khe Cải, quán cà phê săn mây. Các tiệm trên Tà Xùa Booking đang cho thuê 2 loại xe, giá 180.000đ đến 300.000đ một ngày.\n\nChọn ngày nhận và ngày trả xe để xem tiệm còn xe đúng những ngày đó, rồi gửi yêu cầu đặt; không cần thanh toán online. Các đoạn đường đất dốc như vào Mỏm cá heo hay Sống lưng khủng long, người chưa quen đèo nên đi xe ôm bản địa.\n\nKinh nghiệm thuê xe máy Tà Xùa\nĐi Tà Xùa có nguy hiểm không?\nXe ôm bản địa theo tuyến\nBản đồ các điểm check-in\nCâu hỏi thường gặp\nThuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?\n+\nThuê xe máy ở Tà Xùa có cần bằng lái không?\n+\nXe máy đi được những điểm nào ở Tà Xùa?\n+\nCó giao xe tận homestay không?\n+\nNên đặt xe máy trước bao lâu?\n+\nZalo\n✦\n♥\n♥\nLấy cả mây nha!\nMess\nChat",
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Thuê xe máy Tà Xùa · giá thuê & xe trống theo ngày"
+      },
+      {
+        "tag": "H2",
+        "text": "Thuê xe máy ở Tà Xùa: giá, loại xe và lưu ý"
+      },
+      {
+        "tag": "H2",
+        "text": "Câu hỏi thường gặp"
+      },
+      {
+        "tag": "H3",
+        "text": "Thuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?"
+      },
+      {
+        "tag": "H3",
+        "text": "Thuê xe máy ở Tà Xùa có cần bằng lái không?"
+      },
+      {
+        "tag": "H3",
+        "text": "Xe máy đi được những điểm nào ở Tà Xùa?"
+      },
+      {
+        "tag": "H3",
+        "text": "Có giao xe tận homestay không?"
+      },
+      {
+        "tag": "H3",
+        "text": "Nên đặt xe máy trước bao lâu?"
+      },
+      {
+        "tag": "H2",
+        "text": "Dịch vụ"
+      },
+      {
+        "tag": "H2",
+        "text": "Liên hệ"
+      },
+      {
+        "tag": "H2",
+        "text": "Khám phá"
+      },
+      {
+        "tag": "H2",
+        "text": "Homestay mới tại Tà Xùa"
+      },
+      {
+        "tag": "H2",
+        "text": "Điểm tham quan Tà Xùa"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Cẩm nang▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Về chúng tôi▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "VI · Language",
+        "text": "VI▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "VI · Language",
+        "text": "VI▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Mở menu",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Đóng menu",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Cẩm nang Tà Xùa8 mục",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Về chúng tôiCam kết · Hướng dẫn đặt dịch vụ · Tra cứu đơn hàng · Tiện ích · Góp ý",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Vuốt xem thêm",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Tất cả",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe số",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe côn tay",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe địa hình",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Nhận tại cửa hàng",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Giao tận nơi",
+        "placeholder": null
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "label": "Ngày nhận xe",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "label": "Ngày trả xe",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "−",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "+",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Tìm xe",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Nổi bật",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Giá thấp",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Bật nhạc nền",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Chat với chúng tôi",
+        "text": "Chat",
+        "placeholder": null
+      }
+    ],
+    "animations": [
+      {
+        "name": "tx-flag-wave",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1100,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chPop",
+        "timing": {
+          "delay": 120,
+          "direction": "normal",
+          "duration": 350,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      {
+        "name": "chFloat",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 4000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chPose",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chLegs",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1200,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chLegs",
+        "timing": {
+          "delay": 600,
+          "direction": "normal",
+          "duration": 1200,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chTalk",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 500,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chTwinkle",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chHeart",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1400,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chHeart",
+        "timing": {
+          "delay": 700,
+          "direction": "normal",
+          "duration": 1400,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chBubble",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 300,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      {
+        "name": "chPop",
+        "timing": {
+          "delay": 60,
+          "direction": "normal",
+          "duration": 350,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      {
+        "name": "chPop",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 350,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      {
+        "name": "chHalo",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1800,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chSway",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1800,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chSnap",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chFlash",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chTalk",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 500,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "chBubble",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 300,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "text": "TX\nTà Xùa Booking\nVI\n▼\nTiếng Việt\n✓\nEnglish\nEN\n中文\n中文\n한국어\n한국어\nTX\nTà Xùa\nBooking\nĐẶT DỊCH VỤ\nCombo\nXe + phòng\nXe cabin\n21:00 mỗi tối\nHomestay\nView biển mây\nThuê xe máy\nGiao tận nơi\nXe ôm\nTài xế bản địa\nTaxi\n4–7 chỗ\nCẨM NANG TÀ XÙA\n8 mục\nTà Xùa ở đâu?\n›\nKinh nghiệm Tà Xùa\n›\nLịch trình & chi phí\n›\nBản đồ check-in\n›\nĐiểm tham quan Tà Xùa\n›\nThời tiết Tà Xùa\n›\nNhà hàng Tà Xùa\n›\nCafe Tà Xùa\n›\nVỀ CHÚNG TÔI\nCam kết · Hướng dẫn đặt dịch vụ · Tra cứu đơn hàng · Tiện ích · Góp ý\nCam kết\nĐền tới 100tr\nHướng dẫn đặt dịch vụ\n6 bước: gửi yêu cầu, kiểm chứng rồi mới cọc\n›\nTra cứu đơn hàng\nXem tình trạng đơn bằng mã đơn hoặc số điện thoại\n›\nTiện ích\nPhần mềm miễn phí cho chủ dịch vụ\n›\nGóp ý\nGửi góp ý để Tà Xùa Booking phục vụ tốt hơn\n›\nNGÔN NGỮ\nTiếng Việt\nEnglish\n中文\n한국어\nVuốt xem thêm\nTX\nĐăng nhập / Đăng ký\nTheo dõi đơn đã đặt\nZalo\nĐi Tà Xùa thôii\nTrang chủ\n/\nThuê xe máy\nTHUÊ XE MÁY TÀ XÙA · GIÁ THUÊ & XE TRỐNG THEO NGÀY\n\nVặn ga qua đèo, đón biển mây trên đỉnh\n\nThuê xe máy Tà Xùa bền khoẻ, leo đèo tốt. Kèm mũ bảo hiểm, áo mưa, giao tận homestay.\n\nTất cả\nXe số\nXe côn tay\nXe địa hình\nNhận tại cửa hàng\nGiao tận nơi\nNgày nhận xe\n18/12/2026\nNgày trả xe\n20/12/2026\nSố xe\n−\n1\n+\nTìm xe\nXe trống T6, 18/12/2026 → CN, 20/12/2026\n2 loại xe · nhận tại trung tâm Tà Xùa · cần CCCD hoặc bằng lái khi nhận xe\nNổi bật\nGiá thấp\nXe số\nNổi bật\nChưa cập nhật\nHonda PG1\nG-Bike\nGiá / ngày\n300k\nCòn trống\n10 xe\n2 ngày × 1 xe\n600.000đ\nNhận tại trung tâm Tà Xùa, miễn phí\nĐặt xe\nXe số\n−10%\nChưa cập nhật\nHonda Wave\nAnh Đạt Tà Xùa\nGiá / ngày\n180k\nCòn trống\n20 xe\n2 ngày × 1 xe\n400.000đ\n−10%\n360.000đ\nNhận tại trung tâm Tà Xùa, miễn phí\nĐặt xe\nDịch vụ khác tại Tà Xùa\nXe cabin đi Tà Xùa\nHomestay & Bungalow\nXe ôm\nTaxi\nCombo du lịch\nThuê xe máy ở Tà Xùa: giá, loại xe và lưu ý\n\nThuê xe máy là cách tự do nhất để đi các điểm gần trung tâm Tà Xùa như Đỉnh Gió, Khe Cải, quán cà phê săn mây. Các tiệm trên Tà Xùa Booking đang cho thuê 2 loại xe, giá 180.000đ đến 300.000đ một ngày.\n\nChọn ngày nhận và ngày trả xe để xem tiệm còn xe đúng những ngày đó, rồi gửi yêu cầu đặt; không cần thanh toán online. Các đoạn đường đất dốc như vào Mỏm cá heo hay Sống lưng khủng long, người chưa quen đèo nên đi xe ôm bản địa.\n\nKinh nghiệm thuê xe máy Tà Xùa\nĐi Tà Xùa có nguy hiểm không?\nXe ôm bản địa theo tuyến\nBản đồ các điểm check-in\nCâu hỏi thường gặp\nThuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?\n+\nThuê xe máy ở Tà Xùa có cần bằng lái không?\n+\nXe máy đi được những điểm nào ở Tà Xùa?\n+\nCó giao xe tận homestay không?\n+\nNên đặt xe máy trước bao lâu?\n+\nChat",
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "Thuê xe máy Tà Xùa · giá thuê & xe trống theo ngày"
+      },
+      {
+        "tag": "H2",
+        "text": "Thuê xe máy ở Tà Xùa: giá, loại xe và lưu ý"
+      },
+      {
+        "tag": "H2",
+        "text": "Câu hỏi thường gặp"
+      },
+      {
+        "tag": "H3",
+        "text": "Thuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?"
+      },
+      {
+        "tag": "H3",
+        "text": "Thuê xe máy ở Tà Xùa có cần bằng lái không?"
+      },
+      {
+        "tag": "H3",
+        "text": "Xe máy đi được những điểm nào ở Tà Xùa?"
+      },
+      {
+        "tag": "H3",
+        "text": "Có giao xe tận homestay không?"
+      },
+      {
+        "tag": "H3",
+        "text": "Nên đặt xe máy trước bao lâu?"
+      },
+      {
+        "tag": "H2",
+        "text": "Dịch vụ"
+      },
+      {
+        "tag": "H2",
+        "text": "Liên hệ"
+      },
+      {
+        "tag": "H2",
+        "text": "Khám phá"
+      },
+      {
+        "tag": "H2",
+        "text": "Homestay mới tại Tà Xùa"
+      },
+      {
+        "tag": "H2",
+        "text": "Điểm tham quan Tà Xùa"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Cẩm nang▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Về chúng tôi▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "VI · Language",
+        "text": "VI▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "VI · Language",
+        "text": "VI▼",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Mở menu",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Đóng menu",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Cẩm nang Tà Xùa8 mục",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Về chúng tôiCam kết · Hướng dẫn đặt dịch vụ · Tra cứu đơn hàng · Tiện ích · Góp ý",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Vuốt xem thêm",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Tất cả",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe số",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe côn tay",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Xe địa hình",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Nhận tại cửa hàng",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Giao tận nơi",
+        "placeholder": null
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "label": "Ngày nhận xe",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "label": "Ngày trả xe",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "−",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "+",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Tìm xe",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Nổi bật",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": null,
+        "text": "Giá thấp",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Bật nhạc nền",
+        "text": "",
+        "placeholder": null
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "label": "Chat với chúng tôi",
+        "text": "Chat",
+        "placeholder": null
+      }
+    ],
+    "animations": [
+      {
+        "name": "bounce",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1000,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      },
+      {
+        "name": "tx-flag-wave",
+        "timing": {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 1100,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "none",
+          "iterationStart": 0,
+          "iterations": null
+        }
+      }
+    ]
+  }
+]

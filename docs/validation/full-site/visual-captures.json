@@ -1,0 +1,54 @@
+{
+  "base": "http://localhost:3101",
+  "recordedAt": "2026-12-11T14:57:12.343Z",
+  "states": [
+    {
+      "width": 1440,
+      "path": "/tours",
+      "file": "1440-tours-results.png",
+      "scrollY": 735
+    },
+    {
+      "width": 1440,
+      "path": "/homestays",
+      "file": "1440-homestays-results.png",
+      "scrollY": 735
+    },
+    {
+      "width": 1440,
+      "path": "/motorbike-rentals",
+      "file": "1440-motorbike-rentals-results.png",
+      "scrollY": 735
+    },
+    {
+      "width": 1440,
+      "path": "/combos",
+      "file": "1440-combos-results.png",
+      "scrollY": 735
+    },
+    {
+      "width": 390,
+      "path": "/tours",
+      "file": "390-tours-results.png",
+      "scrollY": 873
+    },
+    {
+      "width": 390,
+      "path": "/homestays",
+      "file": "390-homestays-results.png",
+      "scrollY": 884
+    },
+    {
+      "width": 390,
+      "path": "/motorbike-rentals",
+      "file": "390-motorbike-rentals-results.png",
+      "scrollY": 884
+    },
+    {
+      "width": 390,
+      "path": "/combos",
+      "file": "390-combos-results.png",
+      "scrollY": 884
+    }
+  ]
+}

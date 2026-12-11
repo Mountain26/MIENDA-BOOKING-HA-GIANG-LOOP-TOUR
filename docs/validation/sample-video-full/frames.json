@@ -1,0 +1,138 @@
+{
+  "duration": 65.914167,
+  "step": 2,
+  "frames": [
+    {
+      "t": 0.2,
+      "name": "frame-00-0.2s.png"
+    },
+    {
+      "t": 2.2,
+      "name": "frame-01-2.2s.png"
+    },
+    {
+      "t": 4.2,
+      "name": "frame-02-4.2s.png"
+    },
+    {
+      "t": 6.2,
+      "name": "frame-03-6.2s.png"
+    },
+    {
+      "t": 8.2,
+      "name": "frame-04-8.2s.png"
+    },
+    {
+      "t": 10.2,
+      "name": "frame-05-10.2s.png"
+    },
+    {
+      "t": 12.2,
+      "name": "frame-06-12.2s.png"
+    },
+    {
+      "t": 14.2,
+      "name": "frame-07-14.2s.png"
+    },
+    {
+      "t": 16.2,
+      "name": "frame-08-16.2s.png"
+    },
+    {
+      "t": 18.2,
+      "name": "frame-09-18.2s.png"
+    },
+    {
+      "t": 20.2,
+      "name": "frame-10-20.2s.png"
+    },
+    {
+      "t": 22.2,
+      "name": "frame-11-22.2s.png"
+    },
+    {
+      "t": 24.2,
+      "name": "frame-12-24.2s.png"
+    },
+    {
+      "t": 26.2,
+      "name": "frame-13-26.2s.png"
+    },
+    {
+      "t": 28.2,
+      "name": "frame-14-28.2s.png"
+    },
+    {
+      "t": 30.2,
+      "name": "frame-15-30.2s.png"
+    },
+    {
+      "t": 32.2,
+      "name": "frame-16-32.2s.png"
+    },
+    {
+      "t": 34.2,
+      "name": "frame-17-34.2s.png"
+    },
+    {
+      "t": 36.2,
+      "name": "frame-18-36.2s.png"
+    },
+    {
+      "t": 38.2,
+      "name": "frame-19-38.2s.png"
+    },
+    {
+      "t": 40.2,
+      "name": "frame-20-40.2s.png"
+    },
+    {
+      "t": 42.2,
+      "name": "frame-21-42.2s.png"
+    },
+    {
+      "t": 44.2,
+      "name": "frame-22-44.2s.png"
+    },
+    {
+      "t": 46.2,
+      "name": "frame-23-46.2s.png"
+    },
+    {
+      "t": 48.2,
+      "name": "frame-24-48.2s.png"
+    },
+    {
+      "t": 50.2,
+      "name": "frame-25-50.2s.png"
+    },
+    {
+      "t": 52.2,
+      "name": "frame-26-52.2s.png"
+    },
+    {
+      "t": 54.2,
+      "name": "frame-27-54.2s.png"
+    },
+    {
+      "t": 56.2,
+      "name": "frame-28-56.2s.png"
+    },
+    {
+      "t": 58.2,
+      "name": "frame-29-58.2s.png"
+    },
+    {
+      "t": 60.2,
+      "name": "frame-30-60.2s.png"
+    },
+    {
+      "t": 62.2,
+      "name": "frame-31-62.2s.png"
+    },
+    {
+      "t": 64.2,
+      "name": "frame-32-64.2s.png"
+    }
+  ]
+}

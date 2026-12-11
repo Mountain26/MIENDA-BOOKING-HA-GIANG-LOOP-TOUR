@@ -1,0 +1,191 @@
+/* A stable, promptly operable panel; scenic entrance never covers its controls. */
+.widget:global(.booking-widget) {
+  animation: none;
+  opacity: 1;
+  transform: none;
+  padding: 23px 28px 18px;
+  border: 1px solid #e2ddc8;
+  border-top: 3px solid #d99b61;
+  border-radius: 18px;
+  box-shadow:
+    0 24px 65px #123c2a2b,
+    0 3px 10px #123c2a0c;
+  background: #fffefa;
+}
+.widget :global(.widget-intro) {
+  margin-bottom: 9px;
+  align-items: center;
+}
+.widget :global(.widget-intro) h2 {
+  font-size: 17px;
+  line-height: 1.5;
+  letter-spacing: -0.45px;
+  font-weight: 700;
+}
+.widget :global(.booking-kicker) {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.7px;
+  font-weight: 600;
+  color: #986036;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+.widget :global(.widget-intro) > span {
+  padding: 6px 9px;
+  background: #edf3e7;
+  border-radius: 20px;
+  color: #52694a;
+  font-size: 10px;
+}
+.widget :global(.booking-tabs) {
+  border-bottom: 0;
+  gap: 9px;
+  margin-bottom: 17px;
+  padding-block: 3px;
+  scroll-padding: 3px;
+}
+.widget :global(.booking-tabs) > button {
+  border: 0;
+  border-radius: 24px;
+  min-height: 43px;
+  padding: 10px 16px;
+  font-size: 12px;
+  background: #eef2e8;
+  color: #4c6451;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.widget :global(.booking-tabs) > button[aria-selected="true"] {
+  background: #1e573f;
+  color: #fffef2;
+  box-shadow: 0 3px 10px #21463117;
+}
+.widget :global(.booking-tabs) > button:hover:not([aria-selected="true"]) {
+  background: #e0e9d6;
+}
+.widget :global(.booking-fields) {
+  min-height: 75px;
+  gap: 10px;
+}
+.widget :global(.booking-field) {
+  background: #edf2e7;
+  border-color: #e0e8d6;
+  border-radius: 11px;
+  padding: 12px 14px 10px;
+}
+.widget :global(.booking-field) > span {
+  font-size: 10px;
+  line-height: 1.5;
+  color: #586b52;
+  margin-bottom: 5px;
+}
+.widget :global(.booking-field) input,
+.widget :global(.booking-field) select {
+  font-size: 13px;
+  font-weight: 600;
+}
+.widget :global(.stepper) > button {
+  width: 30px;
+  height: 30px;
+}
+.widget :global(.search-button) {
+  border-radius: 11px;
+  font-size: 13px;
+  padding-inline: 17px;
+  gap: 10px;
+  box-shadow: 0 4px 12px #b4512519;
+}
+.widget :global(.search-button) > svg:last-child {
+  display: block;
+}
+.widget :global(.widget-note) {
+  font-size: 10px;
+  margin-top: 14px;
+  color: #58694f;
+}
+@media (max-width: 1100px) {
+  .widget :global(.booking-tabs) > button {
+    padding: 10px 13px;
+    font-size: 11px;
+    gap: 6px;
+  }
+  .widget :global(.search-button) {
+    font-size: 11px;
+    gap: 7px;
+    padding-inline: 12px;
+  }
+  .widget :global(.booking-field) input,
+  .widget :global(.booking-field) select {
+    font-size: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .widget:global(.booking-widget) {
+    padding: 17px 14px 15px;
+    border-radius: 15px;
+    border-top-width: 3px;
+    box-shadow: 0 16px 40px #123c2a22;
+  }
+  .widget :global(.widget-intro) {
+    margin-bottom: 11px;
+  }
+  .widget :global(.widget-intro) h2 {
+    font-size: 14px;
+    letter-spacing: -0.3px;
+  }
+  .widget :global(.booking-kicker) {
+    font-size: 7px;
+    letter-spacing: 1.3px;
+    margin-bottom: 4px;
+  }
+  .widget :global(.booking-tabs) {
+    margin-bottom: 13px;
+    gap: 7px;
+  }
+  .widget :global(.booking-tabs) > button {
+    font-size: 11px;
+    min-height: 41px;
+    padding: 10px 12px;
+    gap: 6px;
+  }
+  .widget :global(.booking-tabs) > button > svg {
+    width: 17px;
+    height: 17px;
+  }
+  .widget :global(.booking-fields) {
+    gap: 8px;
+  }
+  .widget :global(.booking-field) {
+    padding: 10px 10px 9px;
+    min-height: 66px;
+    border-radius: 10px;
+  }
+  .widget :global(.booking-field) > span {
+    font-size: 9px;
+  }
+  .widget :global(.booking-field) input,
+  .widget :global(.booking-field) select {
+    font-size: 12px;
+  }
+  .widget :global(.count-field) {
+    min-height: 53px;
+  }
+  .widget :global(.has-end) :global(.count-field) {
+    min-height: 66px;
+  }
+  .widget :global(.stepper) > button {
+    width: 29px;
+    height: 29px;
+  }
+  .widget :global(.search-button) {
+    min-height: 48px;
+    font-size: 13px;
+  }
+  .widget :global(.widget-note) {
+    font-size: 9px;
+    line-height: 1.7;
+    margin-top: 11px;
+  }
+}

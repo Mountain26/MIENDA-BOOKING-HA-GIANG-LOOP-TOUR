@@ -1,0 +1,110 @@
+[
+  {
+    "route": "/combos",
+    "y": 644,
+    "height": 321.625,
+    "labels": [
+      "Tìm theo tên / điểm đến",
+      "Khu vực / chặng\nTất cả\nHà Nội · Đồng Văn · Du Già\nHà Nội · Du Già",
+      "Ngày khởi hành",
+      "Ngày kết thúc",
+      "Số khách"
+    ],
+    "dateTypes": [
+      {
+        "required": false,
+        "min": "2026-12-11"
+      },
+      {
+        "required": false,
+        "min": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "route": "/homestays",
+    "y": 644,
+    "height": 321.625,
+    "labels": [
+      "Tìm theo tên / điểm đến",
+      "Khu vực / chặng\nTất cả\nĐồng Văn\nDu Già",
+      "Ngày nhận phòng",
+      "Ngày trả phòng",
+      "Số khách"
+    ],
+    "dateTypes": [
+      {
+        "required": false,
+        "min": "2026-12-11"
+      },
+      {
+        "required": false,
+        "min": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "route": "/motorbike-rentals",
+    "y": 644,
+    "height": 321.625,
+    "labels": [
+      "Tìm theo tên / điểm đến",
+      "Khu vực / chặng\nTất cả\nTrung tâm Hà Giang",
+      "Ngày nhận xe",
+      "Ngày kết thúc",
+      "Số xe"
+    ],
+    "dateTypes": [
+      {
+        "required": false,
+        "min": "2026-12-11"
+      },
+      {
+        "required": false,
+        "min": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "route": "/easy-riders",
+    "y": 644,
+    "height": 310.28125,
+    "labels": [
+      "Tìm theo tên / điểm đến",
+      "Khu vực / chặng\nTất cả\nHà Giang · Quản Bạ\nĐồng Văn · Mèo Vạc · Du Già",
+      "Ngày khởi hành",
+      "Số khách"
+    ],
+    "dateTypes": [
+      {
+        "required": false,
+        "min": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "route": "/transfers",
+    "y": 644,
+    "height": 310.28125,
+    "labels": [
+      "Tìm theo tên / điểm đến",
+      "Khu vực / chặng\nTất cả\nNội Bài → Hà Giang\nHà Giang → Đồng Văn",
+      "Ngày khởi hành",
+      "Số khách"
+    ],
+    "dateTypes": [
+      {
+        "required": false,
+        "min": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "emptyState": [
+      "No matching sample options",
+      "Explore your options",
+      "Try a demo request",
+      "Manual confirmation when live"
+    ]
+  }
+]

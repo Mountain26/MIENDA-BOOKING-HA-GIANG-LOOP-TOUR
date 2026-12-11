@@ -1,0 +1,1475 @@
+{
+  "inspectedAt": "2026-12-11T00:57:27.656Z",
+  "scope": "Public sitemap discovery and saved browser navigation evidence only. This artifact was finalized offline after a Cloudflare rate-limit notice. No further site requests were made.",
+  "sitemapIndex": "https://taxuabooking.com/sitemap.xml",
+  "sitemapGroups": [
+    "https://taxuabooking.com/sitemap/trang-chinh.xml",
+    "https://taxuabooking.com/sitemap/homestay.xml",
+    "https://taxuabooking.com/sitemap/dich-vu.xml",
+    "https://taxuabooking.com/sitemap/bai-viet.xml",
+    "https://taxuabooking.com/sitemap/dia-diem.xml"
+  ],
+  "robots": {
+    "allow": [
+      "/",
+      "/api/i18n/"
+    ],
+    "disallow": [
+      "/admin",
+      "/api",
+      "/hop-tac/demo",
+      "/hop-tac/xe-may/demo",
+      "/demo"
+    ]
+  },
+  "sitemapDiscovery": {
+    "safeUrlsCountReportedByInMemorySweep": 1298,
+    "countIncludesLocalizedVariants": true,
+    "fullDiscoveredListRetained": false,
+    "reason": "The HTTP metadata sweep was interrupted on the rate-limit notice before its end-of-run write. A complete retained URL inventory and per-URL HTTP status cannot be claimed.",
+    "firstSweepProgressCount": 230,
+    "canonicalPrioritizedSweepProgressCount": 140,
+    "theseAreNotVerifiedCoverageCounts": true
+  },
+  "browserSummary": {
+    "navigationScreens": 36,
+    "renderedPublicNavigationScreens": 24,
+    "deniedNavigationScreens": 12,
+    "uniquePublicNavigationPathsRendered": 18,
+    "homeCapturedSeparately": true
+  },
+  "publicNavigationPaths": [
+    {
+      "path": "/",
+      "label": "Trang chủ",
+      "type": "homepage"
+    },
+    {
+      "path": "/ban-do",
+      "label": "Bản đồ check-in",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/cafe",
+      "label": "Cafe Tà Xùa",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/cam-ket",
+      "label": "Cam kếtĐền tới 100tr nếu dịch vụ sai cam kết",
+      "type": "policy / trust"
+    },
+    {
+      "path": "/cam-ket/dieu-khoan",
+      "label": "Điều khoản & hoàn tiền",
+      "type": "policy / trust"
+    },
+    {
+      "path": "/chinh-sach-bao-mat",
+      "label": "Chính sách bảo mật",
+      "type": "policy / trust"
+    },
+    {
+      "path": "/combo",
+      "label": "Combo du lịch Tà Xùa",
+      "type": "combo booking"
+    },
+    {
+      "path": "/diem-den",
+      "label": "Điểm tham quan Tà Xùa",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/diem-den/amei-hill",
+      "label": "Amei Hill",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/cay-co-don",
+      "label": "Cây cô đơn",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/dinh-gio",
+      "label": "Đỉnh Gió",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/ho-mat-ngoc",
+      "label": "Hồ mắt Ngọc",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/lan-co-don",
+      "label": "Lán Cô Đơn",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/mom-ca-heo",
+      "label": "Mỏm cá heo",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/nhuom-cham-ta-xua",
+      "label": "Nhuộm Chàm Tà Xùa",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/nui-doi-thieu-nu",
+      "label": "Núi đôi thiếu nữ",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/song-lung-khung-long",
+      "label": "Sống lưng khủng long",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/ta-xua-farm",
+      "label": "Tà Xùa Farm",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/thac-may-ta-xua-khen-coffee",
+      "label": "Thác Mây Tà Xùa (Khèn Coffee)",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/thao-nguyen-ta-xua",
+      "label": "Thảo nguyên Tà Xùa",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/thon-bua-a",
+      "label": "Thôn Bụa A",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/tiem-tra-kien-nong-dan",
+      "label": "Tiệm trà Kiên Nông Dân",
+      "type": "information"
+    },
+    {
+      "path": "/diem-den/tram-mam-xoi-xim-vang",
+      "label": "Trạm Mâm Xôi - Xím Vàng",
+      "type": "information"
+    },
+    {
+      "path": "/en",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/cam-ket/dieu-khoan",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/chinh-sach-bao-mat",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/combo",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/gioi-thieu",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/homestay",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/homestay/a-lau-homestay-ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/homestay/a-long-homestay-ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/homestay/a-tua-homestay-ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/homestay/amora-homestay-ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/kinh-nghiem",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/lich-trinh",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/lien-he",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/ta-xua",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/taxi",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/thue-xe-may",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/xe-cabin",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/en/xe-om",
+      "label": "EnglishEN",
+      "type": "localized"
+    },
+    {
+      "path": "/gioi-thieu",
+      "label": "Giới thiệu",
+      "type": "information"
+    },
+    {
+      "path": "/homestay",
+      "label": "Homestay & Bungalow Tà Xùa",
+      "type": "homestay listing"
+    },
+    {
+      "path": "/homestay/a-lau-homestay-ta-xua",
+      "label": "A Lầu Homestay",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/a-long-homestay-ta-xua",
+      "label": "A Lồng Homestay",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/a-tua-homestay-ta-xua",
+      "label": "A Tủa Homestay",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/amora-homestay-ta-xua",
+      "label": "Amora homestay Tà Xùa",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/cloud-garden-ta-xua",
+      "label": "Cloud Garden",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/fiona-retreat-ta-xua",
+      "label": "Fiona Retreat",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/lung-chung-house-ta-xua",
+      "label": "Lưng Chừng House",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/nhat-nang-house-ta-xua",
+      "label": "Nhặt Nắng House",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/omely-homestay-ta-xua",
+      "label": "Omely Homestay Tà Xùa",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/reu-homestay-ta-xua",
+      "label": "Rêu Homestay",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/ta-xua-boutique",
+      "label": "Tà Xùa Boutique",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/homestay/ta-xua-clouds-homestay",
+      "label": "Tà Xùa Clouds Homestay",
+      "type": "homestay detail"
+    },
+    {
+      "path": "/hop-tac",
+      "label": "Tiện íchPhần mềm miễn phí cho chủ dịch vụ",
+      "type": "information"
+    },
+    {
+      "path": "/huong-dan",
+      "label": "Hướng dẫn đặt dịch vụ",
+      "type": "information"
+    },
+    {
+      "path": "/kinh-nghiem",
+      "label": "Kinh nghiệm du lịch",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/an-uong",
+      "label": "Ăn uống & đặc sản",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/cam-nang",
+      "label": "Cẩm nang & mẹo",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/di-chuyen",
+      "label": "Di chuyển",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/diem-den",
+      "label": "Điểm đến & trải nghiệm",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/lich-trinh",
+      "label": "Lịch trình & chi phí",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/review-homestay",
+      "label": "Review homestay",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/so-sanh",
+      "label": "So sánh điểm đến",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/chu-de/tu-tinh",
+      "label": "Đi từ các tỉnh",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "label": "Tiếng Việt✓",
+      "type": "guide detail"
+    },
+    {
+      "path": "/kinh-nghiem/ta-xua-mua-nao-dep-nhat",
+      "label": "Tà Xùa mùa nào đẹp?",
+      "type": "guide detail"
+    },
+    {
+      "path": "/ko",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/cam-ket/dieu-khoan",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/chinh-sach-bao-mat",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/combo",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/gioi-thieu",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/homestay",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/homestay/a-lau-homestay-ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/homestay/a-long-homestay-ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/homestay/a-tua-homestay-ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/homestay/amora-homestay-ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/kinh-nghiem",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/lich-trinh",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/lien-he",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/ta-xua",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/taxi",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/thue-xe-may",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/xe-cabin",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/ko/xe-om",
+      "label": "한국어한국어",
+      "type": "localized"
+    },
+    {
+      "path": "/lich-trinh",
+      "label": "Lịch trình & chi phí",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/lien-he",
+      "label": "Thông tin liên hệ",
+      "type": "information"
+    },
+    {
+      "path": "/nha-hang",
+      "label": "Nhà hàng Tà Xùa",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/ta-xua",
+      "label": "Tà Xùa ở đâu?",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/taxi",
+      "label": "Taxi Tà Xùa",
+      "type": "local transport booking"
+    },
+    {
+      "path": "/thoi-tiet-ta-xua",
+      "label": "Thời tiết Tà Xùa",
+      "type": "travel guide / directory"
+    },
+    {
+      "path": "/thue-xe-may",
+      "label": "Thuê xe máy Tà Xùa",
+      "type": "local transport booking"
+    },
+    {
+      "path": "/xe-cabin",
+      "label": "Xe cabin đi Tà Xùa",
+      "type": "bus booking"
+    },
+    {
+      "path": "/xe-om",
+      "label": "Xe ôm Tà Xùa",
+      "type": "local transport booking"
+    },
+    {
+      "path": "/zh",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/cam-ket/dieu-khoan",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/chinh-sach-bao-mat",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/combo",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/gioi-thieu",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/homestay",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/homestay/a-lau-homestay-ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/homestay/a-long-homestay-ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/homestay/a-tua-homestay-ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/homestay/amora-homestay-ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/kinh-nghiem",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/lich-trinh",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/lien-he",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/ta-xua",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/taxi",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/thue-xe-may",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/xe-cabin",
+      "label": "中文中文",
+      "type": "localized"
+    },
+    {
+      "path": "/zh/xe-om",
+      "label": "中文中文",
+      "type": "localized"
+    }
+  ],
+  "browserCoverage": [
+    {
+      "label": "nav-00-desktop",
+      "url": "https://taxuabooking.com/combo",
+      "path": "/combo",
+      "title": "Combo Tà Xùa: xe cabin khứ hồi + homestay trọn gói",
+      "type": "combo booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Combo Tà Xùa · xe cabin + homestay trọn gói",
+        "9 combo phù hợp",
+        "Combo Tà Xùa: xe cabin khứ hồi + homestay trọn gói",
+        "Câu hỏi thường gặp",
+        "Combo Tà Xùa 2 ngày 1 đêm giá bao nhiêu?",
+        "Combo gồm những gì?",
+        "Chọn ngày đi, ngày về thế nào cho đúng?",
+        "Đi từ tỉnh khác có đặt combo được không?",
+        "Dịch vụ khác tại Tà Xùa",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-0-mobile",
+      "url": "https://taxuabooking.com/combo",
+      "path": "/combo",
+      "title": "Combo Tà Xùa: xe cabin khứ hồi + homestay trọn gói",
+      "type": "combo booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Combo Tà Xùa · xe cabin + homestay trọn gói",
+        "9 combo phù hợp",
+        "Combo Tà Xùa: xe cabin khứ hồi + homestay trọn gói",
+        "Câu hỏi thường gặp",
+        "Combo Tà Xùa 2 ngày 1 đêm giá bao nhiêu?",
+        "Combo gồm những gì?",
+        "Chọn ngày đi, ngày về thế nào cho đúng?",
+        "Đi từ tỉnh khác có đặt combo được không?",
+        "Dịch vụ khác tại Tà Xùa",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-01-desktop",
+      "url": "https://taxuabooking.com/xe-cabin",
+      "path": "/xe-cabin",
+      "title": "Xe cabin Hà Nội – Tà Xùa: giá vé & chỗ trống",
+      "type": "bus booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Xe cabin Hà Nội – Tà Xùa · giá vé & chỗ trống theo ngày",
+        "So sánh nhà xe cabin Hà Nội – Tà Xùa",
+        "Đặt xe cabin Hà Nội – Tà Xùa trên Tà Xùa Booking",
+        "Câu hỏi thường gặp",
+        "Vé xe cabin Hà Nội đi Tà Xùa bao nhiêu tiền?",
+        "Xe cabin đi Tà Xùa chạy lúc mấy giờ?",
+        "Ở tỉnh khác có xe đón đi Tà Xùa không?",
+        "Nên đặt vé xe đi Tà Xùa trước bao lâu?",
+        "Đặt vé có phải thanh toán online không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-1-mobile",
+      "url": "https://taxuabooking.com/xe-cabin",
+      "path": "/xe-cabin",
+      "title": "Xe cabin Hà Nội – Tà Xùa: giá vé & chỗ trống",
+      "type": "bus booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Xe cabin Hà Nội – Tà Xùa · giá vé & chỗ trống theo ngày",
+        "So sánh nhà xe cabin Hà Nội – Tà Xùa",
+        "Đặt xe cabin Hà Nội – Tà Xùa trên Tà Xùa Booking",
+        "Câu hỏi thường gặp",
+        "Vé xe cabin Hà Nội đi Tà Xùa bao nhiêu tiền?",
+        "Xe cabin đi Tà Xùa chạy lúc mấy giờ?",
+        "Ở tỉnh khác có xe đón đi Tà Xùa không?",
+        "Nên đặt vé xe đi Tà Xùa trước bao lâu?",
+        "Đặt vé có phải thanh toán online không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-02-desktop",
+      "url": "https://taxuabooking.com/homestay",
+      "path": "/homestay",
+      "title": "Homestay Tà Xùa: đặt phòng 46 nhà, giá từ 200.000đ/đêm",
+      "type": "homestay listing",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Homestay Tà Xùa · giá & phòng trống theo ngày",
+        "46 homestay phù hợp",
+        "Tất cả homestay tại Tà Xùa",
+        "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+        "Câu hỏi thường gặp",
+        "Giá homestay Tà Xùa bao nhiêu một đêm?",
+        "Đặt phòng homestay Tà Xùa ở đâu, có phải trả tiền trước không?",
+        "Nên ở khu nào ở Tà Xùa?",
+        "Mấy giờ nhận phòng và trả phòng?",
+        "Đặt homestay Tà Xùa trước bao lâu?",
+        "Đi đoàn đông có đặt nhiều phòng một lần được không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-2-mobile",
+      "url": "https://taxuabooking.com/homestay",
+      "path": "/homestay",
+      "title": "Homestay Tà Xùa: đặt phòng 46 nhà, giá từ 200.000đ/đêm",
+      "type": "homestay listing",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Homestay Tà Xùa · giá & phòng trống theo ngày",
+        "46 homestay phù hợp",
+        "Tất cả homestay tại Tà Xùa",
+        "Đặt homestay Tà Xùa: xem giá và phòng trống theo ngày",
+        "Câu hỏi thường gặp",
+        "Giá homestay Tà Xùa bao nhiêu một đêm?",
+        "Đặt phòng homestay Tà Xùa ở đâu, có phải trả tiền trước không?",
+        "Nên ở khu nào ở Tà Xùa?",
+        "Mấy giờ nhận phòng và trả phòng?",
+        "Đặt homestay Tà Xùa trước bao lâu?",
+        "Đi đoàn đông có đặt nhiều phòng một lần được không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-03-desktop",
+      "url": "https://taxuabooking.com/thue-xe-may",
+      "path": "/thue-xe-may",
+      "title": "Thuê xe máy Tà Xùa: giá từ 180.000đ/ngày, xem xe còn trống",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Thuê xe máy Tà Xùa · giá thuê & xe trống theo ngày",
+        "Thuê xe máy ở Tà Xùa: giá, loại xe và lưu ý",
+        "Câu hỏi thường gặp",
+        "Thuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?",
+        "Thuê xe máy ở Tà Xùa có cần bằng lái không?",
+        "Xe máy đi được những điểm nào ở Tà Xùa?",
+        "Có giao xe tận homestay không?",
+        "Nên đặt xe máy trước bao lâu?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-3-mobile",
+      "url": "https://taxuabooking.com/thue-xe-may",
+      "path": "/thue-xe-may",
+      "title": "Thuê xe máy Tà Xùa: giá từ 180.000đ/ngày, xem xe còn trống",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Thuê xe máy Tà Xùa · giá thuê & xe trống theo ngày",
+        "Thuê xe máy ở Tà Xùa: giá, loại xe và lưu ý",
+        "Câu hỏi thường gặp",
+        "Thuê xe máy ở Tà Xùa bao nhiêu tiền một ngày?",
+        "Thuê xe máy ở Tà Xùa có cần bằng lái không?",
+        "Xe máy đi được những điểm nào ở Tà Xùa?",
+        "Có giao xe tận homestay không?",
+        "Nên đặt xe máy trước bao lâu?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-04-desktop",
+      "url": "https://taxuabooking.com/xe-om",
+      "path": "/xe-om",
+      "title": "Xe ôm Tà Xùa: tài xế bản địa, giá theo tuyến",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Xe ôm Tà Xùa · tài xế bản địa, giá theo tuyến",
+        "Bảng giá xe ôm Tà Xùa theo chặng",
+        "Xe ôm Tà Xùa: tài xế bản địa, giá theo tuyến",
+        "Câu hỏi thường gặp",
+        "Xe ôm từ trung tâm Tà Xùa lên Sống lưng khủng long bao nhiêu tiền?",
+        "Xe ôm đi Mỏm cá heo, Cây cô đơn giá bao nhiêu?",
+        "Có nên đi xe ôm thay vì tự lái xe máy không?",
+        "Có cần đặt xe ôm trước không?",
+        "Có thuê xe ôm cả ngày được không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-4-mobile",
+      "url": "https://taxuabooking.com/xe-om",
+      "path": "/xe-om",
+      "title": "Xe ôm Tà Xùa: tài xế bản địa, giá theo tuyến",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Xe ôm Tà Xùa · tài xế bản địa, giá theo tuyến",
+        "Bảng giá xe ôm Tà Xùa theo chặng",
+        "Xe ôm Tà Xùa: tài xế bản địa, giá theo tuyến",
+        "Câu hỏi thường gặp",
+        "Xe ôm từ trung tâm Tà Xùa lên Sống lưng khủng long bao nhiêu tiền?",
+        "Xe ôm đi Mỏm cá heo, Cây cô đơn giá bao nhiêu?",
+        "Có nên đi xe ôm thay vì tự lái xe máy không?",
+        "Có cần đặt xe ôm trước không?",
+        "Có thuê xe ôm cả ngày được không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-05-desktop",
+      "url": "https://taxuabooking.com/taxi",
+      "path": "/taxi",
+      "title": "Taxi Tà Xùa: xe 4–7 chỗ, thuê cả ngày từ 1.600.000đ",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Taxi Tà Xùa · xe 4–7 chỗ, giá theo ngày",
+        "Taxi Tà Xùa: xe 4–7 chỗ thuê theo ngày",
+        "Câu hỏi thường gặp",
+        "Thuê taxi Tà Xùa cả ngày bao nhiêu tiền?",
+        "Taxi có đi được Sống lưng khủng long, Mỏm cá heo không?",
+        "Có taxi đưa đón Hà Nội – Tà Xùa không?",
+        "Taxi hay xe ôm thì hợp hơn?",
+        "Đặt taxi Tà Xùa thế nào?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-5-mobile",
+      "url": "https://taxuabooking.com/taxi",
+      "path": "/taxi",
+      "title": "Taxi Tà Xùa: xe 4–7 chỗ, thuê cả ngày từ 1.600.000đ",
+      "type": "local transport booking",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Taxi Tà Xùa · xe 4–7 chỗ, giá theo ngày",
+        "Taxi Tà Xùa: xe 4–7 chỗ thuê theo ngày",
+        "Câu hỏi thường gặp",
+        "Thuê taxi Tà Xùa cả ngày bao nhiêu tiền?",
+        "Taxi có đi được Sống lưng khủng long, Mỏm cá heo không?",
+        "Có taxi đưa đón Hà Nội – Tà Xùa không?",
+        "Taxi hay xe ôm thì hợp hơn?",
+        "Đặt taxi Tà Xùa thế nào?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-06-desktop",
+      "url": "https://taxuabooking.com/ta-xua",
+      "path": "/ta-xua",
+      "title": "Tà Xùa ở đâu? Thuộc tỉnh nào, cách Hà Nội bao xa",
+      "type": "travel guide / directory",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Tà Xùa ở đâu? Xã vùng cao của tỉnh Sơn La",
+        "Tà Xùa trong số liệu",
+        "Tà Xùa thuộc tỉnh nào? Vị trí và hành chính",
+        "Tà Xùa cao bao nhiêu? Độ cao và khí hậu",
+        "Tà Xùa mùa nào đẹp?",
+        "Đi Tà Xùa từ Hà Nội bằng gì?",
+        "Ở đâu khi đến Tà Xùa?",
+        "Tà Xùa có gì? Các điểm tham quan chính",
+        "Người H'Mông ở Tà Xùa",
+        "Câu hỏi thường gặp",
+        "Tà Xùa ở đâu?",
+        "Tà Xùa thuộc tỉnh nào?",
+        "Tà Xùa cách Hà Nội bao nhiêu km?",
+        "Tà Xùa cao bao nhiêu mét?",
+        "Tà Xùa có lạnh không?",
+        "Đi Tà Xùa bằng gì?",
+        "Ở đâu khi đến Tà Xùa?",
+        "Đọc thêm về Tà Xùa",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-07-desktop",
+      "url": "https://taxuabooking.com/kinh-nghiem",
+      "path": "/kinh-nghiem",
+      "title": "Kinh nghiệm du lịch Tà Xùa | Tà Xùa Booking",
+      "type": "travel guide / directory",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Kinh nghiệm du lịch Tà Xùa",
+        "Điểm đến & trải nghiệm",
+        "Tà Xùa có gì chơi? 13 điểm check-in và thứ tự nên đi",
+        "Sống lưng khủng long Tà Xùa: đường đi, giá vé, giờ đẹp",
+        "Mùa hoa Tà Xùa: tớ dày, mận, đào nở tháng mấy?",
+        "Mỏm cá heo Tà Xùa, cây cô đơn: đường đi, vé, giờ đẹp",
+        "Trekking Tà Xùa: leo đỉnh 2.865m, rừng rêu, thuê porter",
+        "Đỉnh Gió Tà Xùa: cách trung tâm 3km, săn mây miễn phí",
+        "Lịch trình & chi phí",
+        "Lịch trình Tà Xùa 2 ngày 1 đêm: săn mây, chọn xe, chọn home",
+        "Chi phí du lịch Tà Xùa tự túc: bảng giá từng khoản, 3 mức",
+        "Tà Xùa tháng 12: mây dày, đêm 5–10°C, giá phòng ra sao",
+        "Lịch trình Tà Xùa 3 ngày 2 đêm: săn mây, chọn xe, chọn home",
+        "Đi Tà Xùa với trẻ nhỏ: chọn xe, homestay cho gia đình",
+        "Tà Xùa tháng 11: đầu mùa mây, chưa có giá lễ, nên đi?",
+        "Di chuyển",
+        "Thuê xe máy Tà Xùa ở đâu? 3 điểm thuê, giá từ 180.000đ",
+        "So sánh nhà xe đi Tà Xùa: giá vé, giờ chạy 7 nhà xe cabin, limousine",
+        "Combo Tà Xùa: xe cabin + homestay giá bao nhiêu, đặt ở đâu?",
+        "Đặt xe đi Tà Xùa: cách đặt, đổi, huỷ vé xe cabin",
+        "Xe cabin đi Tà Xùa đón ở đâu? Điểm đón Hà Nội, 13 tỉnh",
+        "Giá xe ôm, taxi Tà Xùa: bảng giá từng chặng, thuê ngày",
+        "Đi từ các tỉnh",
+        "Từ Mộc Châu, Sơn La sang Tà Xùa: đường đi & gợi ý ghép tuyến",
+        "Từ Sapa đi Tà Xùa bao nhiêu km? 3 cung đường, mấy tiếng",
+        "Từ Bắc Ninh đi Tà Xùa: 5 nhà xe cabin, vé từ 700.000đ",
+        "Từ Hà Nội đi Tà Xùa: 7 nhà xe cabin, limousine, lên xe ở đâu?",
+        "Từ Lào Cai, Sa Pa đi Tà Xùa: đường đi, xe cabin, giá vé",
+        "Xe Ninh Bình đi Tà Xùa: 3 nhà xe cabin, giá từ 850.000đ",
+        "Ăn uống & đặc sản",
+        "Cà phê săn mây Tà Xùa theo khu: Đỉnh Gió, Khe Cải",
+        "Ăn sáng Tà Xùa: quán mở sớm từ 5h sau buổi săn mây",
+        "Đặc sản Tà Xùa mua về làm quà: 8 món, giá và chỗ mua",
+        "Ăn gì ở Tà Xùa? 10 đặc sản nên thử, giá từ 90.000đ",
+        "Cẩm nang & mẹo",
+        "Homestay Tà Xùa view biển mây đẹp: 13 nơi săn mây tại phòng",
+        "Ở Tà Xùa nên chọn khu nào? Trung tâm, Đỉnh Gió, Khe Cải",
+        "Kinh nghiệm du lịch Tà Xùa từ A–Z: mùa, xe, phòng, chi phí",
+        "Homestay Tà Xùa giá rẻ: 16 nơi dưới 700.000đ/đêm",
+        "Tà Xùa mùa đông lạnh cỡ nào? Mặc gì, có băng giá không",
+        "Đi Tà Xùa có nguy hiểm không? 9 lưu ý an toàn cần biết",
+        "So sánh điểm đến",
+        "Tà Xùa hay Sapa: có gần nhau không, cách bao nhiêu km?",
+        "Săn mây miền Bắc ở đâu? So sánh 9 điểm với Tà Xùa",
+        "Cao Bằng hay Tà Xùa: nên đi đâu, mấy ngày, mùa nào?",
+        "Pù Luông hay Tà Xùa: nên đi đâu, mùa nào, mấy ngày?",
+        "Tà Xùa hay Mộc Châu: nên đi đâu, khác nhau thế nào?",
+        "Hà Giang hay Tà Xùa: nên đi đâu, mấy ngày, tốn bao nhiêu?",
+        "Review homestay",
+        "Review Noong ơi Homestay Tà Xùa: vách kính săn mây từ giường",
+        "Review La Chếu Homestay Tà Xùa: xa trung tâm, view mây đẹp",
+        "Review Lang Thang Homestay Tà Xùa: 10 phòng Mây giống nhau",
+        "Review Thác Mây Tà Xùa: căn Lux bồn tắm kính, show acoustic",
+        "Review Pao Homestay Tà Xùa: cửa kính nhìn núi, gần quán xá",
+        "Review Thơ Garden Tà Xùa: phòng mới, ngủ ấm, chủ chu đáo",
+        "Mục lục tất cả bài viết",
+        "Điểm đến & trải nghiệm(13)",
+        "Lịch trình & chi phí(22)",
+        "Di chuyển(18)",
+        "Đi từ các tỉnh(32)",
+        "Ăn uống & đặc sản(7)",
+        "Cẩm nang & mẹo(24)",
+        "So sánh điểm đến(17)",
+        "Review homestay(46)",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-08-desktop",
+      "url": "https://taxuabooking.com/lich-trinh",
+      "path": "/lich-trinh",
+      "title": "Lịch trình & chi phí đi Tà Xùa 2N1Đ, 3N2Đ | Tà Xùa Booking",
+      "type": "travel guide / directory",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Đi Tà Xùa mấy ngày, đi đâu, ăn gì?",
+        "Lịch trình & chi phí đi Tà Xùa",
+        "Nên ghé ở Tà Xùa",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-09-desktop",
+      "url": "https://taxuabooking.com/ban-do",
+      "path": "/ban-do",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "travel guide / directory",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-10-desktop",
+      "url": "https://taxuabooking.com/diem-den",
+      "path": "/diem-den",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "travel guide / directory",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-11-desktop",
+      "url": "https://taxuabooking.com/thoi-tiet-ta-xua",
+      "path": "/thoi-tiet-ta-xua",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "travel guide / directory",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-12-desktop",
+      "url": "https://taxuabooking.com/nha-hang",
+      "path": "/nha-hang",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "travel guide / directory",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-13-desktop",
+      "url": "https://taxuabooking.com/cafe",
+      "path": "/cafe",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "travel guide / directory",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-14-desktop",
+      "url": "https://taxuabooking.com/cam-ket",
+      "path": "/cam-ket",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "policy / trust",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-15-desktop",
+      "url": "https://taxuabooking.com/huong-dan",
+      "path": "/huong-dan",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "information",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-16-desktop",
+      "url": "https://taxuabooking.com/en",
+      "path": "/en",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "localized",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-17-desktop",
+      "url": "https://taxuabooking.com/zh",
+      "path": "/zh",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "localized",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-18-desktop",
+      "url": "https://taxuabooking.com/ko",
+      "path": "/ko",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "localized",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-19-desktop",
+      "url": "https://taxuabooking.com/tai-khoan",
+      "path": "/tai-khoan",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "information",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "Excluded account/customer scope: access denied, no account accessed",
+      "headings": []
+    },
+    {
+      "label": "nav-20-desktop",
+      "url": "https://taxuabooking.com/kinh-nghiem/ta-xua-mua-nao-dep-nhat",
+      "path": "/kinh-nghiem/ta-xua-mua-nao-dep-nhat",
+      "title": "Access denied | taxuabooking.com used Cloudflare to restrict access | taxuabooking.com | Cloudflare",
+      "type": "guide detail",
+      "state": "Cloudflare access denied (1015 observed by browser research)",
+      "scope": "public",
+      "headings": [
+        "Error\n                        1015",
+        "You are being rate limited",
+        "What happened?"
+      ]
+    },
+    {
+      "label": "nav-21-desktop",
+      "url": "https://taxuabooking.com/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "path": "/kinh-nghiem/kinh-nghiem-san-may-ta-xua",
+      "title": "Kinh nghiệm săn mây Tà Xùa: giờ dậy, điểm ngắm, chụp ảnh",
+      "type": "guide detail",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Kinh nghiệm săn mây Tà Xùa: giờ dậy, điểm ngắm, chụp ảnh",
+        "Săn mây Tà Xùa tháng nào dễ gặp mây nhất?",
+        "Cách đoán mây Tà Xùa: tối nay nhìn gì để biết sáng mai?",
+        "Dấu hiệu sáng mai có khả năng cao",
+        "Dấu hiệu nên hạ kỳ vọng",
+        "Mấy giờ dậy để kịp săn mây?",
+        "Săn mây ở điểm nào? So sánh 7 lựa chọn",
+        "Săn mây Tà Xùa nên đi cung nào?",
+        "Săn mây tại phòng: chọn homestay nào?",
+        "Đi săn mây bằng gì, giá xe ôm bao nhiêu?",
+        "Chụp ảnh săn mây và bay flycam ở Tà Xùa",
+        "Chụp biển mây bằng điện thoại thế nào?",
+        "Bay flycam ở Tà Xùa cần lưu ý gì?",
+        "Nên ở mấy đêm để chắc gặp mây?",
+        "Không có mây thì làm gì?",
+        "Câu hỏi thường gặp",
+        "Săn mây Tà Xùa tháng mấy đẹp nhất?",
+        "Mấy giờ thì có mây ở Tà Xùa?",
+        "Làm sao biết sáng mai Tà Xùa có mây?",
+        "Săn mây Tà Xùa ở đâu gần trung tâm nhất?",
+        "Đi săn mây ở Sống lưng khủng long hết bao nhiêu tiền?",
+        "Ở Tà Xùa 1 đêm có đủ để săn mây không?",
+        "Chụp ảnh biển mây Tà Xùa bằng điện thoại có đẹp không?",
+        "Có được bay flycam ở Tà Xùa không?",
+        "Chuẩn bị cho chuyến săn mây",
+        "Review chi tiết các homestay trong bài",
+        "Bài viết cùng chủ đề",
+        "Ở Tà Xùa nên chọn khu nào? Trung tâm, Đỉnh Gió, Khe Cải",
+        "Kinh nghiệm du lịch Tà Xùa từ A–Z: mùa, xe, phòng, chi phí",
+        "Homestay Tà Xùa giá rẻ: 16 nơi dưới 700.000đ/đêm",
+        "Săn mây miền Bắc ở đâu? So sánh 9 điểm với Tà Xùa",
+        "Ninh Bình hay Tà Xùa: nên đi đâu, 1 ngày hay 2 ngày?",
+        "Điện Biên hay Tà Xùa: nên đi đâu, mấy ngày, ghép được không?",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-22-desktop",
+      "url": "https://taxuabooking.com/gioi-thieu",
+      "path": "/gioi-thieu",
+      "title": "Giới thiệu: đại lý đặt xe, phòng Tà Xùa | Tà Xùa Booking",
+      "type": "information",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Giới thiệu Tà Xùa Booking",
+        "Thông tin đơn vị",
+        "Chúng tôi làm gì",
+        "Chúng tôi không phải là",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-23-desktop",
+      "url": "https://taxuabooking.com/lien-he",
+      "path": "/lien-he",
+      "title": "Liên hệ: hotline, Zalo đặt xe, đặt phòng | Tà Xùa Booking",
+      "type": "information",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Thông tin liên hệ",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-24-desktop",
+      "url": "https://taxuabooking.com/chinh-sach-bao-mat",
+      "path": "/chinh-sach-bao-mat",
+      "title": "Chính sách bảo mật | Tà Xùa Booking",
+      "type": "policy / trust",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Chính sách bảo mật",
+        "1. Thông tin chúng tôi thu thập",
+        "2. Mục đích sử dụng",
+        "3. Cookie & đăng nhập",
+        "4. Chia sẻ thông tin",
+        "5. Lưu trữ & bảo mật",
+        "6. Quyền của bạn",
+        "7. Liên hệ",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-25-desktop",
+      "url": "https://taxuabooking.com/cam-ket/dieu-khoan",
+      "path": "/cam-ket/dieu-khoan",
+      "title": "Cam kết minh bạch – điều khoản sử dụng dịch vụ",
+      "type": "policy / trust",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Cam kết minh bạch – Tà Xùa Booking",
+        "Định nghĩa",
+        "Cam kết minh bạch — chi trả tối đa 100.000.000đ",
+        "Đúng giá niêm yết — bồi thường 10.000.000đ",
+        "Giá đã chốt là giá cuối cùng",
+        "Giá trên website và giá chốt",
+        "Sự cố từ nhà cung cấp",
+        "Thiên tai, sạt lở, cấm đường",
+        "Quy trình xử lý yêu cầu",
+        "Điều kiện chung",
+        "Bên cam kết",
+        "Gửi yêu cầu hoàn tiền, bồi thường",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-26-desktop",
+      "url": "https://taxuabooking.com/homestay/amora-homestay-ta-xua",
+      "path": "/homestay/amora-homestay-ta-xua",
+      "title": "Amora homestay Tà Xùa: giá từ 550.000đ/đêm, view mây",
+      "type": "homestay detail",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "Amora homestay Tà Xùa",
+        "Thông tin nhanh về Amora homestay Tà Xùa",
+        "Tiện ích",
+        "Vị trí & xung quanh",
+        "Chính sách",
+        "Chọn phòng",
+        "Đánh giá",
+        "Homestay khác gần đây",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-27-desktop",
+      "url": "https://taxuabooking.com/homestay/a-tua-homestay-ta-xua",
+      "path": "/homestay/a-tua-homestay-ta-xua",
+      "title": "A Tủa Homestay Tà Xùa: giá từ 650.000đ/đêm, view mây",
+      "type": "homestay detail",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "A Tủa Homestay Tà Xùa",
+        "Thông tin nhanh về A Tủa Homestay",
+        "Tiện ích",
+        "Vị trí & xung quanh",
+        "Chính sách",
+        "Chọn phòng",
+        "Đánh giá",
+        "Homestay khác gần đây",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-28-desktop",
+      "url": "https://taxuabooking.com/homestay/a-long-homestay-ta-xua",
+      "path": "/homestay/a-long-homestay-ta-xua",
+      "title": "A Lồng Homestay Tà Xùa: giá từ 550.000đ/đêm, view mây",
+      "type": "homestay detail",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "A Lồng Homestay Tà Xùa",
+        "Thông tin nhanh về A Lồng Homestay",
+        "Tiện ích",
+        "Vị trí & xung quanh",
+        "Chính sách",
+        "Chọn phòng",
+        "Đánh giá",
+        "Homestay khác gần đây",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    },
+    {
+      "label": "nav-29-desktop",
+      "url": "https://taxuabooking.com/homestay/a-lau-homestay-ta-xua",
+      "path": "/homestay/a-lau-homestay-ta-xua",
+      "title": "A Lầu Homestay Tà Xùa: giá từ 650.000đ/đêm, view mây",
+      "type": "homestay detail",
+      "state": "rendered content title retained",
+      "scope": "public",
+      "headings": [
+        "A Lầu Homestay Tà Xùa",
+        "Thông tin nhanh về A Lầu Homestay",
+        "Tiện ích",
+        "Vị trí & xung quanh",
+        "Chính sách",
+        "Chọn phòng",
+        "Đánh giá",
+        "Homestay khác gần đây",
+        "Dịch vụ",
+        "Liên hệ",
+        "Khám phá",
+        "Homestay mới tại Tà Xùa",
+        "Điểm tham quan Tà Xùa"
+      ]
+    }
+  ],
+  "excludedPaths": [
+    "/admin",
+    "/api",
+    "/demo",
+    "/tai-khoan",
+    "/tra-cuu",
+    "/gop-y",
+    "/cam-ket/bang-chung",
+    "/hop-tac/demo",
+    "/hop-tac/xe-may/demo"
+  ],
+  "limitations": [
+    "Not all publicly accessible pages could be inspected.",
+    "No retained complete sitemap URL list.",
+    "Cloudflare access-denied pages do not establish underlying content, layout, or animation.",
+    "No booking forms submitted, no private APIs accessed, no customer records retained.",
+    "No visual or animation behavior can be inferred from the interrupted HTTP sweep.",
+    "Unlinked and dynamically generated public routes may exist."
+  ]
+}

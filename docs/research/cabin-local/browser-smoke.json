@@ -1,0 +1,24 @@
+{
+  "base": "http://localhost:3102",
+  "date": "2026-12-11T16:37:38.619Z",
+  "records": [
+    {
+      "width": 1440,
+      "errors": [],
+      "failed": [],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "failed": [],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "failed": [],
+      "overflow": false
+    }
+  ]
+}

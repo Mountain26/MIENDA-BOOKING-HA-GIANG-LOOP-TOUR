@@ -1,0 +1,2570 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "height": 6259,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang.\nĐi để thương,\nở để nhớ.",
+    "sections": [
+      "Chuyến đi của bạn bắt đầu từ đây.",
+      "Chọn cách bạn khám phá.",
+      "Ngủ một giấc.\nThức dậy giữa miền xanh.",
+      "Những lựa chọn đáng dừng chân.",
+      "Hà Giang Loop · 3 ngày chạm miền đá",
+      "Nếp Núi House",
+      "Chạm Hà Giang · xe + home + xe máy",
+      "Cabin đêm Hà Nội → Hà Giang",
+      "Honda Wave · gọn nhẹ mỗi cung đường",
+      "Nội Bài → Hà Giang · xe riêng 7 chỗ",
+      "Những điều khách muốn kể.",
+      "Chưa có đánh giá được xác minh.",
+      "Chuyện kể trên đường.",
+      "Một vòng Hà Giang, ba ngày đáng nhớ",
+      "Mang gì cho chuyến đi miền cao?",
+      "Ở lại một bản làng, hiểu thêm một vùng đất",
+      "Trước khi\nmình lên đường.",
+      "Một chuyến đi.\nNhiều điều để nhớ.",
+      "Chọn hành trình",
+      "Đi cùng bạn",
+      "Mỗi hành trình bắt đầu bằng một chút tò mò."
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm xuất phát\nHà Giang"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Giảm số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tăng số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm tour"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "01\nTour Hà Giang\nChạm miền đá"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "02\nXe cabin\nĐêm đi, sáng tới"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "03\nHomestay\nỞ giữa bình yên"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "04\nThuê xe máy\nTự do từng chặng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "05\nXe đưa đón\nNhẹ nhàng di chuyển"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "06\nCombo\nGọn một lần chọn"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem lại hành trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều đi"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều về"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Một vòng Hà Giang, ba ngày đáng nhớ"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mang gì cho chuyến đi miền cao?"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ở lại một bản làng, hiểu thêm một vùng đất"
+      }
+    ],
+    "searchY": 664,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/combos",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Xe, nơi ở và đường lên miền đá.",
+    "sections": [
+      "Combo hành trình",
+      "Chạm Hà Giang · Xe + Loop + Homestay",
+      "Thư thả cuối tuần · Xe + Lodge",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nHà Nội · Đồng Văn · Du Già\nHà Nội · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày kết thúc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe + tour + lưu trú"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe + lưu trú"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/bus-tickets",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Ngủ một giấc. Thức dậy giữa miền xanh.",
+    "sections": [
+      "Vé xe Hà Giang",
+      "Hà Nội → Hà Giang · Cabin đêm",
+      "Hà Giang → Hà Nội · Limousine ban ngày",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm khởi hành\nTất cả\nHà Nội\nNội Bài\nHà Giang"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm đến\nTất cả điểm đến\nHà Giang\nHà Nội"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Cabin riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Limousine"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": [],
+    "incompatibleRouteEmpty": true
+  },
+  {
+    "width": 1440,
+    "route": "/homestays",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Một mái hiên. Cả miền núi ở trước mắt.",
+    "sections": [
+      "Homestay & nơi ở",
+      "Nếp Núi House · Đồng Văn",
+      "Hiên Mây Lodge · Du Già",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nĐồng Văn\nDu Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày nhận phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày trả phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Phòng riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Lodge thung lũng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/motorbike-rentals",
+    "height": 2618,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Chọn chiếc xe. Tìm nhịp đi của bạn.",
+    "sections": [
+      "Thuê xe máy",
+      "Honda Wave · Xe số",
+      "Honda XR · Xe côn",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nTrung tâm Hà Giang"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày nhận xe"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày kết thúc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số xe"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe số"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe côn tay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Thêm vào so sánh"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Thêm vào so sánh"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/easy-riders",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Bạn ngắm núi. Người đồng hành giữ nhịp đường.",
+    "sections": [
+      "Easy Rider · Lái xe bản địa",
+      "Một ngày cùng người bản địa",
+      "Lái xe đồng hành · 3 ngày",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nHà Giang · Quản Bạ\nĐồng Văn · Mèo Vạc · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Trong ngày"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nhiều ngày"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/transfers",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Từ nơi bạn đến, tới nơi bạn muốn ở.",
+    "sections": [
+      "Xe riêng & đưa đón",
+      "Nội Bài ↔ Hà Giang · Xe riêng",
+      "Hà Giang ↔ Đồng Văn · Xe riêng",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nNội Bài → Hà Giang\nHà Giang → Đồng Văn"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Sân bay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nội tỉnh"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/tours",
+    "height": 2566,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Qua đèo, chạm mây. Gặp một Hà Giang khác.",
+    "sections": [
+      "Tour Hà Giang Loop",
+      "Hà Giang Loop · 3 ngày 2 đêm",
+      "Đi chậm giữa cao nguyên · 4 ngày 3 đêm",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nQuản Bạ · Đồng Văn · Du Già\nĐồng Văn · Lũng Cú · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "3 ngày 2 đêm"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "4 ngày 3 đêm"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 604,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/tours/loop-3-ngay",
+    "height": 4147,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang Loop · 3 ngày 2 đêm",
+    "sections": [
+      "Một lựa chọn cho chuyến đi của bạn.",
+      "Kế hoạch khởi hành mẫu",
+      "Lịch trình gợi ý",
+      "Lựa chọn gói / phương tiện",
+      "Có lái xe bản địa",
+      "Tự lái · cần kiểm tra điều kiện",
+      "Bao gồm & không bao gồm",
+      "Bao gồm trong mẫu",
+      "Không bao gồm / cần xác nhận",
+      "Trước khi tạo yêu cầu",
+      "Yêu cầu đặt dịch vụ mẫu",
+      "Cùng bạn lên kế hoạch",
+      "Đi chậm giữa cao nguyên · 4 ngày 3 đêm",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem bộ ảnh minh họa"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mở ảnh minh họa 2"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Hành khách giả lập\nKhách demo · một mình\nKhách demo · cặp đôi\nKhách demo · nhóm nhỏ"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Loại phòng / xe / gói\nCó lái xe bản địa · 3.200.000 ₫\nTự lái · cần kiểm tra điều kiện · 2.600.000 ₫\nSức chứa mẫu mỗi lựa chọn: 1"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Tôi hiểu đây là yêu cầu demo cục bộ, không phải đặt chỗ thật."
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Lưu yêu cầu demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Đóng bộ ảnh"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh trước"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh sau"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/travel-guide",
+    "height": 1709,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Đi với một chút tò mò.",
+    "sections": [
+      "Ba ngày trên cung đường Hà Giang",
+      "Mang ít hơn, chuẩn bị kỹ hơn",
+      "Ở lại một bản làng, chậm hơn một chút",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "INPUT",
+        "type": "search",
+        "text": "Tìm bài viết"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Lịch trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chuẩn bị"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Văn hóa & lưu trú"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "height": 1811,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Những hành trình bắt đầu từ Hà Giang",
+    "sections": [
+      "Khởi đầu bằng kết nối",
+      "Con người xác nhận",
+      "Đối tác vận chuyển chiến lược",
+      "Phản hồi từ những hành trình thật",
+      "Nguồn ảnh & minh họa",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "height": 1504,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Cùng lên kế hoạch chuyến đi",
+    "sections": [
+      "Bạn muốn bắt đầu từ đâu?",
+      "Đã có mã demo?",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Dịch vụ quan tâm\nTour Hà Giang Loop\nVé xe Hà Giang\nHomestay & nơi ở\nThuê xe máy\nEasy Rider · Lái xe bản địa\nXe riêng & đưa đón\nCombo hành trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Gợi ý bước tiếp theo"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/booking-lookup",
+    "height": 1398,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Tra cứu yêu cầu mẫu",
+    "sections": [
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Mã demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tra cứu demo"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "route": "/demo-admin",
+    "height": 1817,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Bàn điều hành mẫu",
+    "sections": [
+      "Chưa có yêu cầu phù hợp",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Yêu cầu demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Dịch vụ mẫu"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nhà cung cấp mẫu"
+      },
+      {
+        "tag": "INPUT",
+        "type": "search",
+        "text": "Tìm trong danh sách"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Trạng thái mẫu\nTất cả trạng thái\nYêu cầu demo mới\nĐang xem xét trong demo\nĐã chấp nhận trong demo\nĐã từ chối trong demo\nĐã hủy trong demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạo một yêu cầu giả lập"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": ""
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "height": 10021,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang.\nĐi để thương,\nở để nhớ.",
+    "sections": [
+      "Chuyến đi của bạn bắt đầu từ đây.",
+      "Chọn cách bạn\nkhám phá.",
+      "Ngủ một giấc.\nThức dậy giữa miền xanh.",
+      "Những lựa chọn\nđáng dừng chân.",
+      "Hà Giang Loop · 3 ngày chạm miền đá",
+      "Nếp Núi House",
+      "Chạm Hà Giang · xe + home + xe máy",
+      "Cabin đêm Hà Nội → Hà Giang",
+      "Honda Wave · gọn nhẹ mỗi cung đường",
+      "Nội Bài → Hà Giang · xe riêng 7 chỗ",
+      "Những điều khách muốn kể.",
+      "Chưa có đánh giá được xác minh.",
+      "Chuyện kể trên đường.",
+      "Một vòng Hà Giang, ba ngày đáng nhớ",
+      "Mang gì cho chuyến đi miền cao?",
+      "Ở lại một bản làng, hiểu thêm một vùng đất",
+      "Trước khi\nmình lên đường.",
+      "Một chuyến đi.\nNhiều điều để nhớ.",
+      "Chọn hành trình",
+      "Đi cùng bạn",
+      "Mỗi hành trình bắt đầu bằng một chút tò mò."
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm xuất phát\nHà Giang"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Giảm số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tăng số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm tour"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "01\nTour Hà Giang\nChạm miền đá"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "02\nXe cabin\nĐêm đi, sáng tới"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "03\nHomestay\nỞ giữa bình yên"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "04\nThuê xe máy\nTự do từng chặng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "05\nXe đưa đón\nNhẹ nhàng di chuyển"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "06\nCombo\nGọn một lần chọn"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem lại hành trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều đi"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều về"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Một vòng Hà Giang, ba ngày đáng nhớ"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mang gì cho chuyến đi miền cao?"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ở lại một bản làng, hiểu thêm một vùng đất"
+      }
+    ],
+    "searchY": 572,
+    "errors": [],
+    "menuFocusReturned": true
+  },
+  {
+    "width": 390,
+    "route": "/combos",
+    "height": 3560,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Xe, nơi ở và đường lên miền đá.",
+    "sections": [
+      "Combo hành trình",
+      "Chạm Hà Giang · Xe + Loop + Homestay",
+      "Thư thả cuối tuần · Xe + Lodge",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nHà Nội · Đồng Văn · Du Già\nHà Nội · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày kết thúc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe + tour + lưu trú"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe + lưu trú"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/bus-tickets",
+    "height": 3560,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Ngủ một giấc. Thức dậy giữa miền xanh.",
+    "sections": [
+      "Vé xe Hà Giang",
+      "Hà Nội → Hà Giang · Cabin đêm",
+      "Hà Giang → Hà Nội · Limousine ban ngày",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm khởi hành\nTất cả\nHà Nội\nNội Bài\nHà Giang"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm đến\nTất cả điểm đến\nHà Giang\nHà Nội"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Cabin riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Limousine"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": [],
+    "incompatibleRouteEmpty": true
+  },
+  {
+    "width": 390,
+    "route": "/homestays",
+    "height": 3531,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Một mái hiên. Cả miền núi ở trước mắt.",
+    "sections": [
+      "Homestay & nơi ở",
+      "Nếp Núi House · Đồng Văn",
+      "Hiên Mây Lodge · Du Già",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nĐồng Văn\nDu Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày nhận phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày trả phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Phòng riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Lodge thung lũng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/motorbike-rentals",
+    "height": 3657,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Chọn chiếc xe. Tìm nhịp đi của bạn.",
+    "sections": [
+      "Thuê xe máy",
+      "Honda Wave · Xe số",
+      "Honda XR · Xe côn",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nTrung tâm Hà Giang"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày nhận xe"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày kết thúc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số xe"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe số"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe côn tay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Thêm vào so sánh"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Thêm vào so sánh"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/easy-riders",
+    "height": 3552,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Bạn ngắm núi. Người đồng hành giữ nhịp đường.",
+    "sections": [
+      "Easy Rider · Lái xe bản địa",
+      "Một ngày cùng người bản địa",
+      "Lái xe đồng hành · 3 ngày",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nHà Giang · Quản Bạ\nĐồng Văn · Mèo Vạc · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Trong ngày"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nhiều ngày"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/transfers",
+    "height": 3520,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Từ nơi bạn đến, tới nơi bạn muốn ở.",
+    "sections": [
+      "Xe riêng & đưa đón",
+      "Nội Bài ↔ Hà Giang · Xe riêng",
+      "Hà Giang ↔ Đồng Văn · Xe riêng",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nNội Bài → Hà Giang\nHà Giang → Đồng Văn"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Sân bay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nội tỉnh"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/tours",
+    "height": 3593,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Qua đèo, chạm mây. Gặp một Hà Giang khác.",
+    "sections": [
+      "Tour Hà Giang Loop",
+      "Hà Giang Loop · 3 ngày 2 đêm",
+      "Đi chậm giữa cao nguyên · 4 ngày 3 đêm",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nQuản Bạ · Đồng Văn · Du Già\nĐồng Văn · Lũng Cú · Du Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "3 ngày 2 đêm"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "4 ngày 3 đêm"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/tours/loop-3-ngay",
+    "height": 5545,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang Loop · 3 ngày 2 đêm",
+    "sections": [
+      "Một lựa chọn cho chuyến đi của bạn.",
+      "Kế hoạch khởi hành mẫu",
+      "Lịch trình gợi ý",
+      "Lựa chọn gói / phương tiện",
+      "Có lái xe bản địa",
+      "Tự lái · cần kiểm tra điều kiện",
+      "Bao gồm & không bao gồm",
+      "Bao gồm trong mẫu",
+      "Không bao gồm / cần xác nhận",
+      "Trước khi tạo yêu cầu",
+      "Yêu cầu đặt dịch vụ mẫu",
+      "Cùng bạn lên kế hoạch",
+      "Đi chậm giữa cao nguyên · 4 ngày 3 đêm",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem bộ ảnh minh họa"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mở ảnh minh họa 2"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Hành khách giả lập\nKhách demo · một mình\nKhách demo · cặp đôi\nKhách demo · nhóm nhỏ"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Loại phòng / xe / gói\nCó lái xe bản địa · 3.200.000 ₫\nTự lái · cần kiểm tra điều kiện · 2.600.000 ₫\nSức chứa mẫu mỗi lựa chọn: 1"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Tôi hiểu đây là yêu cầu demo cục bộ, không phải đặt chỗ thật."
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Lưu yêu cầu demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Đóng bộ ảnh"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh trước"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh sau"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/travel-guide",
+    "height": 2820,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Đi với một chút tò mò.",
+    "sections": [
+      "Ba ngày trên cung đường Hà Giang",
+      "Mang ít hơn, chuẩn bị kỹ hơn",
+      "Ở lại một bản làng, chậm hơn một chút",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "INPUT",
+        "type": "search",
+        "text": "Tìm bài viết"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Lịch trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chuẩn bị"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Văn hóa & lưu trú"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "height": 2375,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Những hành trình bắt đầu từ Hà Giang",
+    "sections": [
+      "Khởi đầu bằng kết nối",
+      "Con người xác nhận",
+      "Đối tác vận chuyển chiến lược",
+      "Phản hồi từ những hành trình thật",
+      "Nguồn ảnh & minh họa",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "height": 1754,
+    "overflow": false,
+    "headers": 2,
+    "h1": "Cùng lên kế hoạch chuyến đi",
+    "sections": [
+      "Bạn muốn bắt đầu từ đâu?",
+      "Đã có mã demo?",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Dịch vụ quan tâm\nTour Hà Giang Loop\nVé xe Hà Giang\nHomestay & nơi ở\nThuê xe máy\nEasy Rider · Lái xe bản địa\nXe riêng & đưa đón\nCombo hành trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Gợi ý bước tiếp theo"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/booking-lookup",
+    "height": 1562,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Tra cứu yêu cầu mẫu",
+    "sections": [
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Mã demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tra cứu demo"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "route": "/demo-admin",
+    "height": 2113,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Bàn điều hành mẫu",
+    "sections": [
+      "Chưa có yêu cầu phù hợp",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Yêu cầu demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Dịch vụ mẫu"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Nhà cung cấp mẫu"
+      },
+      {
+        "tag": "INPUT",
+        "type": "search",
+        "text": "Tìm trong danh sách"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Trạng thái mẫu\nTất cả trạng thái\nYêu cầu demo mới\nĐang xem xét trong demo\nĐã chấp nhận trong demo\nĐã từ chối trong demo\nĐã hủy trong demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạo một yêu cầu giả lập"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": ""
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "height": 6766,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang.\nĐi để thương,\nở để nhớ.",
+    "sections": [
+      "Chuyến đi của bạn bắt đầu từ đây.",
+      "Chọn cách bạn khám phá.",
+      "Ngủ một giấc.\nThức dậy giữa miền xanh.",
+      "Những lựa chọn đáng dừng chân.",
+      "Hà Giang Loop · 3 ngày chạm miền đá",
+      "Nếp Núi House",
+      "Chạm Hà Giang · xe + home + xe máy",
+      "Cabin đêm Hà Nội → Hà Giang",
+      "Honda Wave · gọn nhẹ mỗi cung đường",
+      "Nội Bài → Hà Giang · xe riêng 7 chỗ",
+      "Những điều khách muốn kể.",
+      "Chưa có đánh giá được xác minh.",
+      "Chuyện kể trên đường.",
+      "Một vòng Hà Giang, ba ngày đáng nhớ",
+      "Mang gì cho chuyến đi miền cao?",
+      "Ở lại một bản làng, hiểu thêm một vùng đất",
+      "Trước khi\nmình lên đường.",
+      "Một chuyến đi.\nNhiều điều để nhớ.",
+      "Chọn hành trình",
+      "Đi cùng bạn",
+      "Mỗi hành trình bắt đầu bằng một chút tò mò."
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm xuất phát\nHà Giang"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Giảm số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tăng số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm tour"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "01\nTour Hà Giang\nChạm miền đá"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "02\nXe cabin\nĐêm đi, sáng tới"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "03\nHomestay\nỞ giữa bình yên"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "04\nThuê xe máy\nTự do từng chặng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "05\nXe đưa đón\nNhẹ nhàng di chuyển"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "06\nCombo\nGọn một lần chọn"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem lại hành trình"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều đi"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Chiều về"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tour Hà Giang"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe cabin"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Homestay"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Thuê xe máy"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xe đưa đón"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Combo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Một vòng Hà Giang, ba ngày đáng nhớ"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mang gì cho chuyến đi miền cao?"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ở lại một bản làng, hiểu thêm một vùng đất"
+      }
+    ],
+    "searchY": 644,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "route": "/bus-tickets",
+    "height": 2832,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Ngủ một giấc. Thức dậy giữa miền xanh.",
+    "sections": [
+      "Vé xe Hà Giang",
+      "Hà Nội → Hà Giang · Cabin đêm",
+      "Hà Giang → Hà Nội · Limousine ban ngày",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm khởi hành\nTất cả\nHà Nội\nNội Bài\nHà Giang"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Điểm đến\nTất cả điểm đến\nHà Giang\nHà Nội"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày khởi hành"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Cabin riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Limousine"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 596,
+    "errors": [],
+    "incompatibleRouteEmpty": true
+  },
+  {
+    "width": 768,
+    "route": "/homestays",
+    "height": 2807,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Một mái hiên. Cả miền núi ở trước mắt.",
+    "sections": [
+      "Homestay & nơi ở",
+      "Nếp Núi House · Đồng Văn",
+      "Hiên Mây Lodge · Du Già",
+      "Một kế hoạch. Từng bước an tâm.",
+      "Khám phá lựa chọn",
+      "Thử tạo yêu cầu",
+      "Xác nhận thủ công khi vận hành thật",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tạm dừng chuyển động"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "text": "Tìm theo tên / điểm đến"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Khu vực / chặng\nTất cả\nĐồng Văn\nDu Già"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày nhận phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày trả phòng"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Tìm lựa chọn"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Sắp xếp\nGợi ý\nGiá tăng dần\nGiá giảm dần\nTên A–Z"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Tất cả"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Phòng riêng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Lodge thung lũng"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xóa bộ lọc"
+      }
+    ],
+    "searchY": 596,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "route": "/tours/loop-3-ngay",
+    "height": 4808,
+    "overflow": false,
+    "headers": 1,
+    "h1": "Hà Giang Loop · 3 ngày 2 đêm",
+    "sections": [
+      "Một lựa chọn cho chuyến đi của bạn.",
+      "Kế hoạch khởi hành mẫu",
+      "Lịch trình gợi ý",
+      "Lựa chọn gói / phương tiện",
+      "Có lái xe bản địa",
+      "Tự lái · cần kiểm tra điều kiện",
+      "Bao gồm & không bao gồm",
+      "Bao gồm trong mẫu",
+      "Không bao gồm / cần xác nhận",
+      "Trước khi tạo yêu cầu",
+      "Yêu cầu đặt dịch vụ mẫu",
+      "Cùng bạn lên kế hoạch",
+      "Đi chậm giữa cao nguyên · 4 ngày 3 đêm",
+      "Đi xa hơn.\nMang về nhiều hơn.",
+      "Booking Ha Giang Loop",
+      "Dịch vụ",
+      "Thông tin",
+      "Chính sách & demo"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Xem bộ ảnh minh họa"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Mở ảnh minh họa 2"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Hành khách giả lập\nKhách demo · một mình\nKhách demo · cặp đôi\nKhách demo · nhóm nhỏ"
+      },
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "text": "Loại phòng / xe / gói\nCó lái xe bản địa · 3.200.000 ₫\nTự lái · cần kiểm tra điều kiện · 2.600.000 ₫\nSức chứa mẫu mỗi lựa chọn: 1"
+      },
+      {
+        "tag": "INPUT",
+        "type": "date",
+        "text": "Ngày bắt đầu"
+      },
+      {
+        "tag": "INPUT",
+        "type": "number",
+        "text": "Số khách"
+      },
+      {
+        "tag": "INPUT",
+        "type": "checkbox",
+        "text": "Tôi hiểu đây là yêu cầu demo cục bộ, không phải đặt chỗ thật."
+      },
+      {
+        "tag": "BUTTON",
+        "type": "submit",
+        "text": "Lưu yêu cầu demo"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Đóng bộ ảnh"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh trước"
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Ảnh sau"
+      }
+    ],
+    "errors": []
+  }
+]

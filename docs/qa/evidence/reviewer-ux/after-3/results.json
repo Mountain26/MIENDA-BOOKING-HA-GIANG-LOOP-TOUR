@@ -1,0 +1,202 @@
+{
+  "base": "http://localhost:3101",
+  "states": [
+    {
+      "width": 1440,
+      "url": "/en/homestays",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "url": "/en/bus-tickets",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "url": "/en/combos",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "url": "/en",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "url": "/en/about",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "url": "/en/homestays",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "url": "/en/bus-tickets",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "url": "/en/combos",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "url": "/en",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "url": "/en/about",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "url": "/en/homestays",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "url": "/en/bus-tickets",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "url": "/en/combos",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "url": "/en",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "url": "/en/about",
+      "overflow": false
+    }
+  ],
+  "checks": [
+    {
+      "width": 1440,
+      "name": "2-item grid and room budget",
+      "boxes": [
+        {
+          "x": 120,
+          "y": 612.84375,
+          "width": 586
+        },
+        {
+          "x": 734,
+          "y": 582.84375,
+          "width": 586
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "bus-date-context",
+      "dateWidths": [
+        {
+          "width": 251.5,
+          "value": "2026-12-25"
+        },
+        {
+          "width": 251.5,
+          "value": "2026-12-27"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "name": "derived combo checkin",
+      "planText": "01\nDeparture\n2026-12-25\n02\nProposed check-in\nSame day 25/12/2026\n03\nFinish / return\n2026-12-27"
+    },
+    {
+      "width": 390,
+      "name": "2-item grid and room budget",
+      "boxes": [
+        {
+          "x": 16,
+          "y": 623.0584716796875,
+          "width": 358
+        },
+        {
+          "x": 16,
+          "y": 1263.1094970703125,
+          "width": 358
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "name": "bus-date-context",
+      "dateWidths": [
+        {
+          "width": 136,
+          "value": "2026-12-25"
+        },
+        {
+          "width": 136,
+          "value": "2026-12-27"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 390,
+      "name": "derived combo checkin",
+      "planText": "01\nDeparture\n2026-12-25\n02\nProposed check-in\nSame day 25/12/2026\n03\nFinish / return\n2026-12-27"
+    },
+    {
+      "width": 390,
+      "name": "shared-mobile-menu-focus",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "name": "2-item grid and room budget",
+      "boxes": [
+        {
+          "x": 40,
+          "y": 696.140625,
+          "width": 330
+        },
+        {
+          "x": 398,
+          "y": 696.140625,
+          "width": 330
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "name": "bus-date-context",
+      "dateWidths": [
+        {
+          "width": 177.328125,
+          "value": "2026-12-25"
+        },
+        {
+          "width": 177.328125,
+          "value": "2026-12-27"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "width": 768,
+      "name": "derived combo checkin",
+      "planText": "01\nDeparture\n2026-12-25\n02\nProposed check-in\nSame day 25/12/2026\n03\nFinish / return\n2026-12-27"
+    },
+    {
+      "width": 768,
+      "name": "shared-mobile-menu-focus",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

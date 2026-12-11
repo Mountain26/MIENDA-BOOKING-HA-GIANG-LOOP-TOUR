@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "Desktop hero",
+    "Mobile hero/widget without overflow",
+    "Stay search date range + location filtering",
+    "Mock confirmation",
+    "Mobile modal menu / Escape"
+  ],
+  "pageErrors": []
+}

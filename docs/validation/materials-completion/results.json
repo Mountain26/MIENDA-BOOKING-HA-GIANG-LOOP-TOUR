@@ -1,0 +1,228 @@
+{
+  "base": "http://localhost:3103",
+  "captured": "2026-12-11T16:43:34.225Z",
+  "sitemapUrls": 64,
+  "generatedAssets": 6,
+  "records": [
+    {
+      "width": 1440,
+      "errors": [],
+      "failed": [],
+      "states": [
+        {
+          "locale": "vi",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        }
+      ],
+      "accessibility": [
+        {
+          "route": "homestays",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        },
+        {
+          "route": "bus-tickets",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        },
+        {
+          "route": "motorbike-rentals",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "failed": [],
+      "states": [
+        {
+          "locale": "vi",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        }
+      ],
+      "accessibility": [
+        {
+          "route": "homestays",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        },
+        {
+          "route": "bus-tickets",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        },
+        {
+          "route": "motorbike-rentals",
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "failed": [],
+      "states": [
+        {
+          "locale": "vi",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        }
+      ],
+      "accessibility": []
+    },
+    {
+      "width": 1920,
+      "errors": [],
+      "failed": [],
+      "states": [
+        {
+          "locale": "vi",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "vi",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "homestays",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "bus-tickets",
+          "overflow": false,
+          "cards": 2
+        },
+        {
+          "locale": "en",
+          "route": "motorbike-rentals",
+          "overflow": false,
+          "cards": 2
+        }
+      ],
+      "accessibility": []
+    }
+  ]
+}

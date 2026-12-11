@@ -1,0 +1,86 @@
+[
+  {
+    "width": 1440,
+    "route": "/combos",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/bus-tickets",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/homestays",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/motorbike-rentals",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/easy-riders",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/transfers",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/tours",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/combos",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/bus-tickets",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/homestays",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/motorbike-rentals",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/easy-riders",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/transfers",
+    "status": 200,
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/tours",
+    "status": 200,
+    "overflow": false
+  }
+]

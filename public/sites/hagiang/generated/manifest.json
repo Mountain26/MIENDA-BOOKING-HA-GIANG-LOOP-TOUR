@@ -1,0 +1,48 @@
+{
+  "status": "Temporary AI-generated illustrative images requested by the user; replace with approved real assets later.",
+  "generatedWith": "Built-in image_gen tool",
+  "date": "2026-12-12",
+  "processing": "Original generated raster outputs resized to 1440x960 WebP quality84 using sharp; originals preserved outside repository. No source website graphics used.",
+  "assets": [
+    {
+      "file": "stay-preview.webp",
+      "usage": "Homestay exterior / combo cover",
+      "prompt": "Use case: photorealistic website placeholder photography. Asset type: landscape travel accommodation listing cover, 3:2 horizontal. Create an original realistic photograph of a fictional simple wooden mountain homestay in Ha Giang northern Vietnam, limestone karst mountains and a lush valley behind, warm wood stilt lodge with a small terrace, white bedding visible through an open door, tasteful modest local hospitality, green garden, soft early morning light, calm natural colors. No people, no signage, no text, no watermark, no identifiable real property. This is temporary illustrative content for a demo booking website, not a photograph of actual inventory."
+    },
+    {
+      "file": "room-preview.webp",
+      "usage": "Room gallery / second stay / combo cover",
+      "prompt": "Photorealistic travel website placeholder photograph, landscape3:2. Interior of a fictional modest warm timber homestay bedroom in Ha Giang northern Vietnam. Neatly made double bed with white linen, one understated woven textile, wooden floor and walls, wide open window framing lush limestone mountains and mist, simple local craft details, welcoming uncluttered room. Soft daylight, editorial travel photography. No people, no signs, no logos or text, no watermark. Original fictional accommodation illustration, not an actual property listing."
+    },
+    {
+      "file": "cabin-preview.webp",
+      "usage": "Cabin coach listing and detail",
+      "prompt": "Photorealistic travel website placeholder photograph, landscape3:2. An unbranded modern forest-green and warm cream overnight sleeper coach parked safely at a mountain rest stop in northern Vietnam, Ha Giang limestone mountains and lush valley, three-quarter front and side exterior view, entire coach clearly visible, believable wheels/body proportions, clean premium but practical bus. Soft afternoon light, natural color, editorial travel photo. No people, no lettering, no readable license plate, no company logos or watermark. Fictional illustrative vehicle, not a real operator or actual bookable inventory."
+    },
+    {
+      "file": "limousine-preview.webp",
+      "usage": "Daytime minibus listing and detail",
+      "prompt": "Photorealistic travel website placeholder photograph, landscape3:2. An unbranded dark charcoal premium minibus van with a high roof and large side windows, safely parked at a scenic rest stop in Ha Giang northern Vietnam, mountains and green valley background. Clear entire vehicle in three-quarter front/side view, believable proportions and realistic clean road-ready tires. Soft natural afternoon daylight, editorial photography. No people, no readable license plate, no logos, no text, no watermark. Fictional limousine transfer illustration for a demo website, not an actual operator or fleet."
+    },
+    {
+      "file": "motorcycle-preview.webp",
+      "usage": "Semi-automatic bike listing and detail",
+      "prompt": "Photorealistic travel website placeholder photograph, landscape3:2. An unbranded practical charcoal-black semi-automatic110cc motorcycle parked on a gravel overlook beside a winding mountain road in Ha Giang northern Vietnam, lush dramatic limestone ridges and morning mist behind. Side three-quarter profile with entire motorcycle clearly visible, realistic simple mechanical details and wheels, one helmet resting neatly on saddle, no rider. Natural outdoor editorial photography, forest-green and warm neutral palette. No manufacturer logo, no branding, no readable licenseplate, no text or watermark. Fictional rental vehicle illustration, not actual bookable inventory."
+    },
+    {
+      "file": "trail-bike-preview.webp",
+      "usage": "Manual trail bike listing and detail",
+      "prompt": "Photorealistic travel website placeholder photograph, landscape3:2. One unbranded red-and-black manual dual-sport trail motorcycle with tall suspension, spoked wheels, off-road capable tires and a small luggage rack, parked safely at a Ha Giang limestone mountain overlook in northern Vietnam. Three-quarter side profile, full vehicle visible, realistic mechanical details. Soft natural light and atmospheric green mountain background. No people, no manufacturer logo, no lettering, no licenseplate text, no watermark. Fictional rental bike illustration, not a photograph of actual rental inventory."
+    },
+    {
+      "file": "easy-rider-preview.webp",
+      "usage": "Easy Rider sample service, category and detail galleries",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape travel website illustration, 3:2 horizontal. A stationary unbranded motorcycle at a wide safe gravel mountain turnout in Ha Giang with exactly two adults total: one local adult driver seated at the handlebars and one adult tourist passenger seated behind; both wear helmets and sit in normal riding positions, complete motorcycle and wheels visible. No other people. Wide green limestone valley and soft morning mist in background. Natural editorial travel photograph, believable proportions, relaxed safe scene, no logos, readable plates, text or watermark. Fictional demo image, not actual provider staff."
+    },
+    {
+      "file": "private-transfer-preview.webp",
+      "usage": "Private transfer sample product, category and detail galleries",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape travel website placeholder photo, 3:2 horizontal. Scene: safe roadside viewpoint in Ha Giang, northern Vietnam, green limestone mountains. Subject: a clean, roadworthy unbranded dark forest-green midsize passenger SUV stopped at a gravel turnout, full vehicle visible in three-quarter front-side view, no passengers. Natural editorial travel photograph, realistic proportions, soft late afternoon light, broad mountain scenery. Fictional demo vehicle, not real inventory; no logos, readable license plates, text or watermark."
+    }
+  ]
+}

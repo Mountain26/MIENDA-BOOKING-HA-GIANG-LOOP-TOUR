@@ -1,0 +1,76 @@
+{
+  "results": [
+    {
+      "t": 0,
+      "data": [
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 188.928, 0)"
+        },
+        {
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, -188.928, 0)"
+        }
+      ]
+    },
+    {
+      "t": 300,
+      "data": [
+        {
+          "opacity": "0.979102",
+          "transform": "matrix(1, 0, 0, 1, 100.494, 0)"
+        },
+        {
+          "opacity": "0.979102",
+          "transform": "matrix(1, 0, 0, 1, -100.494, 0)"
+        }
+      ]
+    },
+    {
+      "t": 700,
+      "data": [
+        {
+          "opacity": "0.916287",
+          "transform": "matrix(1, 0, 0, 1, -424.547, 0)"
+        },
+        {
+          "opacity": "0.916287",
+          "transform": "matrix(1, 0, 0, 1, 424.547, 0)"
+        }
+      ]
+    },
+    {
+      "t": 1100,
+      "data": [
+        {
+          "opacity": "0.900932",
+          "transform": "matrix(1, 0, 0, 1, -730.122, 0)"
+        },
+        {
+          "opacity": "0.900932",
+          "transform": "matrix(1, 0, 0, 1, 730.122, 0)"
+        }
+      ]
+    },
+    {
+      "t": 1900,
+      "data": [
+        {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, -850.174, 0)"
+        },
+        {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 850.174, 0)"
+        }
+      ]
+    },
+    {
+      "page": "/combos",
+      "routeClouds": 0
+    }
+  ],
+  "comboClouds": 0,
+  "reduced": "none",
+  "errors": []
+}

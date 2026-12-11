@@ -1,0 +1,25 @@
+{
+  "scrollBefore": 1494,
+  "scrollAfter": 0,
+  "headerTop": {
+    "scrolled": "false",
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 249, 232)"
+  },
+  "headerDown": {
+    "scrolled": "true",
+    "bg": "rgba(248, 252, 250, 0.99)",
+    "color": "rgb(34, 76, 60)"
+  },
+  "outbound": {
+    "dir": "normal",
+    "x": 636,
+    "returning": "false"
+  },
+  "returning": {
+    "dir": "reverse",
+    "x": 729,
+    "returning": "true"
+  },
+  "errors": []
+}

@@ -1,0 +1,225 @@
+{
+  "base": "http://localhost:3101",
+  "date": "2026-12-11T14:04:31.964Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "cls": 0,
+      "hero": 770,
+      "widgetTop": 664
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "cls": 0,
+      "hero": 650,
+      "widgetTop": 572
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "cls": 0,
+      "hero": 650,
+      "widgetTop": 572
+    }
+  ],
+  "errors": [],
+  "failedAssets": [],
+  "tests": [
+    {
+      "width": 1440,
+      "booking": "All six local mock modes pass; dates relative to run date",
+      "axe": {
+        "violations": [],
+        "incomplete": []
+      },
+      "heroAxe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "sequence": [
+        {
+          "at": 1000,
+          "scrollY": 1352,
+          "busX": -185.48956298828125,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 3600,
+          "scrollY": 1352,
+          "busX": 590.28759765625,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 5200,
+          "scrollY": 1352,
+          "busX": 636,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 8500,
+          "scrollY": 1352,
+          "busX": 636,
+          "person": {
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 92.7688, -1.12073)"
+          },
+          "door": "matrix(0.12, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 11000,
+          "scrollY": 1352,
+          "busX": 636,
+          "person": {
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 165.191, -1.99567)"
+          },
+          "door": "matrix(0.12, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 18000,
+          "scrollY": 1352,
+          "busX": 1286.567138671875,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 301, -25)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "sceneAxe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      },
+      "frameSample": {
+        "samples": 224,
+        "medianMs": 4.200000000000728,
+        "p95Ms": 4.299999999999272
+      },
+      "offscreen": "All scene loops paused"
+    },
+    {
+      "width": 390,
+      "booking": "All six local mock modes pass; dates relative to run date",
+      "axe": {
+        "violations": [],
+        "incomplete": []
+      },
+      "heroAxe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "sequence": [
+        {
+          "at": 1000,
+          "scrollY": 1935,
+          "busX": -179.91445922851562,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 3600,
+          "scrollY": 1935,
+          "busX": 54.691471099853516,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 5200,
+          "scrollY": 1935,
+          "busX": 68.296875,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -5)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 8500,
+          "scrollY": 1935,
+          "busX": 68.296875,
+          "person": {
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 30.9204, -1.12438)"
+          },
+          "door": "matrix(0.12, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 11000,
+          "scrollY": 1935,
+          "busX": 68.296875,
+          "person": {
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 54.8808, -1.99567)"
+          },
+          "door": "matrix(0.12, 0, 0, 1, 0, 0)"
+        },
+        {
+          "at": 18000,
+          "scrollY": 1935,
+          "busX": 262.9963684082031,
+          "person": {
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 100, -25)"
+          },
+          "door": "matrix(1, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "sceneAxe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      },
+      "frameSample": {
+        "samples": 241,
+        "medianMs": 4.19999999999709,
+        "p95Ms": 4.299999999999272
+      },
+      "offscreen": "All scene loops paused"
+    },
+    {
+      "width": 1440,
+      "reduced": "Static readable hero and parked bus/people; no running scene animations"
+    },
+    {
+      "width": 390,
+      "reduced": "Static readable hero and parked bus/people; no running scene animations"
+    }
+  ],
+  "passed": true
+}
