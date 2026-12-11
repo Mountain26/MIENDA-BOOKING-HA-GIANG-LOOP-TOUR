@@ -13,5 +13,15 @@
   "clientNavigation": true,
   "nestedReload": true,
   "imagesLoaded": true,
-  "errors": []
+  "errors": [],
+  "deployment": {
+    "commit": "53a8bdd",
+    "run": "https://github.com/Mountain26/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/actions/runs/48877712946",
+    "conclusion": "success",
+    "liveHttp200": [
+      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/",
+      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/combos/",
+      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/en/"
+    ]
+  }
 }
