@@ -1,0 +1,51 @@
+import { createServer } from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import { chromium } from '../temp/browser/node_modules/playwright/index.mjs';
+const prefix='/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR';
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2','.txt':'text/plain'};
+const server=createServer(async(req,res)=>{
+ try {
+  const url=new URL(req.url,'http://localhost');
+  if(!url.pathname.startsWith(prefix+'/')) {res.writeHead(404).end();return;}
+  let file=path.resolve('out','.'+decodeURIComponent(url.pathname.slice(prefix.length)));
+  if(file!==path.resolve('out')&&!file.startsWith(path.resolve('out')+path.sep)) throw Error('outside');
+  const stat=await fs.stat(file);
+  if(stat.isDirectory()) file=path.join(file,'index.html');
+  res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');
+  res.end(await fs.readFile(file));
+ }catch{res.writeHead(404).end();}
+});
+await new Promise(resolve=>server.listen(3197,'127.0.0.1',resolve));
+let browser;
+try{
+ const root='http://127.0.0.1:3197';
+ const sitemap=await fs.readFile('out/sitemap.xml','utf8');
+ const urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]).pathname);
+ for(const url of urls){assert.ok(url.startsWith(prefix+'/'));assert.equal((await fetch(root+url+(url.endsWith('/')?'':'/'))).status,200,url);}
+ browser=await chromium.launch({channel:'chrome',headless:true});
+ const page=await browser.newPage();
+ const errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
+ const routes=['/','/combos/','/en/','/en/bus-tickets/','/tours/loop-3-ngay/','/booking-lookup/','/demo-admin/'];
+ for(const route of routes){
+  assert.equal((await page.goto(root+prefix+route)).status(),200);
+  await page.waitForTimeout(350);
+  await page.locator('img').evaluateAll(imgs=>imgs.forEach(img=>img.loading='eager'));
+  await page.waitForFunction(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0));
+  const bad=await page.locator('a[href]').evaluateAll((links,prefix)=>links.map(a=>a.getAttribute('href')).filter(h=>h.startsWith('/')&&!h.startsWith(prefix+'/')),prefix);
+  assert.deepEqual(bad,[],route);
+ }
+ await page.goto(root+prefix+'/');
+ await page.locator(`a[href="${prefix}/combos/"]`).first().click();
+ await page.waitForURL('**/combos/');
+ await page.reload();
+ assert.ok(await page.locator('h1').innerText());
+ assert.deepEqual(errors,[]);
+ const result={date:'2026-12-12',sitemapRoutes:urls.length,browserRoutes:routes,clientNavigation:true,nestedReload:true,imagesLoaded:true,errors};
+ await fs.mkdir('docs/validation/github-pages',{recursive:true});
+ await fs.writeFile('docs/validation/github-pages/results.json',JSON.stringify(result,null,2)+'\n');
+ console.log(JSON.stringify(result));
+}finally{await browser?.close();await new Promise(resolve=>server.close(resolve));}

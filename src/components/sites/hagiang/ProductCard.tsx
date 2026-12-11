@@ -1,6 +1,6 @@
-﻿"use client";
+"use client";
 
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import { money, type Product } from "./data";

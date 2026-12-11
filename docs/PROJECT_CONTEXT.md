@@ -12,7 +12,7 @@ Updated 2026-12-11 for the full-site user request. The historical homepage-only 
 - Authorized scope: homepage, seven service categories (Loop tours, bus tickets, homestays, motorcycle rental, Easy Rider/local drivers, private transfers, combos), listings/details, booking requests, guides/articles, about/contact/FAQ/lookup/privacy/terms/booking policy; custom error/loading/empty/404; demo admin for requests/products/suppliers; basic SEO.
 - Responsive cinematic hero and original layered illustrations, accessible controls/reduced motion and mobile performance; retain working homepage choreography. Use the [existing audit](research/animation-audit.md) as evidence, not permission to copy branding or artwork.
 - Local demo persistence may hold only non-sensitive synthetic choices and random references. Do not collect names, phone numbers, emails or real customer data in an insecure demo. Admin is a synthetic local simulation, not an authenticated production staff system.
-- No private endpoint access, real customer submission, deployment, commits or edits outside this project.
+- No private endpoint access, real customer submission or edits outside this project. User authorized Git commit/push previously and GitHub Pages configuration/publication on 2026-12-12; this publishes the existing synthetic demo, without authorizing real booking operations.
 
 ## Implemented choices vs assumptions
 

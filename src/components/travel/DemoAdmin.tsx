@@ -1,4 +1,6 @@
-﻿"use client";
+"use client";
+import Link from "next/link";
+
 import { useRef, useState } from "react";
 import { ArrowUpRight, Database, ShieldCheck } from "lucide-react";
 import { catalog, providers, services } from "@/lib/travel/catalog";
@@ -268,12 +270,12 @@ export function DemoAdmin({ locale }: { locale: Locale }) {
                 <Database size={15} aria-hidden="true" />
                 {t("Tạo một yêu cầu giả lập", "Create a synthetic request")}
               </button>
-              <a
+              <Link
                 className={styles.secondary}
                 href={pathFor("/booking-lookup", locale)}
               >
                 {t("Mở tra cứu demo", "Open demo lookup")}
-              </a>
+              </Link>
             </div>
             <p className={styles.small}>
               {t(
@@ -377,9 +379,9 @@ export function DemoAdmin({ locale }: { locale: Locale }) {
                     "Create a request from a service detail page, or use the synthetic-data button above.",
                   )}
                 </p>
-                <a className={styles.submit} href={pathFor("/tours", locale)}>
+                <Link className={styles.submit} href={pathFor("/tours", locale)}>
                   {t("Xem tour mẫu", "Browse sample tours")}
-                </a>
+                </Link>
               </div>
             )}
           </>
@@ -421,13 +423,13 @@ export function DemoAdmin({ locale }: { locale: Locale }) {
                       </td>
                       <td>{p.capacity}</td>
                       <td>
-                        <a
+                        <Link
                           className={styles.adminLink}
                           href={pathFor(`/${p.service}/${p.slug}`, locale)}
                         >
                           {t("Mở dịch vụ", "Open product")}{" "}
                           <ArrowUpRight size={12} aria-hidden="true" />
-                        </a>
+                        </Link>
                       </td>
                     </tr>
                   ))}
@@ -470,7 +472,7 @@ export function DemoAdmin({ locale }: { locale: Locale }) {
                         .filter((item) => item.providerId === p.id)
                         .map((item) => (
                           <p key={item.id}>
-                            <a
+                            <Link
                               className={styles.adminLink}
                               href={pathFor(
                                 `/${item.service}/${item.slug}`,
@@ -478,7 +480,7 @@ export function DemoAdmin({ locale }: { locale: Locale }) {
                               )}
                             >
                               {text(item.title, locale)}
-                            </a>
+                            </Link>
                           </p>
                         ))}
                     </details>

@@ -1,4 +1,6 @@
-﻿"use client";
+"use client";
+import Link from "next/link";
+
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, Pause, Play, RotateCcw } from "lucide-react";
 import { text, pathFor } from "@/lib/travel/i18n";
@@ -108,7 +110,7 @@ export function ServiceLandscape({
       )}
       <div className={styles.content}>
         <nav aria-label={t("Đường dẫn", "Breadcrumb")}>
-          <a href={pathFor("/", locale)}>{t("Trang chủ", "Home")}</a>
+          <Link href={pathFor("/", locale)}>{t("Trang chủ", "Home")}</Link>
           <span>/</span>
           <span>{text(service.title, locale)}</span>
         </nav>

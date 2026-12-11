@@ -1,4 +1,6 @@
 "use client";
+import Link from "next/link";
+
 
 import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import {
@@ -35,7 +37,7 @@ export function ServiceIcon({
 export function Brand({ onClick }: { onClick?: () => void }) {
   const { locale, t } = useHomeCopy();
   return (
-    <a
+    <Link
       className={`brand ${styles.brand}`}
       href={homePath("/", locale)}
       aria-label={t(
@@ -58,7 +60,7 @@ export function Brand({ onClick }: { onClick?: () => void }) {
         MIENDA<span className="brand-period">.</span>
         <small>{t("HÀ GIANG, VIỆT NAM", "HA GIANG, VIETNAM")}</small>
       </span>
-    </a>
+    </Link>
   );
 }
 

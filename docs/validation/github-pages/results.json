@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12",
+  "sitemapRoutes": 64,
+  "browserRoutes": [
+    "/",
+    "/combos/",
+    "/en/",
+    "/en/bus-tickets/",
+    "/tours/loop-3-ngay/",
+    "/booking-lookup/",
+    "/demo-admin/"
+  ],
+  "clientNavigation": true,
+  "nestedReload": true,
+  "imagesLoaded": true,
+  "errors": []
+}

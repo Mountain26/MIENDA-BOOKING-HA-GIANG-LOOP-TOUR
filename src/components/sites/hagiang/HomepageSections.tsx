@@ -1,6 +1,8 @@
-﻿"use client";
+"use client";
+import Link from "next/link";
 
-import Image from "next/image";
+
+import Image from "@/components/SiteImage";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -130,21 +132,21 @@ export function HomepageSections() {
           ))}
         </div>
         <div className={styles.extraServices}>
-          <a href={homePath("/easy-riders", locale)}>
+          <Link href={homePath("/easy-riders", locale)}>
             <Bike size={18} />{" "}
             {t(
               "Easy Rider · Đi cùng người lái bản địa",
               "Easy Rider · Travel with a local driver",
             )}{" "}
             <ArrowUpRight size={16} />
-          </a>
-          <a href={homePath("/contact", locale)}>
+          </Link>
+          <Link href={homePath("/contact", locale)}>
             {t(
               "Chưa biết chọn gì? Lên kế hoạch cùng chúng tôi",
               "Not sure where to start? Plan with us",
             )}
             <ArrowUpRight size={16} />
-          </a>
+          </Link>
         </div>
       </section>
       <div id="journey">
@@ -248,10 +250,10 @@ export function HomepageSections() {
               "This demo contains no invented reviews, customer identities or ratings. Verified, approved feedback can be added before launch.",
             )}
           </p>
-          <a className="text-link" href={homePath("/about", locale)}>
+          <Link className="text-link" href={homePath("/about", locale)}>
             {t("Tìm hiểu cách chúng tôi làm việc", "How we work")}
             <ArrowUpRight size={16} />
-          </a>
+          </Link>
         </div>
       </section>
       <section
@@ -303,10 +305,10 @@ export function HomepageSections() {
                 <em>{t("trên đường.", "the road.")}</em>
               </h2>
             </div>
-            <a className="text-link" href={homePath("/travel-guide", locale)}>
+            <Link className="text-link" href={homePath("/travel-guide", locale)}>
               {t("Tất cả cẩm nang", "All travel guides")}
               <ArrowUpRight size={16} />
-            </a>
+            </Link>
           </div>
         </Reveal>
         <div className="guide-grid">
@@ -365,10 +367,10 @@ export function HomepageSections() {
             <br />
             <em>{t("mình lên đường.", "hit the road.")}</em>
           </h2>
-          <a className="text-link" href={homePath("/faq", locale)}>
+          <Link className="text-link" href={homePath("/faq", locale)}>
             {t("Tất cả câu hỏi", "All frequently asked questions")}
             <ArrowUpRight size={16} />
-          </a>
+          </Link>
         </Reveal>
         <div className="faq-list">
           {homepageFaq.map(([qvi, qen, avi, aen]) => (
@@ -438,14 +440,14 @@ export function Footer() {
           <div>
             <h3>{t("Chọn hành trình", "Choose your journey")}</h3>
             {categories.map((item) => (
-              <a
+              <Link
                 key={item.slug}
                 href={homePath(`/${serviceRoutes[item.slug]}`, locale)}
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
-            <a href={homePath("/easy-riders", locale)}>Easy Rider</a>
+            <Link href={homePath("/easy-riders", locale)}>Easy Rider</Link>
           </div>
           <div>
             <h3>{t("Đi cùng bạn", "Here for your journey")}</h3>
@@ -459,9 +461,9 @@ export function Footer() {
                 t("Tra cứu yêu cầu demo", "Demo booking lookup"),
               ],
             ].map(([href, label]) => (
-              <a key={href} href={homePath(href, locale)}>
+              <Link key={href} href={homePath(href, locale)}>
                 {label}
-              </a>
+              </Link>
             ))}
             <a href="#image-credits">
               {t("Nguồn ảnh & bản quyền", "Image credits & licenses")}
@@ -490,9 +492,9 @@ export function Footer() {
                 t("Chính sách đặt dịch vụ", "Booking policy"),
               ],
             ].map(([href, label]) => (
-              <a key={href} href={homePath(href, locale)}>
+              <Link key={href} href={homePath(href, locale)}>
                 {label}
-              </a>
+              </Link>
             ))}
           </div>
         </div>

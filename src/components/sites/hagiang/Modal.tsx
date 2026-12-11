@@ -1,7 +1,7 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { ArrowRight, Check, ShieldCheck, X } from "lucide-react";
 import { categories, money, type Product } from "./data";
 import { localDate } from "./primitives";

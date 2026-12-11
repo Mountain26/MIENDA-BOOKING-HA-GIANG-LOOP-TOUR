@@ -1,4 +1,6 @@
-﻿"use client";
+"use client";
+import Link from "next/link";
+
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 import { catalog } from "@/lib/travel/catalog";
@@ -549,12 +551,12 @@ export function BookingRequest({
             {t("Lưu yêu cầu demo", "Save demo request")}{" "}
             <ArrowRight size={16} aria-hidden="true" />
           </button>
-          <a className={styles.small} href={pathFor("/booking-policy", locale)}>
+          <Link className={styles.small} href={pathFor("/booking-policy", locale)}>
             {t(
               "Đọc chính sách đặt dịch vụ & giới hạn demo",
               "Read booking policy & demo limitations",
             )}
-          </a>
+          </Link>
         </form>
       )}
     </section>

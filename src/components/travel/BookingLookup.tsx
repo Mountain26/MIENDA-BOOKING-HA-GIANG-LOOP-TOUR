@@ -1,4 +1,6 @@
-﻿"use client";
+"use client";
+import Link from "next/link";
+
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Search, ShieldCheck } from "lucide-react";
 import { catalog } from "@/lib/travel/catalog";
@@ -57,12 +59,12 @@ export function DemoBookingSummary({
         return (
           <div key={item.productId}>
             <div className={styles.listLine}>
-              <a
+              <Link
                 className={styles.adminLink}
                 href={pathFor(`/${product.service}/${product.slug}`, locale)}
               >
                 {text(product.title, locale)}
-              </a>
+              </Link>
               <strong>× {item.quantity}</strong>
             </div>
             <p className={styles.small}>
@@ -236,9 +238,9 @@ export function BookingLookup({ locale }: { locale: Locale }) {
                     "Check the reference and use the browser where it was created. No real booking records are searched.",
                   )}
                 </p>
-                <a className={styles.submit} href={pathFor("/tours", locale)}>
+                <Link className={styles.submit} href={pathFor("/tours", locale)}>
                   {t("Khám phá tour mẫu", "Explore sample tours")}
-                </a>
+                </Link>
               </div>
             )}
           </div>
@@ -278,12 +280,12 @@ export function BookingLookup({ locale }: { locale: Locale }) {
           </details>
         )}
         <div className={styles.actions}>
-          <a className={styles.secondary} href={pathFor("/demo-admin", locale)}>
+          <Link className={styles.secondary} href={pathFor("/demo-admin", locale)}>
             {t("Xem trang quản trị demo", "Open demo dashboard")}
-          </a>
-          <a className={styles.secondary} href={pathFor("/contact", locale)}>
+          </Link>
+          <Link className={styles.secondary} href={pathFor("/contact", locale)}>
             {t("Thông tin liên hệ", "Contact information")}
-          </a>
+          </Link>
         </div>
       </div>
     </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import styles from "./Hero.module.css";
 import { MiendaAmbientClouds } from "./MiendaAmbientClouds";

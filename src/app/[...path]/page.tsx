@@ -1,3 +1,4 @@
+import { withBasePath } from "@/lib/site-path";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Homepage } from "@/components/sites/hagiang/Homepage";
@@ -85,7 +86,7 @@ export default async function Page({ params }: Props) {
         );
       break;
   }
-  const url = new URL(pathFor(route.clean, locale), siteOrigin()).href;
+  const url = new URL(withBasePath(pathFor(route.clean, locale)), siteOrigin()).href;
   const structured =
     route.kind === "article"
       ? {
@@ -105,7 +106,7 @@ export default async function Page({ params }: Props) {
               "@type": "ListItem",
               position: 1,
               name: "MIENDA",
-              item: new URL(pathFor("/", locale), siteOrigin()).href,
+              item: new URL(withBasePath(pathFor("/", locale)), siteOrigin()).href,
             },
             { "@type": "ListItem", position: 2, name: route.title, item: url },
           ],

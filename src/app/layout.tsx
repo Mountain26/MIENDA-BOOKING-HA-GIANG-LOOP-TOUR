@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro, Lora } from "next/font/google";
 import "./globals.css";
 import "./travel.css";
 import { ScrollReset } from "@/components/travel/ScrollReset";
+import { withBasePath } from "@/lib/site-path";
 
 const vietnam = Be_Vietnam_Pro({
   variable: "--font-vietnam",
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   description:
     "MIENDA: tours, bus tickets, homestays and local experiences. Sample inventory and device-local demo booking requests; no online payment.",
   robots: { index: false, follow: false },
-  icons: { icon: "/icon.svg" },
+  icons: { icon: withBasePath("/icon.svg") },
 };
 
 export default function RootLayout({
