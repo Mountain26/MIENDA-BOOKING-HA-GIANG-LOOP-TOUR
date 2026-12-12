@@ -131,6 +131,7 @@
   background: transparent;
 }
 .mobileNav .dropdown > div a {
+  display: flex;
   white-space: normal;
 }
 .mobileNav > a[aria-current="page"] {
