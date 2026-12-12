@@ -96,6 +96,11 @@
 @keyframes flag-wave { from { transform:skewY(-3deg) scaleX(1); } to { transform:skewY(4deg) scaleX(.95); } }
 .moonGlow { opacity:.9; }
 .moonRise { animation: moon-rise 10s cubic-bezier(.3,0,.2,1) 1 both; }
+@media (max-width:767px) {
+  .moonRise { translate:-230px -110px; }
+  .moonRise > circle:last-child { r:30px; }
+  .moonGlow { opacity:.45; }
+}
 @keyframes moon-rise {
   0% { transform:translateY(330px); opacity:0; }
   7% { transform:translateY(310px); opacity:1; }

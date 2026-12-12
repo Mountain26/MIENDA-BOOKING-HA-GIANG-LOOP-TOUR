@@ -57,3 +57,5 @@ Unresolved: verified Thuận Thực operating facts, supplier inventory, final c
 | D40 | Explicit homepage cloud correction, 2026-12-12 | Homepage reveal uses white-only curtains/veil; remove ambient drifting clouds and tinted edge mist from Hero. Preserve1000ms loading and immediate opening. Other surfaces retain their cloud styles. |
 
 | D41 | Explicit duplicate-cloud correction, 2026-12-12 | Remove the recently added Hero MiendaCloudCurtain entirely; retain only the original Homepage RouteCloudReveal. Color-only overrides were insufficient and are removed. Preserve1000ms loading and post-loading animation release. |
+
+| D42 | Explicit mobile-only moon correction, 2026-12-12 | Reposition the shared service moon inside the portrait SVG crop at widths<=767px, reduce its disc/glow and place it above titles. Desktop coordinates and finite10s rise remain unchanged. Scoped injected-CSS visual review only; no automated tests/build. |

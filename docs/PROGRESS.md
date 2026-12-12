@@ -1,5 +1,9 @@
 ﻿# Progress
 
+## Mobile moon crop correction — 2026-12-12
+
+Confirmed: fix the rising moon being cropped on mobile across all six service pages and push. Source finding: shared ServiceMistScene uses a1440x560 SVG with xMidYMax slice; moon cx1030 falls outside the narrow portrait crop. Implemented mobile-only max-width767px rules: independent translate(-230px,-110px) on the moon group, disc radius30 SVG units and softer glow. This places the final disc in the upper sky clear of hero titles; transform-based10s one-shot rise, reduced motion and desktop composition stay intact. All six current service heroes use this shared component. Visual review: live Combo at390x844 with the proposed CSS injected, inspecting the settled scene at12s (local temp/mobile-moon-review.png); disc visible above the title. This was an injected-CSS visual inspection, not a deployed build or six-route validation. No automated tests/build run, respecting the standing no-test/push preference. Next: automatic Pages deployment and owner mobile review.
+
 ## Remove duplicate homepage cloud opening — 2026-12-12
 
 Confirmed: retain only the first cloud opening; remove the second scalloped layer. Source finding: Homepage already mounts RouteCloudReveal (fixed full-screen white split), while the recent Hero change added MiendaCloudCurtain underneath. Removed that Hero import/render and its recent scoped styling; retained original RouteCloudReveal. Loading remains1000ms and its inert-wrapper pause releases the original reveal afterward. Previous color-only fix did not resolve the duplicate layer. No local tests/build/browser checks run per standing user instruction; next: automatic Pages deployment and owner review.
