@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "commit": "8d4248ef4de48b303711461468faea6c91d32c92",
+  "workflow": "https://github.com/Mountain26/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/actions/runs/48945467867",
+  "build": "success",
+  "deploy": "success",
+  "states": [
+    {
+      "route": "/",
+      "status": 200,
+      "seededEightItemCollections": 0
+    },
+    {
+      "route": "/combos/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/bus-tickets/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/homestays/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/motorbike-rentals/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/easy-riders/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/transfers/",
+      "status": 200,
+      "seededEightItemCollections": 1
+    },
+    {
+      "route": "/en/",
+      "status": 200,
+      "seededEightItemCollections": 0
+    },
+    {
+      "route": "/tours/",
+      "status": 404,
+      "seededEightItemCollections": 0
+    },
+    {
+      "route": "/en/tours/",
+      "status": 404,
+      "seededEightItemCollections": 0
+    }
+  ]
+}

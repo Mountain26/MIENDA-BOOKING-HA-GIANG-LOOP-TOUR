@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12",
+  "root": "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR",
+  "minimumWaitMs": 2000,
+  "states": [
+    {
+      "width": 390,
+      "locale": "vi",
+      "observedMs": 2269,
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "observedMs": 1989,
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 768,
+      "locale": "vi",
+      "observedMs": 2490,
+      "geometry": {
+        "width": 768,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "observedMs": 2033,
+      "geometry": {
+        "width": 768,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 1440,
+      "locale": "vi",
+      "observedMs": 2012,
+      "geometry": {
+        "width": 1440,
+        "height": 1000,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "observedMs": 2494,
+      "geometry": {
+        "width": 1440,
+        "height": 1000,
+        "overflow": false
+      },
+      "animations": 3
+    }
+  ],
+  "transitionMs": 2343,
+  "reducedAnimations": 0,
+  "mobileOneCard": true,
+  "seededCombos": 8,
+  "errors": []
+}
