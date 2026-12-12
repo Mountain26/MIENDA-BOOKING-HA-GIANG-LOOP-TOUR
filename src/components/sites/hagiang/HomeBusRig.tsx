@@ -1,11 +1,11 @@
 import type { CSSProperties } from "react";
 import styles from "./MountainScene.module.css";
 
-export function HomeBusRig() {
+export function HomeBusRig({ mirrored = false }: { mirrored?: boolean }) {
   return (
     <g
       data-scene-part="bus"
-      style={{ "--cycle": "24s" } as CSSProperties}
+      style={{ "--cycle": "14s" } as CSSProperties}
     >
       <ellipse cx="122" cy="99" rx="110" ry="7" fill="#244f37" opacity=".25" />
       <path
@@ -27,6 +27,7 @@ export function HomeBusRig() {
       />
       <path d="M24 64h150v12H24Z" fill="#305e4a" />
       <text
+        transform={mirrored ? "translate(196 0) scale(-1 1)" : undefined}
         x="98"
         y="73"
         textAnchor="middle"

@@ -1,5 +1,5 @@
 import { articles, staticTitles, type StaticKey } from "./editorial";
-import { catalog, services } from "./catalog";
+import { publicCatalog as catalog, services } from "./catalog";
 import { pathFor, text } from "./i18n";
 import type { Locale, ServiceKey, TravelProduct } from "./types";
 

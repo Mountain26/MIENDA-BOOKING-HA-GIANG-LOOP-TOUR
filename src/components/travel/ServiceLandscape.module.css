@@ -18,6 +18,8 @@
 }
 .scene[data-mist="true"] .artStage {
   inset: 0 !important;
+  height: 100% !important;
+  transform: none !important;
 }
 .shade {
   position: absolute;
@@ -32,6 +34,16 @@
     #214b3e24 65%,
     transparent 85%
   );
+}
+.copyShade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #102e35dc 0%, #102e35bd 38%, #102e3540 57%, transparent 73%);
+}
+@media (max-width: 767px) {
+  .copyShade { background: linear-gradient(180deg, #102e35d9 0%, #102e35b0 44%, transparent 74%); }
 }
 .content {
   position: relative;
@@ -95,9 +107,13 @@
   margin-top: 17px;
 }
 .storyLabel {
+  display: table;
+  padding: 9px 13px;
+  border-radius: 9px;
+  background: #193e38;
   max-width: 390px;
   font-size: 10px;
-  color: #e6ce9c;
+  color: #fff5df;
   margin-top: 30px;
   letter-spacing: 0.4px;
 }

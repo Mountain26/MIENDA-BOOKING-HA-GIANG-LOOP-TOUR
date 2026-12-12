@@ -181,7 +181,7 @@ export function PersonRig({
     </g>
   );
 }
-export function BikeRig({ passenger = false }: { passenger?: boolean }) {
+export function BikeRig({ passenger = false, rider = true }: { passenger?: boolean; rider?: boolean }) {
   return (
     <g>
       <ellipse cx="107" cy="125" rx="101" ry="9" fill="#1b3f2f" opacity=".22" />
@@ -261,6 +261,7 @@ export function BikeRig({ passenger = false }: { passenger?: boolean }) {
         strokeWidth="3"
         className={styles.lamp}
       />
+      {rider && <g>
       <path d="M57 55V29Q72 14 89 26L110 57" fill="#315948" />
       <path
         d="m81 39 28 11 27-7M87 57 118 76 99 94"
@@ -271,6 +272,7 @@ export function BikeRig({ passenger = false }: { passenger?: boolean }) {
       />
       <circle cx="78" cy="14" r="12" fill="#d3ad77" />
       <path d="M65 14Q63-8 84 0l8 14Z" fill="#edc77e" />
+      </g>}
       {passenger && (
         <g>
           <path d="M38 55V25q9-11 18 0l9 32" fill="#c88557" />

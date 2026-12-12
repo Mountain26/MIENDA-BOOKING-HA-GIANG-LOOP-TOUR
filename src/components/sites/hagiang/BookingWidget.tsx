@@ -9,7 +9,6 @@ import {
   Minus,
   Plus,
   Search,
-  ShieldCheck,
 } from "lucide-react";
 import { categories, type Category } from "./data";
 import { addDays, localDate, ServiceIcon } from "./primitives";
@@ -78,7 +77,7 @@ export function BookingWidget({
         </div>
         <span>
           <Check size={13} />{" "}
-          {t("Giá minh họa, dễ so sánh", "Sample prices, easy to compare")}
+          {t("Dễ chọn, dễ so sánh", "Easy to choose and compare")}
         </span>
       </div>
       <div
@@ -276,13 +275,7 @@ export function BookingWidget({
           </p>
         )}
       </div>
-      <p className="widget-note">
-        <ShieldCheck size={14} />{" "}
-        {t(
-          "Bản trải nghiệm: tìm kiếm & đặt chỗ đều là mô phỏng. Không thanh toán.",
-          "Demo only: sample availability and local requests. No payments or real reservations.",
-        )}
-      </p>
+
     </section>
   );
 }

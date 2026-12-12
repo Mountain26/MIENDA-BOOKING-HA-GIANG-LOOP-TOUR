@@ -80,7 +80,7 @@ export function ServiceLandscape({
     };
   }, []);
   const route = service.key;
-  const mistScene = route === "easy-riders" || route === "transfers";
+  const mistScene = ["tours", "easy-riders", "transfers"].includes(route);
   const t = (vi: string, en: string) => (locale === "vi" ? vi : en);
   return (
     <section
@@ -99,6 +99,7 @@ export function ServiceLandscape({
           <RouteArtwork service={route} />
         )}
       </div>
+      {mistScene && <div className={styles.copyShade} aria-hidden="true" />}
       {!mistScene && (
         <>
           <div className={styles.shade} aria-hidden="true" />
@@ -150,7 +151,7 @@ export function ServiceLandscape({
           </button>
           <button
             type="button"
-            aria-label={t("Xem lại minh họa", "Replay illustration")}
+            aria-label={t("Xem lại", "Replay illustration")}
             onClick={() => setReplay((r) => r + 1)}
           >
             <RotateCcw size={14} />

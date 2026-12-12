@@ -1,5 +1,13 @@
 ﻿# Project context
 
+Latest explicit authorization (2026-12-12): redesign loading, hold the visible scene for at least2000ms and push the entire current owner-preview site to GitHub Pages. This supersedes the prior local-only status of the accumulated scene/family/seed/pagination work. Fictional review disclosure and synthetic device-only storage remain; no live booking operations are authorized.
+
+Latest confirmed owner-preview scope (2026-12-12): add fictional inventory and fictional star reviews/owner replies for visual review, desktop card pagination and mobile one-card swipe/autoplay. This explicitly supersedes the old no-invented-review restriction for the **labeled local preview only**; nothing is represented as a verified customer feed and no review SEO markup is added. Current public catalog48 products across6 services,36 stories/replies; prices/providers remain unverified assumptions. Sun rises once per route mount, actor stories repeat; Combo host escorts guests and returns to the cabin pickup. [Details](implementation/preview-seed.md).
+
+Latest confirmed follow-up (2026-12-12): public customer services are now six, excluding Tour Ha Giang and its two detail products in both locales. Homestay uses a three-person family/host/lights narrative; birds fly separately at varied heights and the moon rises behind ridges. Faces stay plain. On-page credits/source UI is removed; provenance/licenses remain in asset metadata/manifests. This supersedes the earlier public Tour/credit-panel scope. [Implementation](implementation/family-refinement.md).
+
+Latest explicit owner-preview request (2026-12-12): share Combo's landscape across service heroes, refine per-service 14s pickup/handover stories and correct homepage return direction. Remove repeated public demo/sample/AI labels so the overall site can be reviewed, using provisional content where needed. This supersedes historical repeated-label rules; it does not confirm operating data or authorize collecting real personal data. Save/lookup remains browser-only with a concise device-save explanation. Asset provenance remains in manifests/credits. See [current implementation](implementation/scene-stories.md).
+
 Updated 2026-12-11 for the full-site user request. The historical homepage-only scope has been explicitly expanded. Current user instructions override old plans.
 
 ## Confirmed business and product requirements

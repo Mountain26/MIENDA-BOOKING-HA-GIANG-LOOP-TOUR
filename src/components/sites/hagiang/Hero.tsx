@@ -100,7 +100,7 @@ export function Hero() {
           className="hero-trip-notes"
           aria-label={t("Cảm hứng hành trình", "Journey inspiration")}
         >
-          <span>{t("Tour & trải nghiệm", "Loop tours & experiences")}</span>
+          <span>{t("Combo & trải nghiệm", "Combos & experiences")}</span>
           <span>{t("Xe cabin đêm", "Overnight cabin buses")}</span>
           <span>{t("Homestay miền núi", "Highland homestays")}</span>
         </div>

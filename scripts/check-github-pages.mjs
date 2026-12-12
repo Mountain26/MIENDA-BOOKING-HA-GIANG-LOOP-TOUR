@@ -29,10 +29,10 @@ try{
  const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
  page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
- const routes=['/','/combos/','/en/combos/','/en/','/en/bus-tickets/','/tours/loop-3-ngay/','/booking-lookup/','/demo-admin/'];
+ const routes=['/','/combos/','/en/combos/','/en/','/en/bus-tickets/','/bus-tickets/cabin-ha-noi/','/booking-lookup/','/demo-admin/'];
  for(const route of routes){
   assert.equal((await page.goto(root+prefix+route)).status(),200);
-  await page.waitForTimeout(350);
+  await page.locator('[data-journey-overlay]').waitFor({state:'hidden'});
   await page.locator('img').evaluateAll(imgs=>imgs.forEach(img=>img.loading='eager'));
   await page.waitForFunction(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0));
   const bad=await page.locator('a[href]').evaluateAll((links,prefix)=>links.map(a=>a.getAttribute('href')).filter(h=>h.startsWith('/')&&!h.startsWith(prefix+'/')),prefix);
@@ -45,6 +45,7 @@ try{
  await page.locator(`a[href="${prefix}/combos/"]`).first().click();
  await page.waitForURL('**/combos/');
  await page.reload();
+ await page.locator('[data-journey-overlay]').waitFor({state:'hidden'});
  assert.ok(await page.locator('h1').innerText());
  const mobileNavigation=[];
  for(const locale of ['vi','en']) {

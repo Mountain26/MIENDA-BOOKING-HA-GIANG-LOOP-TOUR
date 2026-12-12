@@ -1,6 +1,6 @@
 .section {
   --scene-shift: 0px;
-  --cycle: 24s;
+  --cycle: 14s;
   max-width: 1200px;
   width: calc(100% - 80px);
   margin: 0 auto;
@@ -13,10 +13,14 @@
 .artworkFrame {
   position: relative;
 }
-.artworkFrame[data-returning="true"] .vehicle,
+.artworkFrame[data-returning="true"] .vehicle { animation-name: scene-drive-return; }
+.artworkFrame[data-returning="true"] .person { animation-name: scene-person-return; }
 .artworkFrame[data-returning="true"] .person {
-  animation-direction: reverse;
+  left: calc(43% + 35px);
+  --walk: calc(47cqw - 135px);
 }
+.section[data-active="false"] .art *,
+.section[data-paused="true"] .art * { animation-play-state: paused !important; }
 .intro {
   padding: 30px 44px 24px;
   display: flex;
@@ -110,13 +114,15 @@
 }
 .birds {
   position: absolute;
-  top: 50px;
-  left: 39%;
-  color: #426957;
-  font-size: 24px;
-  letter-spacing: 18px;
-  transform: rotate(-8deg);
+  inset: 0 0 auto;
+  width: 100%;
+  height: 150px;
+  pointer-events: none;
 }
+.flock { animation: home-flock 14s linear infinite; }
+.birdWing { transform-box: fill-box; transform-origin: center; animation: home-wing .7s ease-in-out infinite alternate; }
+@keyframes home-flock { from { transform: translate(-230px, 85px); } to { transform: translate(1430px, 45px); } }
+@keyframes home-wing { from { transform: scaleY(1); } to { transform: scaleY(-.4); } }
 .foreground {
   position: absolute;
   inset: 0;
@@ -147,6 +153,7 @@
   animation: scene-door var(--cycle) both infinite;
 }
 .person {
+  overflow: visible;
   position: absolute;
   left: calc(43% + 163px);
   bottom: 48px;
@@ -368,6 +375,17 @@
     transform: translate(75cqw, -28px) rotate(-2deg);
   }
 }
+@keyframes scene-drive-return {
+  0%, 3% { transform: translate(75cqw, -28px) rotate(2deg); }
+  20%, 65% { transform: translate(0, 0); }
+  88%, 100% { transform: translate(-70cqw, 23px) rotate(2deg); }
+}
+@keyframes scene-person-return {
+  0%, 25% { opacity: 0; transform: translate(var(--walk), -19px); }
+  29% { opacity: 1; transform: translate(var(--walk), -19px); }
+  49% { opacity: 1; transform: translate(0, 0); }
+  56%, 100% { opacity: 0; transform: translate(-8px, -12px); }
+}
 @keyframes scene-door {
   0%,
   23%,
@@ -426,6 +444,7 @@
   }
 }
 @media (max-width: 900px) {
+  .artworkFrame[data-returning="true"] .person { left: calc(36% + 30px); --walk: calc(57cqw - 140px); }
   .section {
     width: calc(100% - 40px);
   }
@@ -464,6 +483,7 @@
   }
 }
 @media (max-width: 640px) {
+  .artworkFrame[data-returning="true"] .person { left: calc(15% + 24px); --walk: calc(84cqw - 125px); }
   .section {
     width: calc(100% - 28px);
     border-radius: 18px;
@@ -607,6 +627,9 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .section .art * { animation: none !important; }
+  .section .flock, .section .birdWing { animation: none !important; }
+  .flock { transform: translate(600px, 70px); }
   .section .vehicle,
   .section .door,
   .section .person,

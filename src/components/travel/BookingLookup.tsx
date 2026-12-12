@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Search, ShieldCheck } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale } from "@/lib/travel/types";
 import { choose, issueLabel, pickupLabel, statusLabel } from "@/lib/demo/copy";
@@ -33,13 +33,13 @@ export function DemoBookingSummary({
       </div>
       <dl>
         <div>
-          <dt>{t("Khách giả lập", "Synthetic traveler")}</dt>
+          <dt>{t("Khách", "traveler")}</dt>
           <dd>
             {booking.traveler === "solo"
-              ? t("Demo · một mình", "Demo · solo")
+              ? t("· một mình", "· solo")
               : booking.traveler === "couple"
-                ? t("Demo · cặp đôi", "Demo · couple")
-                : t("Demo · nhóm nhỏ", "Demo · small group")}
+                ? t("· cặp đôi", "· couple")
+                : t("· nhóm nhỏ", "· small group")}
           </dd>
         </div>
         <div>
@@ -92,7 +92,7 @@ export function DemoBookingSummary({
                 {pickupLabel(item.pickupId, locale)} →{" "}
                 {pickupLabel(item.dropoffId, locale)}
                 {item.pickupMode === "demo-hotel"
-                  ? ` · ${t("Giao khách sạn giả lập", "Synthetic hotel delivery")}`
+                  ? ` · ${t("Giao khách sạn", "hotel delivery")}`
                   : ""}
               </p>
             )}
@@ -101,14 +101,14 @@ export function DemoBookingSummary({
       })}
       <div className={styles.summary}>
         <span>
-          {t("Tổng mẫu, không thanh toán", "Sample total, no payment")}
+          {t("Tổng, không thanh toán", "total, no payment")}
         </span>
         <strong>{money(booking.total, locale)}</strong>
       </div>
       <p className={styles.small}>
         {t(
-          "Mọi trạng thái chỉ mô phỏng trong trình duyệt. Chưa được gửi cho nhân viên hay nhà cung cấp; không có chỗ nào được giữ.",
-          "Every status is a browser-only simulation. Nothing has been sent to staff or a supplier, and no availability is held.",
+          "Kế hoạch được lưu trên thiết bị này, chưa gửi tới nhân viên và chưa giữ chỗ.",
+          "This plan is saved on this device. It has not been sent to staff and does not reserve a service.",
         )}
       </p>
     </div>
@@ -143,8 +143,8 @@ export function BookingLookup({ locale }: { locale: Locale }) {
       browserRepository().transition(booking.reference, "cancelled");
       setMessage(
         t(
-          "Đã hủy yêu cầu demo trên máy này.",
-          "Demo request cancelled on this device.",
+          "Đã hủy yêu cầu trên máy này.",
+          "request cancelled on this device.",
         ),
       );
     } catch (cause) {
@@ -156,28 +156,28 @@ export function BookingLookup({ locale }: { locale: Locale }) {
   return (
     <div className={styles.page}>
       <p className={`${styles.eyebrow} page-in`}>
-        {t("HÀNH TRÌNH CỦA BẠN · DEMO", "YOUR JOURNEY · DEMO")}
+        {t("HÀNH TRÌNH CỦA BẠN", "YOUR JOURNEY")}
       </p>
       <h1 className="page-in page-in-1">
-        {t("Tra cứu yêu cầu mẫu", "Find your demo request")}
+        {t("Tra cứu yêu cầu", "Find your request")}
       </h1>
       <p className="page-in page-in-2">
         {t(
-          "Tra mã được tạo từ dịch vụ mẫu trong cùng trình duyệt. Không dùng thông tin hay mã đặt chỗ thật tại đây.",
-          "Look up a reference created from sample services in this browser. Do not enter real customer details or actual reservation numbers.",
+          "Tra mã được tạo từ dịch vụ trong cùng trình duyệt. Không dùng thông tin hay mã đặt chỗ thật tại đây.",
+          "Look up a reference created from services in this browser. Do not enter real customer details or actual reservation numbers.",
         )}
       </p>
       <div className={`${styles.box} page-in page-in-3`}>
         <p className={styles.notice}>
           <ShieldCheck size={17} aria-hidden="true" />{" "}
           {t(
-            "Không kết nối hệ thống nhà xe hay nhà cung cấp. Xóa bộ nhớ trình duyệt sẽ xóa các yêu cầu demo.",
-            "There is no bus-company or supplier-system connection. Clearing browser storage removes demo requests.",
+            "Không kết nối hệ thống nhà xe hay nhà cung cấp. Xóa bộ nhớ trình duyệt sẽ xóa các yêu cầu.",
+            "There is no bus-company or supplier-system connection. Clearing browser storage removes requests.",
           )}
         </p>
         <form className={styles.lookupForm} onSubmit={submit}>
           <label className={styles.field}>
-            {t("Mã demo", "Demo reference")}
+            {t("Mã", "reference")}
             <input
               value={reference}
               onChange={(e) => setReference(e.target.value)}
@@ -191,7 +191,7 @@ export function BookingLookup({ locale }: { locale: Locale }) {
           </label>
           <button className={styles.submit} type="submit">
             <Search size={16} aria-hidden="true" />
-            {t("Tra cứu demo", "Look up demo")}
+            {t("Tra cứu", "Look up")}
           </button>
         </form>
         {warning && (
@@ -199,8 +199,8 @@ export function BookingLookup({ locale }: { locale: Locale }) {
             {warning === "storage-unavailable"
               ? issueLabel("storage-unavailable", locale)
               : t(
-                  "Một phần dữ liệu demo không hợp lệ đã bị bỏ qua. Bạn có thể xóa bộ nhớ demo trong trang quản trị mẫu.",
-                  "Invalid demo records were ignored. You can clear demo storage in the demo dashboard.",
+                  "Một phần dữ liệu không hợp lệ đã bị bỏ qua. Bạn có thể xóa bộ nhớ trong trang quản trị.",
+                  "Invalid records were ignored. You can clear storage in the dashboard.",
                 )}
           </p>
         )}
@@ -208,7 +208,7 @@ export function BookingLookup({ locale }: { locale: Locale }) {
           <p className={styles.small} role="status">
             {t(
               "Đang đọc dữ liệu trên máy này…",
-              "Reading this device's demo data…",
+              "Reading this device's data…",
             )}
           </p>
         )}
@@ -223,14 +223,14 @@ export function BookingLookup({ locale }: { locale: Locale }) {
                     type="button"
                     onClick={cancel}
                   >
-                    {t("Hủy yêu cầu demo", "Cancel demo request")}
+                    {t("Hủy yêu cầu", "Cancel request")}
                   </button>
                 )}
               </>
             ) : (
               <div className={styles.empty}>
                 <h2>
-                  {t("Chưa thấy mã demo này", "No matching demo reference")}
+                  {t("Chưa thấy mã này", "No matching reference")}
                 </h2>
                 <p>
                   {t(
@@ -238,8 +238,8 @@ export function BookingLookup({ locale }: { locale: Locale }) {
                     "Check the reference and use the browser where it was created. No real booking records are searched.",
                   )}
                 </p>
-                <Link className={styles.submit} href={pathFor("/tours", locale)}>
-                  {t("Khám phá tour mẫu", "Explore sample tours")}
+                <Link className={styles.submit} href={pathFor("/combos", locale)}>
+                  {t("Khám phá combo", "Explore combos")}
                 </Link>
               </div>
             )}
@@ -254,8 +254,8 @@ export function BookingLookup({ locale }: { locale: Locale }) {
           <details>
             <summary className={styles.small}>
               {t(
-                "Mã demo gần đây trên trình duyệt này",
-                "Recent demo references in this browser",
+                "Mã gần đây trên trình duyệt này",
+                "Recent references in this browser",
               )}
             </summary>
             <div className={styles.actions}>
@@ -281,7 +281,7 @@ export function BookingLookup({ locale }: { locale: Locale }) {
         )}
         <div className={styles.actions}>
           <Link className={styles.secondary} href={pathFor("/demo-admin", locale)}>
-            {t("Xem trang quản trị demo", "Open demo dashboard")}
+            {t("Xem trang quản trị", "Open dashboard")}
           </Link>
           <Link className={styles.secondary} href={pathFor("/contact", locale)}>
             {t("Thông tin liên hệ", "Contact information")}

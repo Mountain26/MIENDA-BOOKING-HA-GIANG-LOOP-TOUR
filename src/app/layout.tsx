@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro, Lora } from "next/font/google";
 import "./globals.css";
 import "./travel.css";
 import { ScrollReset } from "@/components/travel/ScrollReset";
+import { JourneyTransition } from "@/components/travel/JourneyTransition";
 import { withBasePath } from "@/lib/site-path";
 
 const vietnam = Be_Vietnam_Pro({
@@ -41,9 +42,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" className={`${vietnam.variable} ${editorial.variable}`}>
+      <head>
+        <link rel="license" href={withBasePath("/sites/hagiang/credits.json")} />
+      </head>
       <body>
         <ScrollReset />
-        {children}
+        <JourneyTransition>{children}</JourneyTransition>
       </body>
     </html>
   );

@@ -54,7 +54,7 @@ function SearchResults({
       <div className="results-top">
         <div>
           <p className="eyebrow">
-            {t("KẾT QUẢ MÔ PHỎNG", "SAMPLE SEARCH RESULTS")}
+            {t("HÀNH TRÌNH DÀNH CHO BẠN", "SEARCH RESULTS")}
           </p>
           <h2 ref={heading} id="results-heading" tabIndex={-1}>
             {matches.length
@@ -95,8 +95,8 @@ function SearchResults({
       </div>
       <p className="results-disclosure" role="status">
         {t(
-          "Dữ liệu mẫu, không phải chỗ trống thực tế. Mở trang chi tiết để xem lựa chọn và thử tạo yêu cầu demo.",
-          "Sample inventory, not live availability. Open a detail page to explore options and create a local demo request.",
+          "Chọn hành trình phù hợp, xem lịch trình và chuẩn bị chuyến đi của bạn.",
+          "Find your journey, explore the itinerary and plan your trip.",
         )}
       </p>
       {matches.length ? (
@@ -109,12 +109,12 @@ function SearchResults({
         <div className="empty-results">
           <Search size={30} />
           <h3>
-            {t("Chưa có dữ liệu mẫu phù hợp.", "No matching sample inventory.")}
+            {t("Chưa có thông tin phù hợp.", "No matching inventory.")}
           </h3>
           <p>
             {t(
-              "Thử đổi chặng hoặc giảm số khách. Xe cabin mẫu hiện có chuyến từ Hà Nội đi Hà Giang.",
-              "Try another route or a smaller group. The current cabin bus sample runs from Hanoi to Ha Giang.",
+              "Thử đổi chặng hoặc giảm số khách. Xe cabin hiện có chuyến từ Hà Nội đi Hà Giang.",
+              "Try another route or a smaller group. The current cabin bus runs from Hanoi to Ha Giang.",
             )}
           </p>
           <a className="button button-green" href="#booking">
@@ -127,7 +127,7 @@ function SearchResults({
 }
 function HomepageContent() {
   const { locale, t } = useHomeCopy();
-  const [category, setCategory] = useState<Category>("tour");
+  const [category, setCategory] = useState<Category>("combo");
   const [query, setQuery] = useState<SearchQuery | null>(null);
   return (
     <>

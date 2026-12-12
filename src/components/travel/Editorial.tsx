@@ -1,4 +1,5 @@
 "use client";
+import { CardCollection } from "./CardCollection";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -36,8 +37,8 @@ export function GuideListing({ locale }: { locale: Locale }) {
         </h1>
         <p className="travel-lead">
           {t(
-            "Những gợi ý gọn gàng cho cung đường, bản làng và hành trình của riêng bạn. Nội dung biên tập mẫu, cần đối chiếu điều kiện thực tế.",
-            "Thoughtful notes for mountain roads, village stays and a journey of your own. Sample editorial content; verify current conditions before travel.",
+            "Những gợi ý gọn gàng cho cung đường, bản làng và hành trình của riêng bạn. Nội dung biên tập, cần đối chiếu điều kiện thực tế.",
+            "Thoughtful notes for mountain roads, village stays and a journey of your own. editorial content; verify current conditions before travel.",
           )}
         </p>
       </header>
@@ -74,7 +75,7 @@ export function GuideListing({ locale }: { locale: Locale }) {
       <p className={styles.count} role="status">
         {matches.length} {t("bài viết", "stories")}
       </p>
-      <div className={styles.grid}>
+      <CardCollection className={styles.grid} locale={locale}>
         {matches.map((a) => (
           <article key={a.slug} className={styles.card}>
             <Link
@@ -114,7 +115,7 @@ export function GuideListing({ locale }: { locale: Locale }) {
             </div>
           </article>
         ))}
-      </div>
+      </CardCollection>
       {!matches.length && (
         <div className="travel-empty">
           <h2>{t("Chưa có bài phù hợp", "No matching stories")}</h2>
@@ -156,8 +157,8 @@ export function GuidePage({
         <p className={styles.byline}>
           MIENDA ·{" "}
           {t(
-            "Biên tập mẫu · 11/12/2026",
-            "Sample editorial · 11 December 2026",
+            "Biên tập · 11/12/2026",
+            "editorial · 11 December 2026",
           )}
         </p>
       </header>
@@ -165,8 +166,8 @@ export function GuidePage({
         <Image
           src={`/sites/hagiang/${article.image}`}
           alt={t(
-            "Cảnh quan Hà Giang, ảnh minh họa",
-            "Ha Giang landscape, illustrative photograph",
+            "Cảnh quan Hà Giang, ảnh",
+            "Ha Giang landscape, photograph",
           )}
           fill
           sizes="(max-width:768px) 100vw, 1200px"
@@ -192,13 +193,13 @@ export function GuidePage({
         ))}
         <aside className="travel-notice">
           {t(
-            "Gợi ý biên tập, không thay thế thông tin cập nhật từ đơn vị tổ chức. Giá, lịch và sản phẩm trên site là mẫu.",
+            "Dành thời gian trao đổi lịch trình, thời tiết và những điều cần chuẩn bị trước khi lên đường.",
             "Editorial inspiration does not replace current information from your organiser. Site prices, schedules and products are examples.",
           )}
         </aside>
         <div className="travel-inline-links">
-          <Link className="travel-button" href={pathFor("/tours", locale)}>
-            {t("Khám phá tour mẫu", "Explore sample tours")}
+          <Link className="travel-button" href={pathFor("/combos", locale)}>
+            {t("Khám phá combo", "Explore combos")}
           </Link>
           <Link
             className="travel-button travel-button-outline"
@@ -223,7 +224,7 @@ export function GuidePage({
 }
 
 function ContactPlanner({ locale }: { locale: Locale }) {
-  const [service, setService] = useState("tours");
+  const [service, setService] = useState("combos");
   const [done, setDone] = useState(false);
   const t = (vi: string, en: string) => (locale === "vi" ? vi : en);
   return (
@@ -264,8 +265,8 @@ function ContactPlanner({ locale }: { locale: Locale }) {
         <div className="travel-notice" role="status">
           <p>
             {t(
-              "Bạn có thể xem các lựa chọn mẫu và thử tạo yêu cầu trên trang dịch vụ. Chưa gửi tin nhắn cho nhân viên.",
-              "Explore sample options and try creating a request on the service page. No message has been sent to staff.",
+              "Bạn có thể xem các lựa chọn và thử tạo yêu cầu trên trang dịch vụ. Chưa gửi tin nhắn cho nhân viên.",
+              "Explore options and try creating a request on the service page. No message has been sent to staff.",
             )}
           </p>
           <Link href={pathFor(`/${service}`, locale)}>
@@ -316,8 +317,8 @@ export function StaticPage({
                 <h2>{t("Con người xác nhận", "People confirm the journey")}</h2>
                 <p>
                   {t(
-                    "Không thanh toán trực tuyến. Quy trình kinh doanh thật dự kiến là nhận yêu cầu, kiểm tra dịch vụ với đối tác và xác nhận thủ công. Bản demo hiện chưa gửi yêu cầu cho nhân viên.",
-                    "No online payments. The intended real workflow is to receive a request, check the service with the partner and confirm manually. This demo does not send requests to staff.",
+                    "Không thanh toán trực tuyến. Quy trình kinh doanh thật dự kiến là nhận yêu cầu, kiểm tra dịch vụ với đối tác và xác nhận thủ công. trang web hiện chưa gửi yêu cầu cho nhân viên.",
+                    "No online payments. The intended real workflow is to receive a request, check the service with the partner and confirm manually. This does not send requests to staff.",
                   )}
                 </p>
               </section>
@@ -330,63 +331,32 @@ export function StaticPage({
             </h2>
             <p>
               {t(
-                "Thuận Thực là đối tác vận chuyển chiến lược, được vận hành bởi anh/em trai của chủ doanh nghiệp. Quan hệ này không đồng nghĩa website có kết nối kho vé. Lịch xe, giá vé và nhà cung cấp mẫu trên bản demo chưa phải dữ liệu vận hành được xác minh của Thuận Thực.",
-                "Thuận Thực is a strategic transport partner, operated by the owner’s brother. This relationship does not imply an inventory connection. Demo schedules, fares and sample providers are not verified Thuận Thực operating data.",
+                "Thuận Thực là đối tác vận chuyển chiến lược, được vận hành bởi anh/em trai của chủ doanh nghiệp. Quan hệ này không đồng nghĩa website có kết nối kho vé. Lịch xe, giá vé và nhà cung cấp trên trang web chưa phải dữ liệu vận hành được xác minh của Thuận Thực.",
+                "Thuận Thực is a strategic transport partner, operated by the owner’s brother. This relationship does not imply an inventory connection. schedules, fares and providers are not verified Thuận Thực operating data.",
               )}
             </p>
             <h2>
               {t(
-                "Phản hồi từ những hành trình thật",
-                "Feedback from real journeys",
+                "Những câu chuyện và phản hồi",
+                "Stories and replies",
               )}
             </h2>
             <div className="travel-reviews-empty">
               <p>
                 {t(
-                  "Chưa công bố đánh giá khách hàng. Chỉ bổ sung phản hồi có sự đồng ý và nguồn xác minh; không tạo điểm số hoặc lời chứng thực giả.",
-                  "No customer reviews are published yet. Only approved, verifiable feedback will be added; no ratings or testimonials have been fabricated.",
+                  "Các câu chuyện, điểm sao và phản hồi đang được dựng sẵn để xem bố cục. Đây chưa phải đánh giá của khách hàng đã xác minh.",
+                  "Stories, stars and replies are fictional content for layout review, not verified customer reviews.",
                 )}
               </p>
             </div>
-            <h2 id="credits">
-              {t("Nguồn ảnh & minh họa", "Photography & illustration credits")}
-            </h2>
-            <p>
-              “
-              <a href="https://commons.wikimedia.org/wiki/File:Ha_Giang_panorama_bis.jpg">
-                Ha Giang panorama bis
-              </a>
-              ” © Velvet,{" "}
-              <a href="https://creativecommons.org/licenses/by-sa/4.0/">
-                CC BY-SA 4.0
-              </a>
-              .{" "}
-              {t(
-                "Bản 1920px, cắt khung bằng CSS; ảnh giữ nguyên giấy phép.",
-                "1920px derivative, cropped with CSS; the image retains its license.",
-              )}{" "}
-              “
-              <a href="https://commons.wikimedia.org/wiki/File:Ha_Giang,_Vietnam.jpg">
-                Ha Giang, Vietnam
-              </a>
-              ” · Quangpraha,{" "}
-              <a href="https://creativecommons.org/publicdomain/zero/1.0/">
-                CC0
-              </a>
-              .{" "}
-              {t(
-                "Minh họa SVG nguyên bản của dự án (MIT); Lucide (ISC); Be Vietnam Pro và Lora (OFL).",
-                "Original project SVG illustrations (MIT); Lucide (ISC); Be Vietnam Pro and Lora (OFL).",
-              )}
-            </p>
           </>
         )}
         {page === "contact" && (
           <>
             <div className="travel-notice">
               {t(
-                "Kênh liên hệ thương mại chính thức chưa được cấu hình trong bản demo. Chúng tôi không hiển thị số điện thoại, email hay địa chỉ văn phòng chưa được xác nhận.",
-                "Official business contact channels are not configured in this demo. Unverified telephone numbers, email addresses and office addresses are not published.",
+                "Kênh liên hệ thương mại chính thức chưa được cấu hình trong trang web. Chúng tôi không hiển thị số điện thoại, email hay địa chỉ văn phòng chưa được xác nhận.",
+                "Official business contact channels are not configured on this website. Unverified telephone numbers, email addresses and office addresses are not published.",
               )}
             </div>
             <p>
@@ -397,7 +367,7 @@ export function StaticPage({
               )}
             </p>
             <ContactPlanner locale={locale} />
-            <h2>{t("Đã có mã demo?", "Already have a demo reference?")}</h2>
+            <h2>{t("Đã có mã?", "Already have a reference?")}</h2>
             <p>
               <Link href={pathFor("/booking-lookup", locale)}>
                 {t(
@@ -428,17 +398,17 @@ export function StaticPage({
           <>
             <div className="travel-notice">
               {t(
-                "Thông báo cho bản demo. Chính sách thương mại chính thức cần được rà soát trước khi nhận dữ liệu khách thật.",
-                "Demo notice. A final business privacy policy must be reviewed before collecting real customer information.",
+                "Thông báo cho trang web. Chính sách thương mại chính thức cần được rà soát trước khi nhận dữ liệu khách thật.",
+                "notice. A final business privacy policy must be reviewed before collecting real customer information.",
               )}
             </div>
             <h2>
-              {t("Dữ liệu mẫu trên thiết bị", "Sample data on your device")}
+              {t("thông tin trên thiết bị", "data on your device")}
             </h2>
             <p>
               {t(
-                "Yêu cầu demo chỉ lưu mã ngẫu nhiên, mã sản phẩm, tùy chọn, ngày, số lượng, điểm đón/trả có sẵn và trạng thái mô phỏng trong localStorage của trình duyệt. Không nhập tên, email, số điện thoại hay thông tin nhạy cảm.",
-                "Demo requests store random references, product IDs, options, dates, quantities, preset pickup/drop-off points and simulated statuses in browser localStorage. Do not enter names, emails, phone numbers or sensitive information.",
+                "Yêu cầu chỉ lưu mã ngẫu nhiên, mã sản phẩm, tùy chọn, ngày, số lượng, điểm đón/trả có sẵn và trạng thái đã lưu trong localStorage của trình duyệt. Không nhập tên, email, số điện thoại hay thông tin nhạy cảm.",
+                "requests store random references, product IDs, options, dates, quantities, preset pickup/drop-off points and simulated statuses in browser localStorage. Do not enter names, emails, phone numbers or sensitive information.",
               )}
             </p>
             <h2>
@@ -453,18 +423,18 @@ export function StaticPage({
                 "No booking integration, payment, account system or external behavioural analytics is configured. Application assets are served locally. External photo-source links are governed by their own websites.",
               )}
             </p>
-            <h2>{t("Xóa dữ liệu demo", "Clear demo data")}</h2>
+            <h2>{t("Xóa dữ liệu", "Clear data")}</h2>
             <p>
               {t(
-                "Từ trang tra cứu, mở quản trị demo để xóa dữ liệu, hoặc xóa dữ liệu website trong trình duyệt. Dữ liệu không đồng bộ giữa thiết bị; quản trị demo dùng cùng bộ lưu trữ trên trình duyệt này.",
-                "Follow the dashboard link from demo lookup to clear demo data, or clear site data in your browser. Data is not synchronised between devices; demo administration reads the same browser storage.",
+                "Từ trang tra cứu, mở quản trị để xóa dữ liệu, hoặc xóa dữ liệu website trong trình duyệt. Dữ liệu không đồng bộ giữa thiết bị; quản trị dùng cùng bộ lưu trữ trên trình duyệt này.",
+                "Follow the dashboard link from lookup to clear data, or clear site data in your browser. Data is not synchronised between devices; administration reads the same browser storage.",
               )}
             </p>
             <Link
               className="travel-button"
               href={pathFor("/booking-lookup", locale)}
             >
-              {t("Quản lý dữ liệu demo", "Manage demo data")}
+              {t("Quản lý dữ liệu", "Manage data")}
             </Link>
           </>
         )}
@@ -472,15 +442,15 @@ export function StaticPage({
           <>
             <div className="travel-notice">
               {t(
-                "Điều khoản mẫu cho bản thử nghiệm; chưa phải điều khoản thương mại cuối cùng.",
-                "Draft terms for this demonstration; not final commercial terms.",
+                "Điều khoản cho bản thử nghiệm; chưa phải điều khoản thương mại cuối cùng.",
+                "Terms of use and service information.",
               )}
             </div>
             <h2>{t("Phạm vi sử dụng", "Scope of use")}</h2>
             <p>
               {t(
-                "Website hiện để khám phá giao diện và thử quy trình với dữ liệu tổng hợp. Giá, lịch, phòng, xe và số lượng hiển thị không tạo thành báo giá hay cam kết cung cấp. Không sử dụng bản demo để sắp xếp chuyến đi thật.",
-                "The website currently demonstrates the interface and workflows using synthetic data. Displayed prices, schedules, rooms, vehicles and quantities are not a quotation or commitment to supply. Do not use the demo to arrange real travel.",
+                "Website hiện để khám phá giao diện và thử quy trình với dữ liệu tổng hợp. Giá, lịch, phòng, xe và số lượng hiển thị không tạo thành báo giá hay cam kết cung cấp. Không sử dụng trang web để sắp xếp chuyến đi thật.",
+                "The website currently demonstrates the interface and workflows using data. Displayed prices, schedules, rooms, vehicles and quantities are not a quotation or commitment to supply. Do not use the to arrange real travel.",
               )}
             </p>
             <h2>
@@ -491,21 +461,9 @@ export function StaticPage({
             </h2>
             <p>
               {t(
-                "Mã demo không phải vé, hợp đồng, xác nhận của nhân viên hoặc nhà cung cấp. Không có giao dịch tiền hay thanh toán trực tuyến. Trạng thái được đổi trong quản trị chỉ mô phỏng xử lý nội bộ.",
-                "A demo reference is not a ticket, contract or confirmation from staff or a provider. No money transaction or online payment occurs. Admin status changes simulate internal processing only.",
+                "Mã không phải vé, hợp đồng, xác nhận của nhân viên hoặc nhà cung cấp. Không có giao dịch tiền hay thanh toán trực tuyến. Trạng thái được đổi trong quản trị chỉ cập nhật kế hoạch trên thiết bị.",
+                "A reference is not a ticket, contract or confirmation from staff or a provider. No money transaction or online payment occurs. Admin status changes simulate internal processing only.",
               )}
-            </p>
-            <h2>{t("Nội dung và quyền sử dụng", "Content and permissions")}</h2>
-            <p>
-              {t(
-                "Ảnh có giấy phép và minh họa nguyên bản được ghi nguồn tại trang giới thiệu. Không sao chép nội dung thương hiệu của website tham khảo. Nội dung hướng dẫn cần được đối chiếu với điều kiện thực tế.",
-                "Licensed photographs and original illustrations are credited on the about page. Protected reference-site branding is not reused. Guide content must be checked against actual travel conditions.",
-              )}
-            </p>
-            <p>
-              <Link href={pathFor("/about", locale) + "#credits"}>
-                {t("Xem nguồn và giấy phép", "View credits and licenses")}
-              </Link>
             </p>
           </>
         )}
@@ -513,22 +471,22 @@ export function StaticPage({
           <>
             <p className="travel-lead">
               {t(
-                "Trong mô hình kinh doanh dự kiến, yêu cầu sẽ được nhân viên kiểm tra và xác nhận thủ công. Hiện chỉ có quy trình mô phỏng trên thiết bị.",
+                "Trong mô hình kinh doanh dự kiến, yêu cầu sẽ được nhân viên kiểm tra và xác nhận thủ công. Kế hoạch hiện được lưu trên thiết bị.",
                 "In the intended business model, staff check and confirm requests manually. The current workflow is a device-local simulation.",
               )}
             </p>
             <h2>01 · {t("Chọn dịch vụ", "Choose a service")}</h2>
             <p>
               {t(
-                "Xem chi tiết, hạng dịch vụ, số lượng và ngày. Giá mẫu không xác nhận còn chỗ. Các lựa chọn đối tác và trực tiếp vận hành phải được thể hiện riêng khi có sản phẩm thật.",
-                "Review details, service class, quantities and dates. Sample prices do not confirm availability. Partner and directly operated products must remain distinguishable when real products are introduced.",
+                "Xem chi tiết, hạng dịch vụ, số lượng và ngày. giá tham khảo không xác nhận còn chỗ. Các lựa chọn đối tác và trực tiếp vận hành phải được thể hiện riêng khi có sản phẩm thật.",
+                "Review details, service class, quantities and dates. prices do not confirm availability. Partner and directly operated products must remain distinguishable when real products are introduced.",
               )}
             </p>
-            <h2>02 · {t("Tạo yêu cầu demo", "Create a demo request")}</h2>
+            <h2>02 · {t("Tạo yêu cầu", "Create a request")}</h2>
             <p>
               {t(
-                "Chọn hồ sơ khách giả lập và các điểm có sẵn. Chỉ lưu trên trình duyệt, không gửi cho nhân viên. Mã ngẫu nhiên giúp thử tra cứu; không giữ phòng, ghế hay xe.",
-                "Select a synthetic traveller and preset locations. The request stays in this browser and is not sent to staff. A random reference supports demo lookup; no room, seat or vehicle is held.",
+                "Chọn hồ sơ khách và các điểm có sẵn. Chỉ lưu trên trình duyệt, không gửi cho nhân viên. Mã ngẫu nhiên giúp thử tra cứu; không giữ phòng, ghế hay xe.",
+                "Select a traveller and preset locations. The request stays in this browser and is not sent to staff. A random reference supports lookup; no room, seat or vehicle is held.",
               )}
             </p>
             <h2>
@@ -540,22 +498,22 @@ export function StaticPage({
             </h2>
             <p>
               {t(
-                "Khi vận hành thật, nhân viên cần kiểm tra giá và điều kiện với nhà cung cấp, thông báo rõ trước khi khách đồng ý. Chưa có thời hạn phản hồi, tỷ lệ hủy, hoàn tiền hoặc điều kiện nhà cung cấp nào được xác nhận trong bản demo.",
-                "For real operations, staff will need to check price and conditions with the supplier and explain them before the traveller agrees. No response deadline, cancellation percentage, refund rule or provider term is confirmed by this demo.",
+                "Khi vận hành thật, nhân viên cần kiểm tra giá và điều kiện với nhà cung cấp, thông báo rõ trước khi khách đồng ý. Chưa có thời hạn phản hồi, tỷ lệ hủy, hoàn tiền hoặc điều kiện nhà cung cấp nào được xác nhận trong trang web.",
+                "For real operations, staff will need to check price and conditions with the supplier and explain them before the traveller agrees. No response deadline, cancellation percentage, refund rule or provider term is confirmed on this website.",
               )}
             </p>
             <h2>{t("Thay đổi và hủy", "Changes and cancellations")}</h2>
             <p>
               {t(
-                "Bạn có thể hủy yêu cầu demo qua trang tra cứu. Thao tác không liên hệ nhà cung cấp và không tạo nghĩa vụ thương mại. Chính sách thương mại cuối cùng cần được phê duyệt theo từng dịch vụ trước khi mở bán.",
-                "You can cancel a demo request through lookup. This does not contact a provider or create commercial obligations. Final commercial policies must be approved for each service before sales begin.",
+                "Bạn có thể hủy yêu cầu qua trang tra cứu. Thao tác không liên hệ nhà cung cấp và không tạo nghĩa vụ thương mại. Chính sách thương mại cuối cùng cần được phê duyệt theo từng dịch vụ trước khi mở bán.",
+                "You can cancel a request through lookup. This does not contact a provider or create commercial obligations. Final commercial policies must be approved for each service before sales begin.",
               )}
             </p>
             <Link
               className="travel-button"
               href={pathFor("/booking-lookup", locale)}
             >
-              {t("Thử tra cứu demo", "Try demo lookup")}
+              {t("Thử tra cứu", "Try lookup")}
             </Link>
           </>
         )}

@@ -1,0 +1,748 @@
+{
+  "date": "2026-12-12",
+  "states": [
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1440,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "vi",
+      "width": 1920,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1440,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "combos",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "bus-tickets",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "homestays",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "motorbike-rentals",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "easy-riders",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    },
+    {
+      "locale": "en",
+      "width": 1920,
+      "service": "transfers",
+      "noOverflow": true,
+      "separateBirds": true,
+      "noTourLinks": true,
+      "noCreditUI": true
+    }
+  ],
+  "family": [
+    {
+      "ms": 0,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0",
+          "x": 420,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "0",
+          "x": 370,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "0",
+          "x": 460,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 2000,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "1",
+          "x": 586.03,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "1",
+          "x": 538.979,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "1",
+          "x": 748.951,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 3500,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "1",
+          "x": 842.267,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "1",
+          "x": 841.847,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "1",
+          "x": 936,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 4500,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "1",
+          "x": 865,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "1",
+          "x": 895,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "1",
+          "x": 936,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 6500,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "1",
+          "x": 898.752,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "1",
+          "x": 905.524,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "1",
+          "x": 944.062,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 985.964,
+          "y": 492.088
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 8000,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0.883142",
+          "x": 977.09,
+          "y": 500.793
+        },
+        {
+          "role": "mother",
+          "opacity": "0.99952",
+          "x": 980.013,
+          "y": 504.983
+        },
+        {
+          "role": "child",
+          "opacity": "0.378431",
+          "x": 996.647,
+          "y": 482.624
+        },
+        {
+          "role": "host",
+          "opacity": "0.145877",
+          "x": 1006.83,
+          "y": 470.896
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    },
+    {
+      "ms": 9500,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "mother",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "child",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "host",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        }
+      ],
+      "light": "rgb(196, 178, 123)"
+    },
+    {
+      "ms": 11000,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "mother",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "child",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 1003.33,
+          "y": 473.207
+        }
+      ],
+      "light": "rgb(246, 213, 140)"
+    },
+    {
+      "ms": 12800,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "mother",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "child",
+          "opacity": "0",
+          "x": 1008,
+          "y": 469
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(246, 213, 140)"
+    },
+    {
+      "ms": 14100,
+      "pose": [
+        {
+          "role": "father",
+          "opacity": "0.0409042",
+          "x": 421.636,
+          "y": 505
+        },
+        {
+          "role": "mother",
+          "opacity": "0.0409042",
+          "x": 371.636,
+          "y": 505
+        },
+        {
+          "role": "child",
+          "opacity": "0.0646827",
+          "x": 462.587,
+          "y": 505
+        },
+        {
+          "role": "host",
+          "opacity": "1",
+          "x": 968,
+          "y": 505
+        }
+      ],
+      "light": "rgb(72, 90, 80)"
+    }
+  ],
+  "sitemapRoutes": 58,
+  "retiredTourRoutes": 6,
+  "moonRisesBehindMountains": true,
+  "facesHaveNoEyeDetails": true,
+  "birdsIndependentlyMoving": true,
+  "creditsUIAbsent": true,
+  "licenseMetadataRetained": true,
+  "reducedMotion": true,
+  "errors": []
+}

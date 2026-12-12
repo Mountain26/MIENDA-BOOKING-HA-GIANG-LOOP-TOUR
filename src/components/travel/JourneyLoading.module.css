@@ -1,0 +1,43 @@
+.overlay { position:fixed; inset:0; z-index:10000; overflow:auto; background:#f7f6ee; }
+.page {
+  display:grid;
+  place-items:center;
+  min-height:100svh;
+  padding:36px 24px;
+  overflow:hidden;
+  background:#f7f6ee;
+  color:#214b39;
+}
+.content { width:min(620px,100%); text-align:center; }
+.brand { display:inline-flex; align-items:center; gap:9px; margin-bottom:13px; color:#254e3d; }
+.brand svg { width:32px; height:30px; }
+.brand span { font-size:25px; font-weight:800; letter-spacing:-.035em; }
+.landscape { display:block; width:100%; height:auto; overflow:visible; margin:0 auto 26px; }
+.content h1 { font-family:var(--font-editorial),Georgia,serif; font-size:clamp(29px,3.2vw,41px); font-style:italic; font-weight:400; line-height:1.25; letter-spacing:-.025em; margin:0; text-wrap:balance; }
+.message { font-size:13px; line-height:1.7; color:#536952; margin:13px 0 0; }
+.place { font-size:9px; line-height:1.5; letter-spacing:.18em; font-weight:600; color:#63765c; margin:0; }
+.progress { width:164px; height:2px; overflow:hidden; margin:25px auto 17px; background:#d8e0ce; border-radius:2px; }
+.progress span { display:block; height:100%; width:55%; background:#698869; animation:loading-trail 2.2s cubic-bezier(.4,0,.2,1) infinite; }
+.busMotion { animation:loading-journey 3.8s cubic-bezier(.3,0,.2,1) infinite; }
+.mist { animation:loading-mist 5s ease-in-out infinite alternate; }
+@keyframes loading-journey {
+  0% { transform:translate(-102px,-9px); opacity:0; }
+  18% { opacity:1; }
+  82% { opacity:1; }
+  100% { transform:translate(104px,7px); opacity:0; }
+}
+@keyframes loading-trail { from { transform:translateX(-110%); } to { transform:translateX(280%); } }
+@keyframes loading-mist { from { transform:translateX(-14px); } to { transform:translateX(14px); } }
+.page[data-active="false"] * { animation-play-state:paused !important; }
+@media(max-width:600px) {
+  .page { padding:28px 20px; }
+  .landscape { width:calc(100% + 24px); max-width:none; margin-left:-12px; margin-bottom:24px; }
+  .brand { margin-bottom:20px; }
+  .brand span { font-size:23px; }
+  .message { font-size:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .page * { animation:none !important; }
+  .busMotion { transform:none; opacity:1; }
+  .progress span { transform:translateX(40%); }
+}

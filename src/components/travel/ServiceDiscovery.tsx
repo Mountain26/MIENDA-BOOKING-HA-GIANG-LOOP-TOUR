@@ -1,8 +1,10 @@
 ﻿"use client";
+import { Reviews } from "./Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, Clock3, MapPin } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { text, pathFor, money } from "@/lib/travel/i18n";
 import type { Locale, ServiceKey } from "@/lib/travel/types";
 import styles from "./ServiceDiscovery.module.css";
@@ -101,10 +103,10 @@ export function ServiceDiscovery({
           aria-label={t("Cách nhận xe", "Pickup mode")}
         >
           {[
-            ["office", t("Nhận tại điểm mẫu", "Collect at demo office")],
+            ["office", t("Nhận tại điểm", "Collect at office")],
             [
               "demo-hotel",
-              t("Giao khách sạn giả lập", "Synthetic hotel delivery"),
+              t("Giao khách sạn", "hotel delivery"),
             ],
           ].map(([key, label]) => (
             <button
@@ -150,7 +152,7 @@ export function ServiceDiscovery({
             >
               <option value="all">{t("Mọi mức giá", "Any budget")}</option>
               <option value={service === "homestays" ? "800000" : "2500000"}>
-                {t("Lựa chọn tiết kiệm", "Lower sample prices")}
+                {t("Lựa chọn tiết kiệm", "Lower prices")}
               </option>
             </select>
           </label>
@@ -208,7 +210,7 @@ export function ServiceDiscovery({
         choice.mode === "day-hire") && (
         <ol
           className={styles.planningLine}
-          aria-label={t("Kế hoạch hành trình mẫu", "Sample journey plan")}
+          aria-label={t("Kế hoạch hành trình", "journey plan")}
         >
           <li>
             <span>01</span>
@@ -275,8 +277,8 @@ const content: Record<
       [
         "3N2Đ hay 4N3Đ?",
         "3D2N or 4D3N?",
-        "Hai lịch trình mẫu có nhịp dừng khác nhau. Mở chi tiết để so sánh ngày đi, nơi ở và các mục bao gồm. Chưa có lịch khởi hành thật được xác nhận.",
-        "The sample itineraries have different pacing. Open the details to compare days, stays and inclusions. No live departure is confirmed.",
+        "Ba ngày cho những cung đường nổi bật, bốn ngày để có thêm thời gian nghỉ lại và khám phá bản làng.",
+        "Three days for the essential roads, four days for more time in villages and quiet stays.",
       ],
       [
         "Tự lái hay đi cùng Easy Rider?",
@@ -292,8 +294,8 @@ const content: Record<
       "From the city to the highlands.",
     ],
     intro: [
-      "So sánh cabin và limousine theo chặng, giờ và hạng dịch vụ. Các giờ dưới đây hoàn toàn là ví dụ; không đại diện lịch vận hành Thuận Thực.",
-      "Compare cabin and limousine examples by route, time and class. Times below are illustrative, not Thuận Thực operating schedules.",
+      "So sánh cabin và limousine theo chặng, giờ khởi hành và không gian nghỉ ngơi.",
+      "Compare cabin and limousine journeys by route, departure time and resting space.",
     ],
     steps: [
       ["Chọn điểm đón", "Choose pickup"],
@@ -304,14 +306,14 @@ const content: Record<
       [
         "Cabin và limousine khác nhau thế nào?",
         "Cabin or limousine?",
-        "Hai hạng mẫu giúp so sánh cách nghỉ và sức chứa. Thông số xe, hành lý và chỗ ngồi cần xác minh với đơn vị vận hành khi đặt thật.",
-        "The sample classes illustrate resting space and capacity. Fleet specifications, luggage and seating need operator verification.",
+        "Hai hạng giúp so sánh cách nghỉ và sức chứa. Thông số xe, hành lý và chỗ ngồi cần xác minh với đơn vị vận hành khi đặt thật.",
+        "The classes illustrate resting space and capacity. Fleet specifications, luggage and seating need operator verification.",
       ],
       [
         "Khứ hồi có giữ chỗ cả hai chiều không?",
         "Does a return request reserve both legs?",
-        "Không. Chọn khứ hồi chỉ chuẩn bị ngày và phép tính mẫu. Chưa có ghế được giữ, chưa gửi cho nhân viên.",
-        "No. Return mode prepares dates and illustrative pricing only. No seat is held and nothing is sent to staff.",
+        "Không. Chọn khứ hồi chỉ chuẩn bị ngày và phép tính. Chưa có ghế được giữ, chưa gửi cho nhân viên.",
+        "No. Return mode prepares dates and pricing only. No seat is held and nothing is sent to staff.",
       ],
     ],
   },
@@ -322,7 +324,7 @@ const content: Record<
     ],
     intro: [
       "Phòng riêng và không gian gia đình, bữa sáng và khoảng sân nhỏ. So sánh tiện nghi, loại phòng và giá theo đêm trước khi lựa chọn.",
-      "Private rooms, family spaces and quiet terraces. Compare amenities, room types and per-night sample prices.",
+      "Private rooms, family spaces and quiet terraces. Compare amenities, room types and per-night prices.",
     ],
     steps: [
       ["Chọn bản làng", "Choose your setting"],
@@ -331,16 +333,16 @@ const content: Record<
     ],
     faq: [
       [
-        "Ảnh có phải phòng thực tế không?",
-        "Are these real room photographs?",
-        "Không. Chỉ dùng phong cảnh có giấy phép và minh họa nguyên bản. Cần bộ ảnh và thông tin cơ sở được duyệt trước khi mở bán thật.",
-        "No. These are licensed landscapes and original illustrations. Approved property photographs and information are needed before live sales.",
+        "Nên chọn phòng đôi hay phòng gia đình?",
+        "Double room or family room?",
+        "Phòng đôi phù hợp cho hai người; phòng gia đình dành thêm không gian cho nhóm nhỏ. Xem sức chứa và tiện nghi trong từng lựa chọn.",
+        "Choose a double room for two, or a family room for extra space. Compare capacity and amenities in each option.",
       ],
       [
         "Giá tính theo phòng hay khách?",
         "Is the price per room or guest?",
-        "Các lựa chọn lưu trú mẫu tính theo phòng mỗi đêm. Biểu mẫu chi tiết hiển thị loại phòng và sức chứa minh họa.",
-        "Sample stays are priced per room per night. The detail form shows room type and illustrative occupancy.",
+        "Giá tính theo phòng mỗi đêm. Xem loại phòng và số khách phù hợp trong trang chi tiết.",
+        "stays are priced per room per night. The detail form shows room type and occupancy.",
       ],
     ],
   },
@@ -360,16 +362,16 @@ const content: Record<
     ],
     faq: [
       [
-        "Giá mẫu đã bao gồm bảo hiểm chưa?",
-        "Does the sample price include insurance?",
+        "Giá tham khảo đã bao gồm bảo hiểm chưa?",
+        "Does the price include insurance?",
         "Không có cam kết bảo hiểm hay mức đặt cọc thật. Kiểm tra mục bao gồm và xác minh hợp đồng thuê trước chuyến thực tế.",
         "No real insurance or deposit arrangement is promised. Review inclusions and verify the rental agreement before real travel.",
       ],
       [
         "Có giao xe đến khách sạn không?",
         "Can a bike be delivered to a hotel?",
-        "Có chế độ khách sạn giả lập để thử luồng chọn. Không thu địa chỉ thật và chưa có dịch vụ giao xe được xác nhận.",
-        "A synthetic hotel mode demonstrates the choice. No real address is collected or delivery service confirmed.",
+        "Bạn có thể chọn nhận tại điểm hẹn hoặc ghi nhận nhu cầu giao xe trong kế hoạch. Điểm giao và phụ phí cần được thống nhất trước chuyến đi.",
+        "Choose meeting-point pickup or add a delivery preference to your plan. Agree on the location and any fees before your journey.",
       ],
     ],
   },
@@ -379,8 +381,8 @@ const content: Record<
       "A local knows the road. You keep the memories.",
     ],
     intro: [
-      "Gói một ngày hoặc hành trình nhiều ngày với người lái mẫu. Xem thời lượng, địa điểm và quy mô nhóm trước khi lên kế hoạch.",
-      "A day out or a multi-day route with a sample local driver. Compare duration, destinations and group sizes.",
+      "Gói một ngày hoặc hành trình nhiều ngày với người lái. Xem thời lượng, địa điểm và quy mô nhóm trước khi lên kế hoạch.",
+      "A day out or a multi-day route with a local driver. Compare duration, destinations and group sizes.",
     ],
     steps: [
       ["Gặp tại điểm hẹn", "Meet your driver"],
@@ -391,14 +393,14 @@ const content: Record<
       [
         "Tôi có cần tự lái không?",
         "Do I need to ride myself?",
-        "Gói Easy Rider mô tả hành trình có người lái. Chưa có người lái được phân công trong bản demo; năng lực và điều kiện cần xác minh khi vận hành.",
-        "Easy Rider describes a driver-led journey. No driver is assigned in the demo; suitability and terms need verification before live operation.",
+        "Easy Rider là lựa chọn có người lái đồng hành. Bạn ngồi sau, ngắm cảnh và tận hưởng những khoảng dừng trên đường.",
+        "Easy Rider is a driver-led journey. Sit back, take in the scenery and enjoy the stops along the way.",
       ],
       [
         "Có đi theo nhóm được không?",
         "Can a group travel together?",
-        "Có số khách và sức chứa mẫu trong từng gói. Mỗi yêu cầu vẫn cần kiểm tra thực tế với nhà cung cấp; không mặc định đủ xe và lái xe.",
-        "Each package lists sample group capacity. A real provider must check the required drivers and vehicles.",
+        "Có số khách và sức chứa trong từng gói. Mỗi yêu cầu vẫn cần kiểm tra thực tế với nhà cung cấp; không mặc định đủ xe và lái xe.",
+        "Each package lists group capacity. A real provider must check the required drivers and vehicles.",
       ],
     ],
   },
@@ -420,8 +422,8 @@ const content: Record<
       [
         "Giá tính theo người hay chuyến?",
         "Is pricing per person or vehicle?",
-        "Giá mẫu xe đưa đón tính theo xe/chuyến. Số xe và chế độ khứ hồi thay đổi phép tính minh họa trong form.",
-        "Sample transfer pricing is per vehicle per trip. Vehicle quantity and return mode change the illustrative calculation.",
+        "Giá tham khảo xe đưa đón tính theo xe/chuyến. Số xe và chế độ khứ hồi thay đổi phép tính trong form.",
+        "transfer pricing is per vehicle per trip. Vehicle quantity and return mode change the calculation.",
       ],
       [
         "Trọn ngày có giá cố định không?",
@@ -449,8 +451,8 @@ const content: Record<
       [
         "Thêm dịch vụ có thay thế phần trong combo không?",
         "Do add-ons replace base inclusions?",
-        "Không. Add-on hiện được cộng thêm vào combo mẫu. Xem kỹ danh sách bao gồm và tổng tiền; đây chưa phải công cụ tối ưu báo giá thật.",
-        "No. Current add-ons are additional to the sample combo. Review inclusions and totals; this is not a live quote optimiser.",
+        "Không. Add-on hiện được cộng thêm vào combo. Xem kỹ danh sách bao gồm và tổng tiền; đây chưa phải công cụ tối ưu báo giá thật.",
+        "No. Current add-ons are additional to the combo. Review inclusions and totals; this is not a live quote optimiser.",
       ],
       [
         "Xe đêm và xe sáng khác nhau thế nào?",
@@ -475,15 +477,15 @@ export function ServiceSupport({
   const sampleStops: [string, string][] =
     service === "bus-tickets"
       ? [
-          ["Hà Nội · điểm đón mẫu", "Hanoi · sample pickup"],
-          ["Nội Bài · điểm dừng mẫu", "Noi Bai · sample stop"],
-          ["Hà Giang · điểm đến mẫu", "Ha Giang · sample arrival"],
+          ["Hà Nội · điểm đón", "Hanoi · pickup"],
+          ["Nội Bài · điểm dừng", "Noi Bai · stop"],
+          ["Hà Giang · điểm đến", "Ha Giang · arrival"],
         ]
       : service === "transfers"
         ? [
-            ["Nội Bài · ví dụ điểm đón", "Noi Bai · sample pickup"],
+            ["Nội Bài · ví dụ điểm đón", "Noi Bai · pickup"],
             ["Dừng nghỉ theo thỏa thuận", "Breaks by arrangement"],
-            ["Hà Giang · ví dụ điểm trả", "Ha Giang · sample drop-off"],
+            ["Hà Giang · ví dụ điểm trả", "Ha Giang · drop-off"],
           ]
         : c.steps;
   const stops = returning ? [...sampleStops].reverse() : sampleStops;
@@ -493,19 +495,19 @@ export function ServiceSupport({
         <section className={styles.schedules}>
           <div>
             <p className={styles.eyebrow}>
-              {t("SO SÁNH CHUYẾN MẪU", "SAMPLE DEPARTURES")}
+              {t("SO SÁNH CHUYẾN", "DEPARTURES")}
             </p>
             <h2>
               {t(
                 "Chặng đi, hạng xe, giá rõ ràng.",
-                "Your route. Your class. A clear sample fare.",
+                "Your route. Your class. A clear fare.",
               )}
             </h2>
           </div>
-          <div className={styles.scheduleGrid}>
+          <CardCollection className={styles.scheduleGrid} locale={locale}>
             {inventory.flatMap((p) =>
               p.schedules.map((s) => (
-                <article key={s.id}>
+                <article key={`${p.id}-${s.id}`}>
                   <div>
                     <Clock3 size={16} />
                     <strong>
@@ -520,13 +522,13 @@ export function ServiceSupport({
                     {money(p.price, locale)}
                   </strong>
                   <Link href={pathFor(`/${service}/${p.slug}`, locale)}>
-                    {t("Xem hạng & lịch mẫu", "View class & sample schedule")}
+                    {t("Xem hạng & lịch", "View class & schedule")}
                     <ArrowRight size={15} />
                   </Link>
                 </article>
               )),
             )}
-          </div>
+          </CardCollection>
         </section>
       )}
       <section className={styles.story}>
@@ -540,7 +542,7 @@ export function ServiceSupport({
             <div
               className={styles.segmented}
               role="group"
-              aria-label={t("Chiều hành trình mẫu", "Sample route direction")}
+              aria-label={t("Chiều hành trình", "route direction")}
             >
               <button
                 type="button"
@@ -568,8 +570,8 @@ export function ServiceSupport({
                 <strong>{s[locale === "vi" ? 0 : 1]}</strong>
                 <p>
                   {t(
-                    "Gợi ý hành trình · chưa phải lịch vận hành",
-                    "Planning inspiration · not an operating schedule",
+                    "Khám phá theo nhịp của bạn",
+                    "Explore at your own pace",
                   )}
                 </p>
               </div>
@@ -577,7 +579,7 @@ export function ServiceSupport({
           ))}
         </ol>
       </section>
-      <section className={styles.included}>
+      <CardCollection className={styles.included} locale={locale} label={t("Chuẩn bị trước chuyến đi", "Before your journey")}>
         <div>
           <Check size={24} />
           <h3>{t("Đối chiếu trước khi chọn", "Compare before choosing")}</h3>
@@ -588,8 +590,8 @@ export function ServiceSupport({
           <h3>{t("Chừa thời gian kết nối", "Leave a connection buffer")}</h3>
           <p>
             {t(
-              "Ngày và giờ mẫu giúp lên kế hoạch; không xác nhận chỗ trống.",
-              "Sample dates and times help you plan; they do not confirm availability.",
+              "Dành thời gian nghỉ ngơi giữa chuyến xe, nhận phòng và hành trình tiếp theo.",
+              "Leave room to rest between your ride, check-in and the next part of your journey.",
             )}
           </p>
         </div>
@@ -600,12 +602,13 @@ export function ServiceSupport({
           </h3>
           <p>
             {t(
-              "Yêu cầu thật cần nhân viên kiểm tra và xác nhận thủ công. Không thanh toán trực tuyến.",
-              "Real requests need manual staff review and confirmation. No online payments.",
+              "Đối chiếu điểm đón, giờ khởi hành và những dịch vụ đã bao gồm trước ngày đi.",
+              "Check pickup points, departure times and included services before you set off.",
             )}
           </p>
         </div>
-      </section>
+      </CardCollection>
+      <Reviews locale={locale} service={service} />
       <section className={styles.faq}>
         <div>
           <p className={styles.eyebrow}>

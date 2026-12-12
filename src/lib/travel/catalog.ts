@@ -2,6 +2,7 @@
   Localized,
   Provider,
   ServiceDefinition,
+  ServiceKey,
   TravelProduct,
 } from "./types";
 const l = (vi: string, en: string): Localized => ({ vi, en });
@@ -9,17 +10,17 @@ const asset = (file: string) => `/sites/hagiang/${file}`;
 export const providers: Provider[] = [
   {
     id: "sample-loop",
-    name: l("Đối tác hành trình mẫu", "Sample loop partner"),
+    name: l("Đối tác hành trình", "loop partner"),
     ownership: "partner",
     demo: true,
     description: l(
-      "Hồ sơ nhà cung cấp giả lập để kiểm thử tour và lái xe.",
-      "Synthetic supplier record for tours and local drivers.",
+      "Hồ sơ nhà cung cấp để kiểm thử tour và lái xe.",
+      "supplier record for tours and local drivers.",
     ),
   },
   {
     id: "sample-transport",
-    name: l("Đối tác vận chuyển mẫu", "Sample transport partner"),
+    name: l("Đối tác vận chuyển", "transport partner"),
     ownership: "partner",
     demo: true,
     description: l(
@@ -29,22 +30,22 @@ export const providers: Provider[] = [
   },
   {
     id: "sample-stay",
-    name: l("Đối tác lưu trú mẫu", "Sample stay partner"),
+    name: l("Đối tác lưu trú", "stay partner"),
     ownership: "partner",
     demo: true,
     description: l(
-      "Tên nhà và phòng là nội dung minh họa, chưa có hợp đồng cung ứng.",
-      "Property and room names are illustrative; no supply agreement is implied.",
+      "Các lựa chọn lưu trú giữa cao nguyên Hà Giang.",
+      "Highland stays and room options.",
     ),
   },
   {
     id: "sample-rental",
-    name: l("Đối tác thuê xe mẫu", "Sample rental partner"),
+    name: l("Đối tác thuê xe", "rental partner"),
     ownership: "partner",
     demo: true,
     description: l(
-      "Danh mục xe giả lập, không phải tình trạng xe thực tế.",
-      "Synthetic fleet catalog, not live vehicle availability.",
+      "Các lựa chọn xe và trang bị cho hành trình.",
+      "fleet catalog, not live vehicle availability.",
     ),
   },
   {
@@ -53,12 +54,12 @@ export const providers: Provider[] = [
     ownership: "direct",
     demo: true,
     description: l(
-      "Hồ sơ mô phỏng cho khả năng vận hành trực tiếp trong tương lai; chưa có dịch vụ trực tiếp hoạt động.",
+      "Định hướng phát triển các hành trình do đội ngũ trực tiếp tổ chức.",
       "A model for future direct operation; no directly operated service is active.",
     ),
   },
 ];
-export const services: ServiceDefinition[] = [
+const serviceDefinitions: ServiceDefinition[] = [
   {
     key: "tours",
     title: l("Tour Hà Giang Loop", "Ha Giang Loop tours"),
@@ -80,8 +81,8 @@ export const services: ServiceDefinition[] = [
       "Fall asleep in the city. Wake up in the mountains.",
     ),
     description: l(
-      "So sánh chặng, giờ khởi hành và hạng xe trong lịch minh họa. Không phải lịch vận hành của nhà xe thật.",
-      "Explore sample routes, departure times and vehicle classes. These are not real operator schedules.",
+      "Chọn điểm đón, giờ khởi hành và không gian nghỉ ngơi cho chuyến xe lên Hà Giang.",
+      "Choose your pickup point, departure time and a comfortable ride to Ha Giang.",
     ),
     image: asset("generated/cabin-preview.webp"),
   },
@@ -93,8 +94,8 @@ export const services: ServiceDefinition[] = [
       "A quiet porch. A whole valley beyond.",
     ),
     description: l(
-      "Tìm một căn phòng ở Đồng Văn hay một nhà gỗ giữa thung lũng. Tên và giá lưu trú đều là dữ liệu mẫu.",
-      "Find a room in Dong Van or a wooden valley lodge. Property names and prices are illustrative.",
+      "Tìm một căn phòng ở Đồng Văn hay một nhà gỗ giữa thung lũng, nghỉ lại theo nhịp của bạn.",
+      "Find a room in Dong Van or a wooden valley lodge, and settle into your own rhythm.",
     ),
     image: asset("generated/stay-preview.webp"),
   },
@@ -119,8 +120,8 @@ export const services: ServiceDefinition[] = [
       "You take in the mountains. Your rider knows the rhythm.",
     ),
     description: l(
-      "Gợi ý dịch vụ lái xe theo ngày, điểm đến và quy mô nhóm. Các gói dịch vụ là minh họa.",
-      "Explore sample driver packages by duration, destination and group size.",
+      "Chọn người đồng hành theo ngày, điểm đến và quy mô nhóm. Bạn ngắm cảnh, người lái giữ nhịp đường.",
+      "Explore driver packages by duration, destination and group size.",
     ),
     image: asset("generated/easy-rider-preview.webp"),
   },
@@ -132,8 +133,8 @@ export const services: ServiceDefinition[] = [
       "From your arrival to your next adventure.",
     ),
     description: l(
-      "Lựa chọn chặng một chiều, khứ hồi và loại xe phù hợp. Giá mẫu không phải báo giá nhà cung cấp.",
-      "Choose one-way or return journeys and a vehicle for your group. Sample prices are not supplier quotes.",
+      "Lựa chọn chặng một chiều, khứ hồi và chiếc xe phù hợp với nhóm của bạn.",
+      "Choose one-way or return journeys and a vehicle for your group. prices are not supplier quotes.",
     ),
     image: asset("generated/private-transfer-preview.webp"),
   },
@@ -145,16 +146,18 @@ export const services: ServiceDefinition[] = [
       "Your ride, your stay, your mountain journey.",
     ),
     description: l(
-      "Ghép xe, tour và lưu trú trong một kế hoạch. Tùy chỉnh lựa chọn trước khi lưu yêu cầu demo.",
-      "Bring bus, tour and accommodation into one plan. Customize your choices before saving a demo request.",
+      "Ghép xe, tour và lưu trú trong một kế hoạch. Tùy chỉnh lựa chọn trước khi lưu yêu cầu.",
+      "Bring bus, tour and accommodation into one plan. Customize your choices before saving a request.",
     ),
     image: asset("generated/stay-preview.webp"),
   },
 ];
+export const services = serviceDefinitions.filter((service) => service.key !== "tours");
+
 const defaultInclusions = [
   l(
-    "Hỗ trợ thông tin hành trình trong mô hình mẫu",
-    "Trip information support in this demo",
+    "Hỗ trợ thông tin hành trình trong mô hình",
+    "Trip information support in this",
   ),
   l(
     "Các hạng mục ghi rõ trong lựa chọn của bạn",
@@ -204,12 +207,12 @@ function product(
         : [p.image, asset("panorama.jpg"), asset("ha-giang.jpg")],
     highlights: [
       l(
-        "Giá và chỗ trống chỉ để minh họa",
-        "Sample prices and availability only",
+        "Chọn nhịp đi phù hợp với bạn",
+        "Find a pace that suits you",
       ),
       l(
-        "Yêu cầu demo, chưa gửi đến nhân viên",
-        "Demo request, not sent to staff",
+        "Yêu cầu, chưa gửi đến nhân viên",
+        "request, not sent to staff",
       ),
     ],
     itinerary: [],
@@ -223,7 +226,7 @@ function product(
     ...p,
   };
 }
-export const catalog: TravelProduct[] = [
+const coreCatalog: TravelProduct[] = [
   product({
     slug: "loop-3-ngay",
     service: "tours",
@@ -242,7 +245,7 @@ export const catalog: TravelProduct[] = [
     providerId: "sample-loop",
     image: asset("panorama.jpg"),
     highlights: [
-      l("Nhóm mẫu tối đa 8 khách", "Sample group up to 8 guests"),
+      l("Nhóm tối đa 8 khách", "group up to 8 guests"),
       l("Hai đêm lưu trú cộng đồng", "Two nights in local stays"),
       l("Lựa chọn có lái xe hoặc tự lái", "Rider or self-ride option"),
     ],
@@ -270,15 +273,15 @@ export const catalog: TravelProduct[] = [
       {
         title: l("Ngày 3 · Du Già → Hà Giang", "Day 3 · Du Gia → Ha Giang"),
         body: l(
-          "Đi qua các bản làng, nghỉ trưa và trở về điểm bắt đầu vào cuối ngày trong lịch mẫu.",
-          "Travel through villages, stop for lunch and return to the starting point in the sample afternoon schedule.",
+          "Đi qua các bản làng, nghỉ trưa và trở về điểm bắt đầu vào cuối ngày trong lịch.",
+          "Travel through villages, stop for lunch and return to the starting point in the afternoon schedule.",
         ),
       },
     ],
     inclusions: [
       l(
-        "2 đêm homestay theo lịch mẫu",
-        "2 homestay nights in the sample itinerary",
+        "2 đêm homestay theo lịch",
+        "2 homestay nights in the itinerary",
       ),
       l("Các bữa ăn theo chương trình", "Meals listed in the itinerary"),
       l("Xe và mũ bảo hiểm theo gói đã chọn", "Bike and helmet as selected"),
@@ -309,7 +312,7 @@ export const catalog: TravelProduct[] = [
       "The slow mountain loop · 4 days, 3 nights",
     ),
     summary: l(
-      "Thêm một ngày cho Lũng Cú, Du Già và những cuộc gặp dọc đường. Chương trình mẫu có nhiều khoảng nghỉ.",
+      "Thêm một ngày cho Lũng Cú, Du Già và những cuộc gặp dọc đường. Chương trình có nhiều khoảng nghỉ.",
       "An extra day for Lung Cu, Du Gia and encounters along the way, with more room to pause.",
     ),
     location: "Đồng Văn · Lũng Cú · Du Già",
@@ -346,13 +349,13 @@ export const catalog: TravelProduct[] = [
       {
         title: l("Ngày 4 · Du Già & trở về", "Day 4 · Du Gia & return"),
         body: l(
-          "Nghỉ giữa bản làng rồi trở về Hà Giang theo lịch trình mẫu.",
-          "Pause in the village before returning to Ha Giang on this sample itinerary.",
+          "Nghỉ giữa bản làng rồi trở về Hà Giang theo lịch trình.",
+          "Pause in the village before returning to Ha Giang on this itinerary.",
         ),
       },
     ],
     inclusions: [
-      l("3 đêm lưu trú mẫu", "3 sample accommodation nights"),
+      l("3 đêm lưu trú", "3 accommodation nights"),
       l("Lái xe và xe máy trong gói", "Rider and motorcycle in the package"),
       l("Bữa ăn theo hành trình", "Itinerary meals"),
     ],
@@ -365,12 +368,12 @@ export const catalog: TravelProduct[] = [
       "Hanoi → Ha Giang · Overnight cabin",
     ),
     summary: l(
-      "Lịch minh họa xe cabin cá nhân, đón tại điểm tập trung mẫu ở Hà Nội và Nội Bài.",
-      "Illustrative individual-cabin service with sample meeting points in Hanoi and Noi Bai.",
+      "Lịch xe cabin cá nhân, đón tại điểm tập trung ở Hà Nội và Nội Bài.",
+      "individual-cabin service with meeting points in Hanoi and Noi Bai.",
     ),
     location: "Hà Nội → Hà Giang",
     price: 350000,
-    duration: l("Khoảng 7 giờ · mẫu", "About 7 hours · sample"),
+    duration: l("Khoảng 7 giờ", "About 7 hours ·"),
     category: l("Cabin riêng", "Private cabin"),
     providerId: "sample-transport",
     image: asset("generated/cabin-preview.webp"),
@@ -397,8 +400,8 @@ export const catalog: TravelProduct[] = [
       },
     ],
     amenities: [
-      l("Ổ sạc · cấu hình mẫu", "Charging point · sample configuration"),
-      l("Chăn và nước · mẫu", "Blanket and water · sample"),
+      l("Ổ sạc · cấu hình", "Charging point · configuration"),
+      l("Chăn và nước", "Blanket and water ·"),
     ],
     inclusions: [
       l(
@@ -425,12 +428,12 @@ export const catalog: TravelProduct[] = [
       "Ha Giang → Hanoi · Daytime limousine",
     ),
     summary: l(
-      "Lịch mẫu xe ghế ngả ban ngày cho chiều về Hà Nội. Không kết nối nhà xe hay giữ ghế.",
-      "Sample daytime reclining-seat return journey to Hanoi. No operator connection or seat hold.",
+      "Chuyến xe ghế ngả ban ngày cho hành trình trở về Hà Nội.",
+      "daytime reclining-seat return journey to Hanoi. No operator connection or seat hold.",
     ),
     location: "Hà Giang → Hà Nội",
     price: 280000,
-    duration: l("Khoảng 7 giờ · mẫu", "About 7 hours · sample"),
+    duration: l("Khoảng 7 giờ", "About 7 hours ·"),
     category: l("Limousine", "Limousine"),
     providerId: "sample-transport",
     image: asset("generated/limousine-preview.webp"),
@@ -448,7 +451,7 @@ export const catalog: TravelProduct[] = [
       },
     ],
     amenities: [
-      l("Ghế ngả · mẫu", "Reclining seats · sample"),
+      l("Ghế ngả", "Reclining seats ·"),
       l("Điểm nghỉ dọc đường", "Rest stop along the route"),
     ],
   }),
@@ -457,8 +460,8 @@ export const catalog: TravelProduct[] = [
     service: "homestays",
     title: l("Nếp Núi House · Đồng Văn", "Nep Nui House · Dong Van"),
     summary: l(
-      "Nhà lưu trú hư cấu cho bản demo, với phòng đôi và phòng gia đình quanh khoảng sân nhỏ.",
-      "A fictional demo guesthouse with double and family rooms around a small courtyard.",
+      "Phòng đôi và phòng gia đình quanh khoảng sân nhỏ, một nơi dừng chân giữa miền núi.",
+      "Double and family rooms around a small courtyard in the highlands.",
     ),
     location: "Đồng Văn",
     price: 650000,
@@ -484,7 +487,7 @@ export const catalog: TravelProduct[] = [
     ],
     amenities: [
       l("Phòng tắm riêng", "Private bathroom"),
-      l("Wi-Fi · tiện nghi mẫu", "Wi-Fi · sample amenity"),
+      l("Wi-Fi · tiện nghi", "Wi-Fi · amenity"),
       l("Khoảng sân chung", "Shared courtyard"),
       l("Bữa sáng tùy chọn", "Optional breakfast"),
     ],
@@ -506,8 +509,8 @@ export const catalog: TravelProduct[] = [
     service: "homestays",
     title: l("Hiên Mây Lodge · Du Già", "Hien May Lodge · Du Gia"),
     summary: l(
-      "Lodge gỗ minh họa giữa thung lũng, khu sinh hoạt chung và chỗ nghỉ cho cặp đôi hoặc nhóm nhỏ.",
-      "An illustrative wooden valley lodge with shared living space for couples and small groups.",
+      "Lodge gỗ giữa thung lũng, khu sinh hoạt chung và chỗ nghỉ cho cặp đôi hoặc nhóm nhỏ.",
+      "An wooden valley lodge with shared living space for couples and small groups.",
     ),
     location: "Du Già",
     price: 850000,
@@ -535,7 +538,7 @@ export const catalog: TravelProduct[] = [
       l("Hiên ngắm thung lũng", "Valley-view porch"),
       l("Phòng tắm riêng", "Private bathroom"),
       l("Không gian đọc sách", "Reading corner"),
-      l("Bữa sáng mẫu trong gói", "Sample breakfast included"),
+      l("Bữa sáng trong gói", "breakfast included"),
     ],
   }),
   product({
@@ -544,7 +547,7 @@ export const catalog: TravelProduct[] = [
     title: l("Honda Wave · Xe số", "Honda Wave · Semi-automatic"),
     summary: l(
       "Lựa chọn xe số phổ biến cho người đủ điều kiện lái. Thông số và giá dùng để thử giao diện so sánh.",
-      "A semi-automatic option for eligible riders. Specifications and prices are sample comparison data.",
+      "A semi-automatic option for eligible riders. Specifications and prices are comparison data.",
     ),
     location: "Trung tâm Hà Giang",
     price: 180000,
@@ -555,14 +558,14 @@ export const catalog: TravelProduct[] = [
     unit: l("xe / ngày", "bike / day"),
     capacity: 2,
     amenities: [
-      l("Động cơ 110cc · cấu hình mẫu", "110cc engine · sample configuration"),
+      l("Động cơ 110cc · cấu hình", "110cc engine · configuration"),
       l("Mũ bảo hiểm và áo mưa", "Helmet and rain poncho"),
       l("Dây chằng hành lý", "Luggage straps"),
     ],
     inclusions: [
       l(
-        "Xe, mũ bảo hiểm và hướng dẫn nhận xe mẫu",
-        "Bike, helmet and sample handover briefing",
+        "Xe, mũ bảo hiểm và hướng dẫn nhận xe",
+        "Bike, helmet and handover briefing",
       ),
     ],
     exclusions: [
@@ -593,7 +596,7 @@ export const catalog: TravelProduct[] = [
     unit: l("xe / ngày", "bike / day"),
     capacity: 2,
     amenities: [
-      l("Động cơ 150cc · cấu hình mẫu", "150cc engine · sample configuration"),
+      l("Động cơ 150cc · cấu hình", "150cc engine · configuration"),
       l("Số tay và yên cao", "Manual gearbox and higher seat"),
       l("Mũ bảo hiểm và dụng cụ cơ bản", "Helmet and basic toolkit"),
     ],
@@ -603,8 +606,8 @@ export const catalog: TravelProduct[] = [
     service: "easy-riders",
     title: l("Một ngày cùng người bản địa", "A day with a local rider"),
     summary: l(
-      "Gói lái xe minh họa từ Hà Giang đến Quản Bạ và trở lại, dừng nghỉ theo nhịp của nhóm.",
-      "Sample driver package from Ha Giang to Quan Ba and back, with breaks paced to your group.",
+      "Gói lái xe từ Hà Giang đến Quản Bạ và trở lại, dừng nghỉ theo nhịp của nhóm.",
+      "driver package from Ha Giang to Quan Ba and back, with breaks paced to your group.",
     ),
     location: "Hà Giang · Quản Bạ",
     price: 900000,
@@ -618,8 +621,8 @@ export const catalog: TravelProduct[] = [
       {
         title: l("Buổi sáng · làm quen cung đường", "Morning · meet the road"),
         body: l(
-          "Nghe hướng dẫn, điều chỉnh mũ bảo hiểm và bắt đầu từ điểm tập trung mẫu.",
-          "Briefing, helmet adjustment and departure from the sample meeting point.",
+          "Nghe hướng dẫn, điều chỉnh mũ bảo hiểm và bắt đầu từ điểm tập trung.",
+          "Briefing, helmet adjustment and departure from the meeting point.",
         ),
       },
       {
@@ -645,8 +648,8 @@ export const catalog: TravelProduct[] = [
     service: "easy-riders",
     title: l("Lái xe đồng hành · 3 ngày", "Your loop rider · 3 days"),
     summary: l(
-      "Dịch vụ lái xe mẫu theo hành trình Đồng Văn, Mèo Vạc và Du Già. Lưu trú và bữa ăn chọn riêng.",
-      "Sample rider service through Dong Van, Meo Vac and Du Gia. Accommodation and meals selected separately.",
+      "Dịch vụ lái xe theo hành trình Đồng Văn, Mèo Vạc và Du Già. Lưu trú và bữa ăn chọn riêng.",
+      "rider service through Dong Van, Meo Vac and Du Gia. Accommodation and meals selected separately.",
     ),
     location: "Đồng Văn · Mèo Vạc · Du Già",
     price: 2400000,
@@ -677,12 +680,12 @@ export const catalog: TravelProduct[] = [
       "Noi Bai ↔ Ha Giang · Private car",
     ),
     summary: l(
-      "Chặng đưa đón mẫu cho nhóm nhỏ, chọn một chiều hoặc khứ hồi và điểm đón trả từ danh sách demo.",
-      "Sample private transfer for small groups, with one-way/return and demo pickup/drop-off choices.",
+      "Chặng đưa đón cho nhóm nhỏ, chọn một chiều hoặc khứ hồi và điểm đón trả từ danh sách.",
+      "private transfer for small groups, with one-way/return and pickup/drop-off choices.",
     ),
     location: "Nội Bài → Hà Giang",
     price: 2800000,
-    duration: l("Khoảng 6–7 giờ · mẫu", "About 6–7 hours · sample"),
+    duration: l("Khoảng 6–7 giờ", "About 6–7 hours ·"),
     category: l("Sân bay", "Airport"),
     providerId: "sample-transport",
     image: asset("generated/private-transfer-preview.webp"),
@@ -704,8 +707,8 @@ export const catalog: TravelProduct[] = [
     ],
     inclusions: [
       l(
-        "Xe riêng, lái xe và nhiên liệu trong chặng mẫu",
-        "Private vehicle, driver and fuel on the sample route",
+        "Xe riêng, lái xe và nhiên liệu trong chặng",
+        "Private vehicle, driver and fuel on the route",
       ),
     ],
     exclusions: [
@@ -723,12 +726,12 @@ export const catalog: TravelProduct[] = [
       "Ha Giang ↔ Dong Van · Private car",
     ),
     summary: l(
-      "Kết nối thành phố với cao nguyên bằng xe riêng mẫu, chỗ ngồi và hành lý cần xác nhận khi vận hành thật.",
-      "Illustrative private link between the city and plateau. Seating and luggage need confirmation for a real service.",
+      "Kết nối thành phố với cao nguyên bằng xe riêng, chỗ ngồi và hành lý cần xác nhận khi vận hành thật.",
+      "private link between the city and plateau. Seating and luggage need confirmation for a real service.",
     ),
     location: "Hà Giang → Đồng Văn",
     price: 1800000,
-    duration: l("Khoảng 4–5 giờ · mẫu", "About 4–5 hours · sample"),
+    duration: l("Khoảng 4–5 giờ", "About 4–5 hours ·"),
     category: l("Nội tỉnh", "Local transfer"),
     providerId: "sample-transport",
     image: asset("generated/private-transfer-preview.webp"),
@@ -751,8 +754,8 @@ export const catalog: TravelProduct[] = [
       "Meet Ha Giang · Bus + Loop + Stay",
     ),
     summary: l(
-      "Kế hoạch mẫu gồm xe đêm, tour 3 ngày và lưu trú. Bạn có thể điều chỉnh thành phần trong yêu cầu demo.",
-      "A sample plan combining overnight bus, a three-day tour and accommodation. Customize components in your demo request.",
+      "Kế hoạch gồm xe đêm, tour 3 ngày và lưu trú. Bạn có thể điều chỉnh thành phần trong yêu cầu.",
+      "A plan combining overnight bus, a three-day tour and accommodation. Customize components in your request.",
     ),
     location: "Hà Nội · Đồng Văn · Du Già",
     price: 3900000,
@@ -762,23 +765,23 @@ export const catalog: TravelProduct[] = [
     image: asset("generated/stay-preview.webp"),
     inclusions: [
       l(
-        "Xe một chiều, tour mẫu 3 ngày và 2 đêm lưu trú",
-        "One-way bus, sample 3-day tour and 2 accommodation nights",
+        "Xe một chiều, tour 3 ngày và 2 đêm lưu trú",
+        "One-way bus, 3-day tour and 2 accommodation nights",
       ),
     ],
     itinerary: [
       {
         title: l("Đêm đầu · lên đường", "First night · departure"),
         body: l(
-          "Xe mẫu từ Hà Nội đến Hà Giang; không phải lịch xe thật.",
-          "Sample bus from Hanoi to Ha Giang, not a real operator schedule.",
+          "Kết nối Hà Nội và Hà Giang.",
+          "bus from Hanoi to Ha Giang, not a real operator schedule.",
         ),
       },
       {
         title: l("3 ngày · trải nghiệm cao nguyên", "3 days · plateau journey"),
         body: l(
-          "Theo vòng Quản Bạ – Đồng Văn – Mèo Vạc – Du Già, nghỉ 2 đêm theo mẫu.",
-          "Follow Quan Ba–Dong Van–Meo Vac–Du Gia, with two sample overnight stays.",
+          "Theo vòng Quản Bạ – Đồng Văn – Mèo Vạc – Du Già, nghỉ 2 đêm theo.",
+          "Follow Quan Ba–Dong Van–Meo Vac–Du Gia, with two overnight stays.",
         ),
       },
     ],
@@ -791,8 +794,8 @@ export const catalog: TravelProduct[] = [
       "The slow weekend · Bus + Lodge",
     ),
     summary: l(
-      "Hai đêm lưu trú và xe khứ hồi trong cấu hình combo minh họa. Thêm trải nghiệm theo nhu cầu demo.",
-      "Two accommodation nights and a return bus in an illustrative combo. Add experiences to your demo plan.",
+      "Hai đêm nghỉ lại cùng hành trình xe khứ hồi. Thêm trải nghiệm theo nhu cầu của bạn.",
+      "Two accommodation nights and a return bus in an combo. Add experiences to your plan.",
     ),
     location: "Hà Nội · Du Già",
     price: 1850000,
@@ -802,12 +805,96 @@ export const catalog: TravelProduct[] = [
     image: asset("generated/room-preview.webp"),
     inclusions: [
       l(
-        "2 đêm lưu trú và xe khứ hồi theo cấu hình mẫu",
-        "2 stay nights and return bus in the sample configuration",
+        "2 đêm lưu trú và xe khứ hồi theo cấu hình",
+        "2 stay nights and return bus in the configuration",
       ),
     ],
   }),
 ];
+
+/** Owner-requested fictional inventory for layout/filter/pagination review. */
+const previewVariants: Record<Exclude<ServiceKey, "tours">, [string, string, string, number][]> = {
+  "bus-tickets": [
+    ["Cabin đêm · Khởi hành muộn", "Late-night cabin", "Hà Nội · Hà Giang", 320000],
+    ["Cabin thư thái · Đi cùng nhau", "Relaxed cabin · Travel together", "Hà Nội · Hà Giang", 560000],
+    ["Limousine · Buổi sáng thong thả", "Limousine · A slower morning", "Hà Giang · Hà Nội", 290000],
+    ["Cabin riêng · Nghỉ một giấc dài", "Private cabin · Rest on the road", "Hà Nội · Hà Giang", 390000],
+    ["Limousine · Chuyến về chiều", "Limousine · Afternoon return", "Hà Giang · Hà Nội", 280000],
+    ["Cabin cuối tuần · Lên miền đá", "Weekend cabin · To the highlands", "Hà Nội · Hà Giang", 350000],
+  ],
+  homestays: [
+    ["Hiên Đá · Nhà bên sườn núi", "Stone Terrace · Mountainside house", "Đồng Văn", 480000],
+    ["Nếp Sương · Khoảng sân nhỏ", "Morning Mist · Courtyard stay", "Du Già", 420000],
+    ["Mây Qua Nhà · Phòng gia đình", "Cloud House · Family stay", "Đồng Văn", 780000],
+    ["Bếp Ấm · Một đêm giữa bản", "Warm Hearth · A village night", "Du Già", 550000],
+    ["Gió Núi · Hiên nhìn thung lũng", "Mountain Breeze · Valley terrace", "Đồng Văn", 620000],
+    ["Sân Hoa · Cuối tuần ở lại", "Flower Courtyard · Weekend stay", "Du Già", 690000],
+  ],
+  "motorbike-rentals": [
+    ["Xe số 110 · Nhịp đường nhẹ nhàng", "110 semi-auto · A relaxed pace", "Hà Giang", 160000],
+    ["Xe côn 150 · Cung đường mới", "150 manual · A new road", "Hà Giang", 390000],
+    ["Xe số · Nhịp đi riêng", "Semi-auto · A personal pace", "Hà Giang", 190000],
+    ["Xe địa hình · Khám phá cao nguyên", "Trail bike · Highland explorer", "Hà Giang", 460000],
+    ["Xe số · Gói cuối tuần", "Semi-auto · Weekend rental", "Hà Giang", 175000],
+    ["Xe côn · Gói nhiều ngày", "Manual · Multi-day rental", "Hà Giang", 350000],
+  ],
+  "easy-riders": [
+    ["Easy Rider · Một ngày Quản Bạ", "Easy Rider · A day in Quan Ba", "Hà Giang · Quản Bạ", 850000],
+    ["Easy Rider · Chậm lại ở Đồng Văn", "Easy Rider · Slow down in Dong Van", "Đồng Văn", 2200000],
+    ["Easy Rider · Cung đường đôi bạn", "Easy Rider · Travel with a friend", "Hà Giang · Đồng Văn", 1250000],
+    ["Easy Rider · Qua những bản làng", "Easy Rider · Village roads", "Du Già", 1100000],
+    ["Easy Rider · Cuối tuần miền đá", "Easy Rider · Highland weekend", "Hà Giang · Du Già", 1850000],
+    ["Easy Rider · Nhóm bạn lên đường", "Easy Rider · Friends on the road", "Hà Giang · Đồng Văn", 2600000],
+  ],
+  transfers: [
+    ["Xe riêng · Đón sân bay buổi sáng", "Private car · Morning airport pickup", "Nội Bài · Hà Giang", 2300000],
+    ["Xe riêng · Đồng Văn thong thả", "Private car · A slower Dong Van", "Hà Giang · Đồng Văn", 1450000],
+    ["Xe gia đình · Cùng lên cao nguyên", "Family transfer · To the highlands", "Nội Bài · Hà Giang", 2800000],
+    ["Xe riêng · Chiều về thành phố", "Private car · Return to the city", "Hà Giang · Hà Nội", 2400000],
+    ["Xe nhóm nhỏ · Kết nối hành trình", "Small-group car · Journey connection", "Hà Giang · Du Già", 1750000],
+    ["Xe riêng · Ngày đi theo ý bạn", "Private car · A day at your pace", "Hà Giang · Đồng Văn", 1950000],
+  ],
+  combos: [
+    ["Cuối tuần miền xanh · Xe + Phòng", "Green weekend · Bus + Room", "Hà Nội · Du Già", 2150000],
+    ["Cùng nhau lên núi · Gói gia đình", "Together in the mountains · Family package", "Hà Nội · Đồng Văn", 4650000],
+    ["Một khoảng nghỉ · Cabin + Hiên nhà", "A quiet pause · Cabin + Stay", "Hà Nội · Du Già", 2450000],
+    ["Chạm mây · Xe + Trải nghiệm", "Touch the clouds · Ride + Experience", "Hà Nội · Đồng Văn", 3500000],
+    ["Bạn bè lên đường · Gói nhóm nhỏ", "Friends on the road · Small group", "Hà Nội · Du Già", 4250000],
+    ["Ở lại thêm chút · Gói ba đêm", "Stay a little longer · Three nights", "Hà Nội · Đồng Văn", 3850000],
+  ],
+};
+const seededCatalog = Object.entries(previewVariants).flatMap(([key, variants]) => {
+  const service = key as Exclude<ServiceKey, "tours">;
+  const templates = coreCatalog.filter((item) => item.service === service);
+  return variants.map(([vi, en, location, price], index): TravelProduct => {
+    const preferred = service === "bus-tickets"
+      ? templates.find((item) => item.slug.includes(vi.includes("Limousine") ? "limousine" : "cabin"))
+      : service === "motorbike-rentals"
+        ? templates.find((item) => item.slug.includes(vi.includes("Xe số") ? "wave" : "xr"))
+        : service === "transfers"
+          ? templates.find((item) => item.slug.includes(location.includes("Nội Bài") || location.includes("Hà Nội") ? "noi-bai" : "dong-van"))
+          : service === "combos"
+            ? templates.find((item) => item.slug.includes(vi.includes("Trải nghiệm") || vi.includes("Nhóm") ? "cham" : "thu-tha"))
+            : undefined;
+    const template = preferred ?? templates[index % templates.length];
+    const slug = service + "-hanh-trinh-" + (index + 1);
+    const ratio = price / template.price;
+    return {
+      ...template, id: slug, slug, title: l(vi, en), location, price,
+      options: template.options.map((option) => ({ ...option, price: Math.round(option.price * ratio / 10000) * 10000 })),
+      schedules: template.schedules.map((schedule) => ({
+        ...schedule, id: slug + "-" + schedule.id,
+        from: location.split(" · ")[0] || schedule.from,
+        to: location.split(" · ")[1] || schedule.to,
+      })),
+      highlights: [l("Một lựa chọn cho nhịp đi của bạn", "An option for your own pace"), l("Xem chi tiết và những dịch vụ bao gồm", "Explore the details and inclusions")],
+    };
+  });
+});
+export const catalog: TravelProduct[] = [...coreCatalog, ...seededCatalog];
+
+export const publicCatalog = catalog.filter((product) => product.service !== "tours");
+
 export function getProduct(service: string, slug: string) {
   return catalog.find((p) => p.service === service && p.slug === slug);
 }

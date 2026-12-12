@@ -1,4 +1,6 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "@/components/SiteImage";
@@ -15,7 +17,7 @@ import {
   Plus,
   Search,
 } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, TravelProduct } from "@/lib/travel/types";
 import { ServiceMistScene } from "./ServiceMistScene";
@@ -68,7 +70,6 @@ function CabinScene({ locale }: { locale: Locale }) {
       <div className={styles.art}>
         <ServiceMistScene service="bus-tickets" />
       </div>
-      <div className={styles.shade} aria-hidden="true" />
       <div className={styles.sceneFade} aria-hidden="true" />
       <div className={styles.sceneContent}>
         <nav className="page-in page-in-1" aria-label={vi ? "Đường dẫn" : "Breadcrumb"}>
@@ -299,7 +300,7 @@ export function CabinPage({ locale }: { locale: Locale }) {
             </div>
             <button className={styles.submit} type="submit">
               <Search size={18} />
-              {t("Tìm vé mẫu", "Find sample tickets")}
+              {t("Tìm vé", "Find tickets")}
             </button>
           </div>
           {error && (
@@ -308,12 +309,7 @@ export function CabinPage({ locale }: { locale: Locale }) {
             </p>
           )}
         </form>
-        <p className={styles.notice}>
-          {t(
-            "Kế hoạch minh họa · Không tra lịch/chỗ trống thật, không giữ ghế. Giá dưới đây là vé một chiều mẫu; chiều về cần chọn và xác nhận riêng. Không đại diện lịch vận hành của Thuận Thực.",
-            "Illustrative plan · No live schedules, availability or seat holds. Prices below are sample one-way fares; a return journey needs a separate choice and approval. These are not Thuận Thực operating schedules.",
-          )}
-        </p>
+
         <div className={`${styles.resultHeading} page-in page-in-6`}>
           <div>
             <h2 aria-live="polite">
@@ -325,10 +321,10 @@ export function CabinPage({ locale }: { locale: Locale }) {
                   )}
             </h2>
             <p>
-              {result.length} {t("lựa chọn mẫu", "sample options")}
+              {result.length} {t("lựa chọn", "options")}
               {searched
                 ? ` · ${applied.guests} ${t("khách", "travellers")}`
-                : ` · ${t("Lịch và giá chỉ để trải nghiệm giao diện", "Illustrative schedules and fares")}`}
+                : ` · ${t("Lịch và giá chỉ để trải nghiệm giao diện", "schedules and fares")}`}
             </p>
           </div>
           <div
@@ -352,7 +348,7 @@ export function CabinPage({ locale }: { locale: Locale }) {
             </button>
           </div>
         </div>
-        <div className={styles.cards}>
+        <CardCollection className={styles.cards} locale={locale}>
           {result.map((product) => (
             <CabinCard
               key={product.id}
@@ -361,14 +357,14 @@ export function CabinPage({ locale }: { locale: Locale }) {
               plan={applied}
             />
           ))}
-        </div>
+        </CardCollection>
         {!result.length && (
           <div className={styles.empty}>
             <Search size={30} />
             <h3>
               {t(
-                "Chưa có lịch mẫu khớp lựa chọn",
-                "No sample schedule matches",
+                "Chưa có lịch khớp lựa chọn",
+                "No schedule matches",
               )}
             </h3>
             <p>
@@ -378,7 +374,7 @@ export function CabinPage({ locale }: { locale: Locale }) {
               )}
             </p>
             <button type="button" onClick={reset}>
-              {t("Xem tất cả chuyến mẫu", "Show all sample journeys")}
+              {t("Xem tất cả chuyến", "Show all journeys")}
             </button>
           </div>
         )}
@@ -389,13 +385,13 @@ export function CabinPage({ locale }: { locale: Locale }) {
           <div className={styles.sectionTitle}>
             <Bus size={24} />
             <h2 id="cabin-comparison">
-              {t("So sánh lịch xe minh họa", "Compare illustrative schedules")}
+              {t("So sánh lịch xe", "Compare schedules")}
             </h2>
           </div>
           <p>
             {t(
-              "Tham khảo cấu hình mẫu trước khi xem chi tiết. Nhà cung cấp, giờ chạy và giá thật cần được xác minh riêng.",
-              "Explore the sample configuration before opening a detail page. Real operators, schedules and fares still need verification.",
+              "So sánh điểm đón, giờ khởi hành và hạng xe cho chuyến đi của bạn.",
+              "Compare pickup points, departure times and cabin classes for your journey.",
             )}
           </p>
           <div className={styles.tableScroll}>
@@ -403,10 +399,10 @@ export function CabinPage({ locale }: { locale: Locale }) {
               <thead>
                 <tr>
                   <th>{t("Lựa chọn", "Option")}</th>
-                  <th>{t("Chặng mẫu", "Sample route")}</th>
+                  <th>{t("Chặng", "route")}</th>
                   <th>{t("Giờ đi", "Departure")}</th>
                   <th>{t("Giờ đến", "Arrival")}</th>
-                  <th>{t("Giá mẫu / chiều", "Sample / way")}</th>
+                  <th>{t("Giá tham khảo / chiều", "/ way")}</th>
                 </tr>
               </thead>
               <tbody>
@@ -479,17 +475,13 @@ function CabinCard({
           src={product.gallery[photo]}
           alt={
             vi
-              ? "Ảnh minh họa phương tiện, không phải xe khai thác thực tế"
-              : "Illustrative transport image, not an actual operating vehicle"
+              ? "Không gian xe cabin"
+              : "transport image, not an actual operating vehicle"
           }
           fill
           sizes="(max-width: 650px) 90vw, (max-width: 1100px) 45vw, 390px"
         />
-        <span>
-          {vi
-            ? "ẢNH MINH HỌA AI · DỮ LIỆU MẪU"
-            : "AI ILLUSTRATION · SAMPLE DATA"}
-        </span>
+
         <div className={styles.gallery}>
           <button
             type="button"
@@ -517,11 +509,12 @@ function CabinCard({
       <div className={styles.cardBody}>
         <p className={styles.category}>
           {text(product.category, locale)}
-          <span>{vi ? "Đối tác mẫu" : "Sample partner"}</span>
+          <span>{vi ? "Đối tác" : "partner"}</span>
         </p>
         <h3>
           <Link href={url}>{text(product.title, locale)}</Link>
         </h3>
+        <RatingSummary locale={locale} service={product.service} />
         <div className={styles.schedule}>
           <div>
             <strong>{schedule.departure}</strong>
@@ -539,9 +532,9 @@ function CabinCard({
         </div>
         {schedules.length > 1 && (
           <label className={styles.departureChoice}>
-            {vi ? "Điểm đón / chuyến mẫu" : "Pickup / sample departure"}
+            {vi ? "Điểm đón / chuyến" : "Pickup / departure"}
             <select
-              aria-label={vi ? "Chọn chuyến mẫu" : "Choose sample departure"}
+              aria-label={vi ? "Chọn chuyến" : "Choose departure"}
               value={schedule.id}
               onChange={(event) => setSelected(event.target.value)}
             >
@@ -574,18 +567,18 @@ function CabinCard({
         </details>
         <div className={styles.price}>
           <small>
-            {vi ? "GIÁ MẪU / KHÁCH / CHIỀU" : "SAMPLE / GUEST / WAY"}
+            {vi ? "Giá tham khảo / KHÁCH / CHIỀU" : "/ GUEST / WAY"}
           </small>
           <strong>{money(product.price, locale)}</strong>
           <span>
             {plan.guests}{" "}
             {vi
-              ? "khách · cộng một chiều mẫu"
-              : "guests · sample one-way total"}
+              ? "khách · cộng một chiều"
+              : "guests · one-way total"}
             : {money(product.price * plan.guests, locale)}
           </span>
           <Link href={url}>
-            {vi ? "Xem & chọn vé mẫu" : "Explore sample ticket"}
+            {vi ? "Xem & chọn vé" : "Explore ticket"}
             <ArrowRight size={17} />
           </Link>
         </div>

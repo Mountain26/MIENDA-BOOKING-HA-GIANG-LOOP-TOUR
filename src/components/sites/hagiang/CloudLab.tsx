@@ -71,7 +71,7 @@ export function CloudLab() {
         </section>}
       </div>
       <footer className={styles.header}>
-        <p>Ảnh “Ha Giang panorama bis” — Velvet, <a href="https://commons.wikimedia.org/wiki/File:Ha_Giang_panorama_bis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cắt khung và phủ màu bằng CSS.</p>
+
         <p>So sánh dùng cùng ảnh Hà Giang để nhìn rõ tác động của mây. Các mốc 0–5s dừng cả màn mở và mây trôi; Phát lại bắt đầu từ đầu.</p>
       </footer>
     </main>

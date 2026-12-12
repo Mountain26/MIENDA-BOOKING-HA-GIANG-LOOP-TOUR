@@ -1,4 +1,6 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "@/components/SiteImage";
@@ -15,7 +17,7 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, ProductOption, TravelProduct } from "@/lib/travel/types";
 import { ServiceMistScene } from "./ServiceMistScene";
@@ -96,7 +98,7 @@ export function StayPage({ locale }: { locale: Locale }) {
         .filter(
           (product) =>
             (!areas.length || areas.includes(product.location)) &&
-            (!types.length || types.includes(product.id)) &&
+            (!types.length || types.includes(product.category.vi)) &&
             (!amenities.length ||
               amenities.every((amenity) =>
                 product.amenities.some((item) => item.en === amenity),
@@ -275,7 +277,7 @@ export function StayPage({ locale }: { locale: Locale }) {
                 {t("NGÂN SÁCH / ĐÊM", "BUDGET / NIGHT")}
               </legend>
               <label>
-                {t("Khoảng giá mẫu", "Sample price range")}
+                {t("Khoảng giá tham khảo", "price range")}
                 <select
                   aria-label={t("Ngân sách mỗi đêm", "Nightly budget")}
                   value={plan.budget}
@@ -298,13 +300,13 @@ export function StayPage({ locale }: { locale: Locale }) {
           <div className={styles.searchBottom}>
             <p>
               {t(
-                "Chọn ngày để tính số đêm và tổng giá minh họa. Chưa kiểm tra phòng trống thật.",
-                "Choose dates for a stay length and illustrative total. Live availability is not checked.",
+                "Chọn ngày đến và ngày về để lên kế hoạch nghỉ lại.",
+                "Choose your arrival and departure dates to plan your stay.",
               )}
             </p>
             <button className={styles.submit} type="submit">
               <Search size={17} />
-              {t("Tìm homestay mẫu", "Find sample stays")}
+              {t("Tìm homestay", "Find stays")}
             </button>
           </div>
           {error && (
@@ -318,8 +320,8 @@ export function StayPage({ locale }: { locale: Locale }) {
             <h2 aria-live="polite">
               {total}{" "}
               {view === "properties"
-                ? t("nơi ở mẫu phù hợp", "matching sample stays")
-                : t("loại phòng mẫu phù hợp", "matching sample room types")}
+                ? t("nơi ở phù hợp", "matching stays")
+                : t("loại phòng phù hợp", "matching room types")}
             </h2>
             <p>
               {applied.start
@@ -343,8 +345,8 @@ export function StayPage({ locale }: { locale: Locale }) {
           <section
             className={styles.areaMap}
             aria-label={t(
-              "Sơ đồ khu vực minh họa",
-              "Illustrative area overview",
+              "Sơ đồ khu vực",
+              "area overview",
             )}
           >
             <div>
@@ -363,8 +365,8 @@ export function StayPage({ locale }: { locale: Locale }) {
             </div>
             <p>
               {t(
-                "Sơ đồ chọn khu vực minh họa, không phải tọa độ hay vị trí homestay thực tế.",
-                "A sample area selector, not a map of actual property locations.",
+                "Chọn khu vực bạn muốn khám phá.",
+                "Choose the area you would like to explore.",
               )}
             </p>
           </section>
@@ -398,12 +400,12 @@ export function StayPage({ locale }: { locale: Locale }) {
             </h3>
             <fieldset>
               <legend>{t("LOẠI HÌNH", "STAY TYPE")}</legend>
-              {inventory.map((product) => (
+              {inventory.filter((product, index, items) => items.findIndex((item) => item.category.vi === product.category.vi) === index).map((product) => (
                 <label key={product.id}>
                   <input
                     type="checkbox"
-                    checked={types.includes(product.id)}
-                    onChange={() => toggle(product.id, types, setTypes)}
+                    checked={types.includes(product.category.vi)}
+                    onChange={() => toggle(product.category.vi, types, setTypes)}
                   />
                   {text(product.category, locale)}
                 </label>
@@ -411,7 +413,7 @@ export function StayPage({ locale }: { locale: Locale }) {
             </fieldset>
             <fieldset>
               <legend>
-                {t("SỨC CHỨA MẪU / PHÒNG", "SAMPLE ROOM CAPACITY")}
+                {t("SỨC CHỨA / PHÒNG", "ROOM CAPACITY")}
               </legend>
               <select
                 aria-label={t("Sức chứa phòng", "Room capacity")}
@@ -444,7 +446,7 @@ export function StayPage({ locale }: { locale: Locale }) {
               ))}
             </fieldset>
             <fieldset>
-              <legend>{t("TIỆN ÍCH MINH HỌA", "SAMPLE AMENITIES")}</legend>
+              <legend>{t("TIỆN ÍCH", "AMENITIES")}</legend>
               {[
                 ...new Map(
                   inventory
@@ -514,7 +516,7 @@ export function StayPage({ locale }: { locale: Locale }) {
               </div>
             </div>
             {total ? (
-              <div className={styles.cards}>
+              <CardCollection className={styles.cards} locale={locale}>
                 {view === "properties"
                   ? properties.map((product) => (
                       <StayCard
@@ -540,14 +542,14 @@ export function StayPage({ locale }: { locale: Locale }) {
                         nights={nights}
                       />
                     ))}
-              </div>
+              </CardCollection>
             ) : (
               <div className={styles.empty}>
                 <Search size={28} />
                 <h3>
                   {t(
-                    "Chưa có lựa chọn mẫu phù hợp",
-                    "No matching sample stays",
+                    "Chưa có lựa chọn phù hợp",
+                    "No matching stays",
                   )}
                 </h3>
                 <p>
@@ -561,16 +563,11 @@ export function StayPage({ locale }: { locale: Locale }) {
                 </button>
               </div>
             )}
-            <p className={styles.notice}>
-              {t(
-                "Danh mục giả lập · Ảnh minh họa tạm · Tên nhà, tiện nghi và mức giá dùng để xem giao diện. Chưa có phòng, vị trí hay dịch vụ nào được xác nhận.",
-                "Synthetic catalog · Temporary illustrative images · Names, amenities and prices demonstrate the interface. No actual room, location or service is confirmed.",
-              )}
-            </p>
+
           </section>
         </div>
         <section className={styles.comparison}>
-          <h2>{t("So sánh nhanh nơi ở mẫu", "Compare sample stays")}</h2>
+          <h2>{t("So sánh nhanh nơi ở", "Compare stays")}</h2>
           <div>
             <table>
               <thead>
@@ -578,8 +575,8 @@ export function StayPage({ locale }: { locale: Locale }) {
                   <th>{t("Nơi ở", "Stay")}</th>
                   <th>{t("Khu vực", "Area")}</th>
                   <th>{t("Loại phòng", "Room types")}</th>
-                  <th>{t("Giá mẫu / đêm", "Sample / night")}</th>
-                  <th>{t("Sức chứa mẫu", "Sample capacity")}</th>
+                  <th>{t("Giá tham khảo / đêm", "/ night")}</th>
+                  <th>{t("Sức chứa", "capacity")}</th>
                 </tr>
               </thead>
               <tbody>
@@ -649,21 +646,13 @@ function StayCard({
           src={product.gallery[image]}
           alt={
             vi
-              ? "Ảnh minh họa nơi ở Hà Giang, không phải cơ sở lưu trú thực tế"
-              : "Illustrative Ha Giang stay, not an actual property"
+              ? "Không gian nghỉ lại giữa núi rừng Hà Giang"
+              : "A peaceful highland stay"
           }
           fill
           sizes="(max-width: 600px) 90vw, (max-width: 1000px) 300px, 330px"
         />
-        <span>
-          {product.gallery[image].includes("/generated/")
-            ? vi
-              ? "ẢNH MINH HỌA AI · SẼ THAY ẢNH THẬT"
-              : "AI ILLUSTRATION · PLACEHOLDER"
-            : vi
-              ? "ẢNH MINH HỌA TẠM"
-              : "PLACEHOLDER IMAGE"}
-        </span>
+
         <div className={styles.gallery}>
           <button
             type="button"
@@ -698,11 +687,12 @@ function StayCard({
             {option ? text(option.title, locale) : text(product.title, locale)}
           </Link>
         </h3>
+        <RatingSummary locale={locale} service={product.service} />
         {option && <p>{text(product.title, locale)}</p>}
         <p className={styles.capacity}>
           {option
-            ? `${option.capacity} ${vi ? "khách / phòng mẫu" : "guests / sample room"}`
-            : `${product.options.length} ${vi ? "loại phòng mẫu" : "sample room types"} · ${vi ? "Tối đa" : "Up to"} ${product.capacity} ${vi ? "khách" : "guests"}`}
+            ? `${option.capacity} ${vi ? "khách / phòng" : "guests / room"}`
+            : `${product.options.length} ${vi ? "loại phòng" : "room types"} · ${vi ? "Tối đa" : "Up to"} ${product.capacity} ${vi ? "khách" : "guests"}`}
         </p>
         <div className={styles.amenities}>
           {product.amenities.slice(0, 4).map((amenity) => (
@@ -717,10 +707,10 @@ function StayCard({
           <div>
             <small>
               {plan.start
-                ? `${nights} ${vi ? "đêm · tổng mẫu từ" : "nights · sample total from"}`
+                ? `${nights} ${vi ? "đêm · tổng từ" : "nights · total from"}`
                 : vi
-                  ? "GIÁ MẪU / ĐÊM TỪ"
-                  : "SAMPLE / NIGHT FROM"}
+                  ? "Giá tham khảo / ĐÊM TỪ"
+                  : "/ NIGHT FROM"}
             </small>
             <strong>{money(price * nights, locale)}</strong>
           </div>

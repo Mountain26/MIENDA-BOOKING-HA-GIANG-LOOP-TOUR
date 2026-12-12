@@ -66,12 +66,13 @@
 }
 .experience-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
 }
-.experience-grid > button {
+.experience-grid > [data-card-item] > button {
+  width: 100%;
   position: relative;
   padding: 24px 21px;
   background: none;
@@ -80,13 +81,13 @@
   transition: background 0.2s;
   min-width: 0;
 }
-.experience-grid > button:last-child {
+.experience-grid > [data-card-item]:last-child > button {
   border: 0;
 }
-.experience-grid > button:hover {
+.experience-grid > [data-card-item] > button:hover {
   background: #eaedde;
 }
-.experience-grid > button:focus-visible {
+.experience-grid > [data-card-item] > button:focus-visible {
   outline-offset: -5px;
 }
 .experience-number {
@@ -97,7 +98,7 @@
   letter-spacing: 1px;
   color: #57694f;
 }
-.experience-grid > button > svg {
+.experience-grid > [data-card-item] > button > svg {
   margin: 10px 0 21px;
   color: #42674b;
 }
@@ -108,7 +109,7 @@
   letter-spacing: -0.3px;
   margin-bottom: 8px;
 }
-.experience-grid > button > span:last-child {
+.experience-grid > [data-card-item] > button > span:last-child {
   display: flex;
   gap: 5px;
   align-items: center;
@@ -501,13 +502,13 @@
   margin-top: 8px;
 }
 @media (max-width: 1100px) {
-  .experience-grid > button {
+  .experience-grid > [data-card-item] > button {
     padding-inline: 15px;
   }
   .experience-grid strong {
     font-size: 12px;
   }
-  .experience-grid > button > span:last-child {
+  .experience-grid > [data-card-item] > button > span:last-child {
     font-size: 7px;
   }
   .footer-grid {
@@ -540,23 +541,23 @@
   .experience-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-  .experience-grid > button {
+  .experience-grid > [data-card-item] > button {
     padding: 23px;
     border-bottom: 1px solid var(--line);
   }
-  .experience-grid > button:nth-child(3n) {
+  .experience-grid > [data-card-item]:nth-child(3n) > button {
     border-right: 0;
   }
-  .experience-grid > button:nth-child(n + 4) {
+  .experience-grid > [data-card-item]:nth-child(n + 4) > button {
     border-bottom: 0;
   }
   .experience-grid strong {
     font-size: 15px;
   }
-  .experience-grid > button > span:last-child {
+  .experience-grid > [data-card-item] > button > span:last-child {
     font-size: 9px;
   }
-  .experience-grid > button > svg {
+  .experience-grid > [data-card-item] > button > svg {
     margin-top: 3px;
   }
   .manifesto p {
@@ -621,28 +622,28 @@
   .experience-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .experience-grid > button {
+  .experience-grid > [data-card-item] > button {
     padding: 21px;
   }
-  .experience-grid > button:nth-child(3n) {
+  .experience-grid > [data-card-item]:nth-child(3n) > button {
     border-right: 1px solid var(--line);
   }
-  .experience-grid > button:nth-child(2n) {
+  .experience-grid > [data-card-item]:nth-child(2n) > button {
     border-right: 0;
   }
-  .experience-grid > button:nth-child(n + 4) {
+  .experience-grid > [data-card-item]:nth-child(n + 4) > button {
     border-bottom: 1px solid var(--line);
   }
-  .experience-grid > button:nth-child(n + 5) {
+  .experience-grid > [data-card-item]:nth-child(n + 5) > button {
     border-bottom: 0;
   }
   .experience-grid strong {
     font-size: 14px;
   }
-  .experience-grid > button > span:last-child {
+  .experience-grid > [data-card-item] > button > span:last-child {
     font-size: 10px;
   }
-  .experience-grid > button > svg {
+  .experience-grid > [data-card-item] > button > svg {
     width: 27px;
     height: 27px;
     margin-bottom: 16px;

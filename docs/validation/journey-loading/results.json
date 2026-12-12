@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12",
+  "root": "http://127.0.0.1:3198/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR",
+  "minimumWaitMs": 2000,
+  "states": [
+    {
+      "width": 390,
+      "locale": "vi",
+      "observedMs": 2055,
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "observedMs": 2477,
+      "geometry": {
+        "width": 390,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 768,
+      "locale": "vi",
+      "observedMs": 2461,
+      "geometry": {
+        "width": 768,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 768,
+      "locale": "en",
+      "observedMs": 2486,
+      "geometry": {
+        "width": 768,
+        "height": 844,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 1440,
+      "locale": "vi",
+      "observedMs": 2069,
+      "geometry": {
+        "width": 1440,
+        "height": 1000,
+        "overflow": false
+      },
+      "animations": 3
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "observedMs": 2524,
+      "geometry": {
+        "width": 1440,
+        "height": 1000,
+        "overflow": false
+      },
+      "animations": 3
+    }
+  ],
+  "transitionMs": 2363,
+  "reducedAnimations": 0,
+  "mobileOneCard": true,
+  "seededCombos": 8,
+  "errors": []
+}

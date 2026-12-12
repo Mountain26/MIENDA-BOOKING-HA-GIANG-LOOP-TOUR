@@ -1,4 +1,4 @@
-export function HomeLodgeRig() {
+export function HomeLodgeRig({ arrivalLighting = false, animatedEntry = arrivalLighting }: { arrivalLighting?: boolean; animatedEntry?: boolean }) {
   return (
     <g>
       <ellipse cx="112" cy="171" rx="94" ry="7" fill="#244f37" opacity=".25" />
@@ -14,15 +14,18 @@ export function HomeLodgeRig() {
       <g stroke="#765133" strokeWidth="1">
         <path d="M55 68h108M55 78h108M55 88h108M55 98h108M55 108h108M55 118h108M42 138h128M42 148h128" />
       </g>
-      <path d="M63 68h24v32H63Zm72 0h22v32h-22Z" fill="#f2ce7d" />
+      <path data-lodge-light={arrivalLighting ? "windows" : undefined} d="M63 68h24v32H63Zm72 0h22v32h-22Z" fill="#f2ce7d" />
       <path
         d="M75 68v32m-12-16h24m59-16v32m-11-16h22"
         stroke="#775035"
         strokeWidth="3"
       />
       <path d="M100 77h22v53h-22Z" fill="#483f2d" />
-      <path d="M104 81h13v20h-13Z" fill="#d2a968" />
+      <g data-lodge-door={animatedEntry ? "entry" : undefined}>
+      {animatedEntry && <path d="M100 77h22v53h-22Z" fill="#94613e" />}
+      <path data-lodge-light={arrivalLighting ? "door" : undefined} d="M104 81h13v20h-13Z" fill="#d2a968" />
       <circle cx="117" cy="109" r="1.5" fill="#f3d991" />
+      </g>
       <path d="M31 112h157v5H31Zm3 18h151v5H34Z" fill="#62452d" />
       <path
         d="M39 112v24m18-24v24m18-24v24m18-24v24m40-24v24m18-24v24m18-24v24m16-24v24"
@@ -40,8 +43,8 @@ export function HomeLodgeRig() {
         strokeWidth="3"
       />
       <path d="M82 107v-6m55 6v-6" stroke="#543f2e" />
-      <rect x="77" y="106" width="10" height="13" rx="3" fill="#efbb67" />
-      <rect x="132" y="106" width="10" height="13" rx="3" fill="#efbb67" />
+      <rect data-lodge-light={arrivalLighting ? "lantern" : undefined} x="77" y="106" width="10" height="13" rx="3" fill="#efbb67" />
+      <rect data-lodge-light={arrivalLighting ? "lantern" : undefined} x="132" y="106" width="10" height="13" rx="3" fill="#efbb67" />
       <path d="M91 48h55v13H91Z" fill="#593c2b" />
       <text
         x="118"

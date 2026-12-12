@@ -1,4 +1,6 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 import { useMemo, useState } from "react";
 import Image from "@/components/SiteImage";
 import Link from "next/link";
@@ -10,7 +12,7 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
-import { catalog, services } from "@/lib/travel/catalog";
+import { publicCatalog as catalog, services } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, ServiceKey, TravelProduct } from "@/lib/travel/types";
 import { Reveal } from "@/components/sites/hagiang/primitives";
@@ -180,8 +182,8 @@ function GenericCatalogPage({
             </span>
             <small>
               {locale === "vi"
-                ? "Không truy vấn chỗ trống thực tế"
-                : "No live availability query"}
+                ? "Chọn nhịp đi phù hợp với bạn"
+                : "Plan at your own pace"}
             </small>
           </div>
           <ServiceDiscovery
@@ -329,11 +331,7 @@ function GenericCatalogPage({
               {error}
             </p>
           )}
-          <p className={styles.note}>
-            {locale === "vi"
-              ? "Giá, lịch và thông số mẫu. Lựa chọn ngày chỉ dùng để thử kế hoạch, không giữ chỗ hay xác nhận khả dụng."
-              : "Sample prices, schedules and specifications. Dates help you try a plan; they do not hold inventory or confirm availability."}
-          </p>
+
         </form>
         <section className={styles.results} aria-labelledby="catalog-title">
           <div className={`${styles.heading} page-in page-in-6`}>
@@ -392,7 +390,7 @@ function GenericCatalogPage({
           <div className={styles.resultCount} role="status">
             <span>
               {result.length}{" "}
-              {locale === "vi" ? "lựa chọn mẫu" : "sample options"}
+              {locale === "vi" ? "lựa chọn" : "options"}
               {applied.date
                 ? ` · ${applied.date}${applied.end ? ` → ${applied.end}` : ""}`
                 : ""}
@@ -403,7 +401,7 @@ function GenericCatalogPage({
             </button>
           </div>
           {result.length ? (
-            <div className={styles.grid}>
+            <CardCollection className={styles.grid} locale={locale}>
               {result.map((p, index) => (
                 <Reveal key={p.id} delay={index * 80}>
                   <CatalogCard
@@ -458,14 +456,14 @@ function GenericCatalogPage({
                   )}
                 </Reveal>
               ))}
-            </div>
+            </CardCollection>
           ) : (
             <div className={styles.empty}>
               <Search size={32} />
               <h3>
                 {locale === "vi"
-                  ? "Chưa có lựa chọn mẫu phù hợp"
-                  : "No matching sample options"}
+                  ? "Chưa có lựa chọn phù hợp"
+                  : "No matching options"}
               </h3>
               <p>
                 {locale === "vi"
@@ -491,12 +489,12 @@ function GenericCatalogPage({
                       <th>{locale === "vi" ? "Xe" : "Bike"}</th>
                       <th>{locale === "vi" ? "Loại" : "Class"}</th>
                       <th>
-                        {locale === "vi" ? "Giá mẫu / ngày" : "Sample / day"}
+                        {locale === "vi" ? "Giá tham khảo / ngày" : "/ day"}
                       </th>
                       <th>
                         {locale === "vi"
-                          ? "Thông số minh họa"
-                          : "Sample specification"}
+                          ? "Thông số"
+                          : "specification"}
                       </th>
                     </tr>
                   </thead>
@@ -563,15 +561,7 @@ export function CatalogCard({
           sizes="(max-width: 767px) 90vw, (max-width: 1100px) 45vw, 400px"
         />
         <span>{text(p.category, locale)}</span>
-        <small>
-          {p.image.includes("/generated/")
-            ? locale === "vi"
-              ? "ẢNH MINH HỌA AI"
-              : "AI ILLUSTRATION"
-            : locale === "vi"
-              ? "DỮ LIỆU MẪU"
-              : "SAMPLE"}
-        </small>
+
       </Link>
       <div className={styles.cardBody}>
         <p className={styles.location}>
@@ -588,14 +578,15 @@ export function CatalogCard({
             {text(p.title, locale)}
           </Link>
         </h3>
+        <RatingSummary locale={locale} service={p.service} />
         <p className={styles.summary}>{text(p.summary, locale)}</p>
         <div className={styles.facts}>
           <span>{text(p.duration, locale)}</span>
           <span>
             {p.capacity}{" "}
             {locale === "vi"
-              ? "khách · sức chứa mẫu"
-              : "guests · sample capacity"}
+              ? "khách · sức chứa"
+              : "guests · capacity"}
           </span>
           <span>
             {p.options.length}{" "}
@@ -622,7 +613,7 @@ export function CatalogCard({
         </div>
         <div className={styles.cardBottom}>
           <div>
-            <small>{locale === "vi" ? "GIÁ MẪU TỪ" : "SAMPLE FROM"}</small>
+            <small>{locale === "vi" ? "Giá tham khảo TỪ" : "FROM"}</small>
             <strong>{money(p.price, locale)}</strong>
             <span>/ {text(p.unit, locale)}</span>
           </div>

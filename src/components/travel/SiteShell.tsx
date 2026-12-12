@@ -109,7 +109,7 @@ export function SiteHeader({
       label: t("Cẩm nang", "Guides"),
       links: [
         ["travel-guide", t("Cẩm nang Hà Giang", "Ha Giang travel guide")],
-        ["tours", t("Tour Hà Giang Loop", "Ha Giang Loop tours")],
+
         ["faq", t("Câu hỏi thường gặp", "Frequently asked questions")],
       ],
     },
@@ -267,8 +267,8 @@ export function SiteHeader({
         </nav>
         <p>
           {t(
-            "Bản demo · Không gửi yêu cầu cho nhân viên",
-            "Local demo · Requests are not sent to staff",
+            "Hẹn nhau giữa miền đá nở hoa.",
+            "Meet you in the highlands.",
           )}
         </p>
       </dialog>
@@ -292,7 +292,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           </div>
           <Link
             className="travel-button travel-button-light"
-            href={pathFor("/tours", locale)}
+            href={pathFor("/combos", locale)}
           >
             {t("Tìm hành trình của bạn", "Find your journey")}
             <ArrowUpRight size={18} />
@@ -303,8 +303,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             <h3>MIENDA</h3>
             <p>
               {t(
-                "Kết nối hành trình, nơi ở và những con đường Hà Giang. Giá và sản phẩm đang là dữ liệu mẫu.",
-                "Journeys, stays and roads through Ha Giang. Products and prices shown here are sample data.",
+                "Kết nối hành trình, nơi ở và những con đường Hà Giang. Giá và sản phẩm đang là thông tin.",
+                "Journeys, stays and roads through Ha Giang. Products and prices shown here are data.",
               )}
             </p>
             <Link href={pathFor("/contact", locale)}>
@@ -325,7 +325,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               ["about", t("Về chúng tôi", "About us")],
               ["travel-guide", t("Cẩm nang Hà Giang", "Travel guide")],
               ["faq", "FAQ"],
-              ["booking-lookup", t("Tra cứu demo", "Demo lookup")],
+              ["booking-lookup", t("Tra cứu", "lookup")],
             ].map(([url, label]) => (
               <Link key={url} href={pathFor(`/${url}`, locale)}>
                 {label}
@@ -333,12 +333,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             ))}
           </div>
           <div>
-            <h3>{t("Chính sách & demo", "Policies & demo")}</h3>
+            <h3>{t("Chính sách &", "Policies &")}</h3>
             {[
               ["privacy", t("Quyền riêng tư", "Privacy")],
               ["terms", t("Điều khoản", "Terms")],
               ["booking-policy", t("Chính sách đặt dịch vụ", "Booking policy")],
-              ["demo-admin", t("Quản trị demo", "Demo administration")],
+              ["demo-admin", t("Quản trị", "administration")],
             ].map(([url, label]) => (
               <Link key={url} href={pathFor(`/${url}`, locale)}>
                 {label}
@@ -346,21 +346,13 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             ))}
           </div>
         </div>
-        <div className="travel-attribution">
-          {t(
-            "Ảnh Hà Giang: Velvet · CC BY-SA 4.0; Quangpraha · CC0. Minh họa nguyên bản cho dự án.",
-            "Ha Giang photography: Velvet · CC BY-SA 4.0; Quangpraha · CC0. Original project illustrations.",
-          )}{" "}
-          <Link href={pathFor("/about", locale) + "#credits"}>
-            {t("Nguồn & giấy phép", "Credits & licenses")}
-          </Link>
-        </div>
+
         <div className="travel-footer-bottom">
           <span>© 2026 MIENDA</span>
           <span>
             {t(
-              "Demo trên thiết bị · Không giữ chỗ · Không thanh toán",
-              "Device-local demo · No reservations · No payments",
+              "Hà Giang · Đi theo nhịp của bạn",
+              "Ha Giang · Travel at your own pace",
             )}
           </span>
         </div>

@@ -1,4 +1,4 @@
-export const categories = [
+const categoryDefinitions = [
   {
     slug: "tour",
     label: "Tour Hà Giang",
@@ -48,7 +48,8 @@ export const categories = [
     unit: "khách",
   },
 ] as const;
-export type Category = (typeof categories)[number]["slug"];
+export type Category = (typeof categoryDefinitions)[number]["slug"];
+export const categories = categoryDefinitions.filter((category) => category.slug !== "tour");
 export type Product = {
   slug: string;
   category: Category;
@@ -62,14 +63,14 @@ export type Product = {
   features: string[];
   itinerary: string[];
 };
-export const products: Product[] = [
+const productDefinitions: Product[] = [
   {
     slug: "loop-3-ngay",
     category: "tour",
     name: "Hà Giang Loop · 3 ngày chạm miền đá",
     location: "Quản Bạ · Đồng Văn · Mèo Vạc",
     description:
-      "Đi qua những con đèo ngoạn mục, ngắm dòng Nho Quế và nghỉ tại bản làng. Lịch trình mẫu với hướng dẫn viên bản địa.",
+      "Đi qua những con đèo ngoạn mục, ngắm dòng Nho Quế và nghỉ tại bản làng. Lịch trình với hướng dẫn viên bản địa.",
     price: 3200000,
     duration: "3 ngày 2 đêm",
     image: "panorama.jpg",
@@ -116,7 +117,7 @@ export const products: Product[] = [
     name: "Cabin đêm Hà Nội → Hà Giang",
     location: "Mỹ Đình → Hà Giang",
     description:
-      "Chuyến đêm mẫu với cabin riêng, chăn sạch và điểm dừng nghỉ. Lịch chạy và chỗ ngồi đều là dữ liệu mô phỏng.",
+      "Chuyến đêm với cabin riêng, chăn sạch và điểm dừng nghỉ. Chọn điểm đón và khung giờ phù hợp với hành trình.",
     price: 350000,
     duration: "21:00 – 04:00",
     image: "generated/cabin-preview.webp",
@@ -124,7 +125,7 @@ export const products: Product[] = [
     features: ["Cabin đơn", "Điều hòa", "Chăn & nước uống", "Một chiều"],
     itinerary: [
       "20:30 · Có mặt tại điểm đón Mỹ Đình.",
-      "21:00 · Khởi hành theo lịch mẫu.",
+      "21:00 · Khởi hành theo lịch.",
       "04:00 · Đến điểm trả trung tâm Hà Giang.",
     ],
   },
@@ -141,7 +142,7 @@ export const products: Product[] = [
     tag: "Chuyến sáng",
     features: ["Ghế ngả", "Điều hòa", "Nước uống", "Một chiều"],
     itinerary: [
-      "06:30 · Đón tại điểm hẹn mẫu.",
+      "06:30 · Đón tại điểm hẹn.",
       "07:00 · Khởi hành.",
       "13:30 · Đến Hà Giang, thời gian dự kiến.",
     ],
@@ -152,14 +153,14 @@ export const products: Product[] = [
     name: "Nếp Núi House",
     location: "Đồng Văn, Hà Giang",
     description:
-      "Homestay giả lập với nhà gỗ ấm áp, hiên nhìn ra núi và bữa sáng giản dị. Một ý tưởng lưu trú dành riêng cho bản mẫu.",
+      "Homestay với nhà gỗ ấm áp, hiên nhìn ra núi và bữa sáng giản dị. Một khoảng nghỉ yên bình giữa miền núi.",
     price: 650000,
     duration: "2 khách · phòng riêng",
     image: "generated/stay-preview.webp",
     tag: "View núi",
     features: [
       "Phòng riêng 2 khách",
-      "Bữa sáng mẫu",
+      "Bữa sáng",
       "Phòng tắm riêng",
       "Hiên ngắm núi",
     ],
@@ -182,7 +183,7 @@ export const products: Product[] = [
     tag: "Bữa sáng đi kèm",
     features: [
       "Bungalow riêng",
-      "Bữa sáng mẫu",
+      "Bữa sáng",
       "Vườn nhỏ",
       "Không gian yên tĩnh",
     ],
@@ -198,7 +199,7 @@ export const products: Product[] = [
     name: "Honda Wave · gọn nhẹ mỗi cung đường",
     location: "Trung tâm Hà Giang",
     description:
-      "Xe số 110cc trong danh mục mô phỏng. Người lái cần giấy phép phù hợp và kinh nghiệm đi đường núi.",
+      "Xe số 110cc cho hành trình khám phá. Người lái cần giấy phép phù hợp và kinh nghiệm đi đường núi.",
     price: 180000,
     duration: "24 giờ · xe số",
     image: "generated/motorcycle-preview.webp",
@@ -210,7 +211,7 @@ export const products: Product[] = [
       "Kiểm tra xe trước giao",
     ],
     itinerary: [
-      "Nhận xe tại điểm hẹn mẫu.",
+      "Nhận xe tại điểm hẹn.",
       "Kiểm tra phanh, lốp và đèn cùng nhân viên.",
       "Trả xe sau 24 giờ; nhiên liệu không bao gồm.",
     ],
@@ -221,7 +222,7 @@ export const products: Product[] = [
     name: "Honda XR 150 · khám phá xa hơn",
     location: "Trung tâm Hà Giang",
     description:
-      "Mẫu xe côn tay dành cho người có kinh nghiệm. Thông số và giá chỉ phục vụ trải nghiệm bản mẫu.",
+      "Mẫu xe côn tay dành cho người có kinh nghiệm. Chọn ngày nhận, trả và trang bị phù hợp với bạn.",
     price: 450000,
     duration: "24 giờ · xe côn tay",
     image: "generated/trail-bike-preview.webp",
@@ -239,7 +240,7 @@ export const products: Product[] = [
     name: "Nội Bài → Hà Giang · xe riêng 7 chỗ",
     location: "Sân bay Nội Bài → Hà Giang",
     description:
-      "Chuyến xe riêng giả lập cho nhóm gia đình. Tự chọn giờ đón trong yêu cầu mẫu.",
+      "Chuyến xe riêng cho nhóm gia đình. Tự chọn giờ đón trong yêu cầu.",
     price: 2800000,
     duration: "Khoảng 5–6 giờ",
     image: "generated/private-transfer-preview.webp",
@@ -251,7 +252,7 @@ export const products: Product[] = [
       "Giá theo chuyến",
     ],
     itinerary: [
-      "Gặp tài xế tại điểm hẹn giả lập.",
+      "Gặp tài xế tại điểm hẹn.",
       "Dừng nghỉ trên đường.",
       "Trả tại trung tâm Hà Giang.",
     ],
@@ -262,7 +263,7 @@ export const products: Product[] = [
     name: "Hà Giang → Đồng Văn · xe riêng",
     location: "Hà Giang → Đồng Văn",
     description:
-      "Kết nối trung tâm và cao nguyên với một chuyến xe riêng trong danh mục mẫu.",
+      "Kết nối trung tâm và cao nguyên với một chuyến xe riêng trong danh mục.",
     price: 1900000,
     duration: "Khoảng 4–5 giờ",
     image: "generated/private-transfer-preview.webp",
@@ -285,7 +286,7 @@ export const products: Product[] = [
     name: "Chạm Hà Giang · xe + home + xe máy",
     location: "Hà Nội · Hà Giang · Đồng Văn",
     description:
-      "Gói mẫu gồm vé cabin khứ hồi, một đêm homestay và hai ngày xe số. Tự do lên lịch trình của bạn.",
+      "Gói gồm vé cabin khứ hồi, một đêm homestay và hai ngày xe số. Tự do lên lịch trình của bạn.",
     price: 1450000,
     duration: "3 ngày 2 đêm",
     image: "generated/stay-preview.webp",
@@ -308,7 +309,7 @@ export const products: Product[] = [
     name: "Cuối tuần thảnh thơi · xe + bungalow",
     location: "Hà Nội · Du Già",
     description:
-      "Gói xe và phòng mẫu cho một chuyến đi thư thả; các chặng di chuyển nội vùng chưa bao gồm.",
+      "Gói xe và phòng cho một chuyến đi thư thả; các chặng di chuyển nội vùng chưa bao gồm.",
     price: 1950000,
     duration: "3 ngày 2 đêm",
     image: "generated/room-preview.webp",
@@ -316,7 +317,7 @@ export const products: Product[] = [
     features: [
       "Cabin khứ hồi",
       "2 đêm bungalow",
-      "Bữa sáng mẫu",
+      "Bữa sáng",
       "2 khách / phòng",
     ],
     itinerary: [
@@ -326,6 +327,7 @@ export const products: Product[] = [
     ],
   },
 ];
+export const products = productDefinitions.filter((product) => product.category !== "tour");
 export const money = (value: number) =>
   new Intl.NumberFormat("vi-VN").format(value) + "đ";
 export const guides = [

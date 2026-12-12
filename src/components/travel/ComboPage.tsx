@@ -1,4 +1,6 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 
 import { useMemo, useState } from "react";
 import Image from "@/components/SiteImage";
@@ -16,7 +18,7 @@ import {
   Search,
   Sun,
 } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, TravelProduct } from "@/lib/travel/types";
 import { ComboScene } from "./ComboScene";
@@ -80,7 +82,7 @@ export function ComboPage({ locale }: { locale: Locale }) {
         .filter(
           (p) =>
             (!area || p.location.includes(area)) &&
-            (!kind || p.id === kind) &&
+            (!kind || p.category.vi === kind) &&
             (applied.budget === "all" || p.price <= Number(applied.budget)) &&
             p.capacity >= applied.adults + applied.children,
         )
@@ -270,9 +272,9 @@ export function ComboPage({ locale }: { locale: Locale }) {
                 {t("NGÂN SÁCH / KHÁCH", "BUDGET / PERSON")}
               </legend>
               <label>
-                {t("Giá mẫu mong muốn", "Sample price budget")}
+                {t("Giá tham khảo mong muốn", "price budget")}
                 <select
-                  aria-label={t("Giá mẫu mong muốn", "Sample price budget")}
+                  aria-label={t("Giá tham khảo mong muốn", "price budget")}
                   value={plan.budget}
                   onChange={(event) => update("budget", event.target.value)}
                 >
@@ -309,7 +311,7 @@ export function ComboPage({ locale }: { locale: Locale }) {
             )}
             <button className={styles.submit} type="submit">
               <Search size={17} />
-              {t("Tìm combo mẫu", "Find sample combos")}
+              {t("Tìm combo", "Find combos")}
             </button>
           </div>
           {error && (
@@ -318,16 +320,11 @@ export function ComboPage({ locale }: { locale: Locale }) {
             </p>
           )}
         </form>
-        <p className={styles.notice}>
-          {t(
-            "Kế hoạch minh họa · Chưa tra phòng hay lịch xe thật · Không gửi yêu cầu cho nhân viên. Giá gói cố định theo danh mục mẫu, không tính lại theo ngày hoặc số đêm bạn chọn.",
-            "Illustrative plan · No live rooms or bus schedules · Nothing is sent to staff. Sample package prices stay fixed and do not reprice for your dates or nights.",
-          )}
-        </p>
+
         <div className={`${styles.resultHeading} page-in page-in-6`}>
           <div>
             <h2 aria-live="polite">
-              {result.length} {t("combo mẫu phù hợp", "matching sample combos")}
+              {result.length} {t("combo phù hợp", "matching combos")}
             </h2>
             <p>
               {searched
@@ -360,13 +357,13 @@ export function ComboPage({ locale }: { locale: Locale }) {
             <h3>{t("Bộ lọc", "Filters")}</h3>
             <fieldset>
               <legend>{t("GÓI HÀNH TRÌNH", "PACKAGE")}</legend>
-              {inventory.map((p) => (
+              {inventory.filter((p, index, items) => items.findIndex((item) => item.category.vi === p.category.vi) === index).map((p) => (
                 <label key={p.id}>
                   <input
                     type="radio"
                     name="combo-package"
-                    checked={kind === p.id}
-                    onChange={() => setKind(p.id)}
+                    checked={kind === p.category.vi}
+                    onChange={() => setKind(p.category.vi)}
                   />
                   {text(p.category, locale)}
                 </label>
@@ -412,13 +409,13 @@ export function ComboPage({ locale }: { locale: Locale }) {
               <strong>{t("Ghép một hành trình", "Plan your journey")}</strong>
               <p>
                 {t(
-                  "Chi tiết từng gói cho biết các thành phần mẫu. Chưa có giá, phòng hay chuyến xe được xác nhận.",
-                  "Each package lists its sample components. No actual fare, room or departure is confirmed.",
+                  "Kết hợp xe, nơi ở và trải nghiệm theo nhịp hành trình của bạn.",
+                  "Combine your ride, stay and experiences into a journey at your own pace.",
                 )}
               </p>
             </div>
           </aside>
-          <div className={styles.cards}>
+          <CardCollection className={styles.cards} locale={locale}>
             {result.map((product) => (
               <ComboCard
                 key={product.id}
@@ -431,7 +428,7 @@ export function ComboPage({ locale }: { locale: Locale }) {
               <div className={styles.empty}>
                 <Search size={28} />
                 <h3>
-                  {t("Chưa có gói mẫu phù hợp", "No matching sample package")}
+                  {t("Chưa có gói phù hợp", "No matching package")}
                 </h3>
                 <p>
                   {t(
@@ -444,7 +441,7 @@ export function ComboPage({ locale }: { locale: Locale }) {
                 </button>
               </div>
             )}
-          </div>
+          </CardCollection>
         </div>
         <ServiceSupport service="combos" locale={locale} />
       </div>
@@ -475,13 +472,13 @@ function ComboCard({
           src={product.gallery[image]}
           alt={
             vi
-              ? "Phong cảnh hoặc minh họa Hà Giang, không phải ảnh nơi ở thực tế"
-              : "Ha Giang landscape or illustration, not an actual property photo"
+              ? "Phong cảnh và nơi nghỉ giữa núi rừng Hà Giang"
+              : "Highland scenery and mountain stays"
           }
           fill
           sizes="(max-width: 800px) 90vw, 280px"
         />
-        <span>{vi ? "HÌNH MINH HỌA" : "ILLUSTRATION"}</span>
+        <span>{vi ? "HÌNH" : "ILLUSTRATION"}</span>
         <div className={styles.galleryControls}>
           <button
             type="button"
@@ -514,6 +511,7 @@ function ComboCard({
         <h3>
           <Link href={url}>{text(product.title, locale)}</Link>
         </h3>
+        <RatingSummary locale={locale} service={product.service} />
         <p>{text(product.duration, locale)}</p>
         <div className={styles.features}>
           {product.inclusions.map((item) => (
@@ -526,8 +524,8 @@ function ComboCard({
         <details>
           <summary>
             {vi
-              ? "Thành phần & lịch trình mẫu"
-              : "Sample components & itinerary"}
+              ? "Thành phần & lịch trình"
+              : "components & itinerary"}
           </summary>
           <p>{text(product.summary, locale)}</p>
           {product.itinerary.map((item) => (
@@ -546,12 +544,12 @@ function ComboCard({
         </Link>
       </div>
       <div className={styles.price}>
-        <small>{vi ? "GIÁ GÓI MẪU / KHÁCH" : "SAMPLE PACKAGE / PERSON"}</small>
+        <small>{vi ? "GIÁ GÓI / KHÁCH" : "PACKAGE / PERSON"}</small>
         <strong>{money(product.price, locale)}</strong>
         <p>
           {vi
-            ? "Giá cơ bản của cấu hình mẫu, chưa phải báo giá cho kế hoạch của bạn."
-            : "Base sample configuration, not a quote for your plan."}
+            ? "Xem chi tiết các dịch vụ bao gồm trong gói."
+            : "Explore everything included in your package."}
         </p>
         <Link href={url}>
           {vi ? "Xem combo" : "Explore combo"}
@@ -559,8 +557,8 @@ function ComboCard({
         </Link>
         <span>
           {vi
-            ? "Không thanh toán · Chỉ lưu demo ở trang chi tiết"
-            : "No payment · Demo saving on detail page"}
+            ? "Xem lịch trình và lựa chọn dịch vụ"
+            : "Explore the itinerary and service options"}
         </span>
       </div>
     </article>

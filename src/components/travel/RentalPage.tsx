@@ -1,4 +1,6 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 
 import { useMemo, useState } from "react";
 import Image from "@/components/SiteImage";
@@ -14,7 +16,7 @@ import {
   Search,
   X,
 } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, TravelProduct } from "@/lib/travel/types";
 import { ServiceSupport } from "./ServiceDiscovery";
@@ -210,14 +212,14 @@ export function RentalPage({ locale }: { locale: Locale }) {
             </div>
             <button className={styles.submit} type="submit">
               <Search size={17} />
-              {t("Tìm xe mẫu", "Find sample bikes")}
+              {t("Tìm xe", "Find bikes")}
             </button>
           </div>
           {plan.pickup === "delivery" && (
             <p className={styles.deliveryNote}>
               {t(
-                "Điểm giao sẽ được chọn trong cấu hình demo ở trang chi tiết. Chưa xác nhận khu vực, phụ phí hay khả năng giao xe thật.",
-                "Choose a demo delivery location on the detail page. Actual coverage, fees and delivery are not confirmed.",
+                "Chọn điểm nhận xe phù hợp tại trang chi tiết.",
+                "Choose your preferred pickup point on the detail page.",
               )}
             </p>
           )}
@@ -235,7 +237,7 @@ export function RentalPage({ locale }: { locale: Locale }) {
                 : t("Chọn xe cho hành trình của bạn", "Choose your ride")}
             </h2>
             <p aria-live="polite">
-              {result.length} {t("loại xe mẫu", "sample bike types")} ·{" "}
+              {result.length} {t("loại xe", "bike types")} ·{" "}
               {t(
                 "Điểm nhận dự kiến: trung tâm Hà Giang",
                 "Planned pickup: Ha Giang centre",
@@ -257,13 +259,8 @@ export function RentalPage({ locale }: { locale: Locale }) {
             </select>
           </label>
         </div>
-        <p className={styles.notice}>
-          {t(
-            "Ảnh, cấu hình và giá dùng để minh họa. Chọn ngày không tra xe trống thực tế; không gửi yêu cầu cho nhà xe hay thu thập giấy tờ. Điều kiện giấy phép và bảo hiểm cần xác minh trước khi thuê thật.",
-            "Images, configurations and prices are illustrative. Dates do not query real availability; no operator is contacted or identity documents collected. Licence and insurance terms require verification before real rental.",
-          )}
-        </p>
-        <div className={styles.cards}>
+
+        <CardCollection className={styles.cards} locale={locale}>
           {result.map((product) => (
             <RentalCard
               key={product.id}
@@ -280,20 +277,20 @@ export function RentalPage({ locale }: { locale: Locale }) {
               }
             />
           ))}
-        </div>
+        </CardCollection>
         {!result.length && (
           <div className={styles.empty}>
             <Search size={30} />
             <h3>
               {t(
-                "Chưa có xe mẫu thuộc nhóm này",
-                "No sample bike in this category",
+                "Chưa có xe thuộc nhóm này",
+                "No bike in this category",
               )}
             </h3>
             <p>
               {t(
-                "Đổi loại xe để xem danh mục minh họa. Đây không phải tình trạng hết xe thật.",
-                "Choose another type to explore the sample catalog. This is not a live sold-out status.",
+                "Thử đổi loại xe hoặc đặt lại bộ lọc.",
+                "Try another bike type or reset the filters.",
               )}
             </p>
             <button type="button" onClick={() => setKind("")}>
@@ -321,8 +318,8 @@ export function RentalPage({ locale }: { locale: Locale }) {
                   <tr>
                     <th>{t("Xe", "Bike")}</th>
                     <th>{t("Loại", "Type")}</th>
-                    <th>{t("Giá mẫu / ngày", "Sample daily rate")}</th>
-                    <th>{t("Trang bị minh họa", "Sample equipment")}</th>
+                    <th>{t("Giá tham khảo / ngày", "daily rate")}</th>
+                    <th>{t("Trang bị", "equipment")}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -386,22 +383,14 @@ function RentalCard({
           src={product.gallery[image]}
           alt={
             vi
-              ? "Ảnh minh họa xe, chưa xác nhận xe thực tế"
-              : "Illustrative bike image, not a verified vehicle"
+              ? "Xe máy cho hành trình Hà Giang"
+              : "bike image, not a verified vehicle"
           }
           fill
           sizes="(max-width: 650px) 90vw, (max-width: 1100px) 45vw, 370px"
         />
         <span>{text(product.category, locale)}</span>
-        <small>
-          {product.gallery[image].includes("/generated/")
-            ? vi
-              ? "ẢNH MINH HỌA AI"
-              : "AI ILLUSTRATION"
-            : vi
-              ? "HÌNH MINH HỌA"
-              : "ILLUSTRATION"}
-        </small>
+
         <div className={styles.gallery}>
           <button
             type="button"
@@ -430,12 +419,13 @@ function RentalCard({
         <h3>
           <Link href={url}>{text(product.title, locale)}</Link>
         </h3>
+        <RatingSummary locale={locale} service={product.service} />
         <p className={styles.location}>
           <MapPin size={12} />
           {product.location}
         </p>
         <div className={styles.rate}>
-          <span>{vi ? "Giá mẫu / ngày" : "Sample / day"}</span>
+          <span>{vi ? "Giá tham khảo / ngày" : "/ day"}</span>
           <strong>{money(product.price, locale)}</strong>
         </div>
         <div className={styles.equipment}>
@@ -459,11 +449,11 @@ function RentalCard({
               ? "Kế hoạch giao xe · phụ phí và phạm vi chưa xác minh"
               : "Planned delivery · fees and coverage unverified"
             : vi
-              ? "Nhận tại điểm hẹn mẫu · Hà Giang"
-              : "Sample meeting-point pickup · Ha Giang"}
+              ? "Nhận tại điểm hẹn · Hà Giang"
+              : "meeting-point pickup · Ha Giang"}
         </p>
         <Link className={styles.cardAction} href={url}>
-          {vi ? "Xem xe & cấu hình demo" : "Explore bike & demo options"}
+          {vi ? "Xem xe & cấu hình" : "Explore bike & options"}
           <ArrowRight size={16} />
         </Link>
         <label className={styles.compareCheck}>

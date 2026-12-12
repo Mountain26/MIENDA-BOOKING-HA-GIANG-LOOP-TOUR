@@ -30,7 +30,7 @@
   max-width: 1168px;
   margin: auto;
   padding: 20px 0 0;
-  text-align: center;
+  text-align: left;
   color: #f7f4e6;
   text-shadow: 0 2px 16px #0e242466;
 }
@@ -67,7 +67,7 @@
 }
 .sceneContent > div {
   max-width: 610px;
-  margin: 20px auto;
+  margin: 20px 0;
   font-size: 13px;
   line-height: 1.8;
   color: #e7efe4;
@@ -310,6 +310,7 @@
   color: #50695a;
 }
 .resultHeading {
+  margin-top: 36px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -723,9 +724,9 @@
     max-width: 320px;
   }
   .art {
-    width: 195%;
+    width: 100%;
     max-width: none;
-    left: -60%;
+    left: 0;
   }
   .wrap {
     width: calc(100% - 32px);
@@ -809,6 +810,7 @@
     margin: 17px 0 25px;
   }
   .resultHeading {
+    margin-top: 28px;
     display: block;
   }
   .resultHeading h2 {

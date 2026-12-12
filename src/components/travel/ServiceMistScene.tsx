@@ -1,8 +1,7 @@
 "use client";
 
-import { BikeRig, BusRig, CarRig, PersonRig } from "./RouteArtwork";
-import { HomeBusRig } from "@/components/sites/hagiang/HomeBusRig";
-import { HomeLodgeRig } from "@/components/sites/hagiang/HomeLodgeRig";
+import { useEffect, useRef, type CSSProperties } from "react";
+import { ServiceSceneStory } from "./ServiceSceneStory";
 import styles from "./ServiceMistScene.module.css";
 import type { ServiceKey } from "@/lib/travel/types";
 
@@ -32,38 +31,32 @@ const FIREFLIES: [number, number][] = [
   [1010, 430],
   [1300, 460],
 ];
-const BIRDS: [number, number, number][] = [
-  [180, 130, 0],
-  [420, 100, 1.5],
-  [700, 150, 3],
-  [960, 110, 4.5],
-  [1240, 140, 2],
-  [1360, 90, 5.5],
-  [80, 170, 6.5],
-];
-
-const BUS_SERVICES: ServiceKey[] = [
-  "combos",
-  "homestays",
-  "bus-tickets",
-  "tours",
+const BIRDS = [
+  { height: 84, duration: 13, delay: -2, drift: 24 },
+  { height: 172, duration: 17, delay: -9, drift: -30 },
+  { height: 120, duration: 15, delay: -12, drift: 15 },
+  { height: 265, duration: 21, delay: -6, drift: -22 },
+  { height: 215, duration: 16, delay: -13, drift: 34 },
+  { height: 58, duration: 19, delay: -4, drift: 22 },
+  { height: 300, duration: 14, delay: -10, drift: -38 },
 ];
 
 export function ServiceMistScene({ service }: { service: ServiceKey }) {
-  const night = service === "bus-tickets";
-  const isBus = BUS_SERVICES.includes(service);
-  const isBike =
-    service === "motorbike-rentals" || service === "easy-riders";
-  const lodge = service === "combos" || service === "homestays";
-  const stop = service === "bus-tickets";
-  const base = isBus
-    ? { x: 640, y: 408, s: 0.55 }
-    : isBike
-      ? { x: 680, y: 430, s: 0.46 }
-      : { x: 660, y: 435, s: 0.46 };
-  const guestCount = lodge || stop ? 2 : service === "transfers" ? 1 : 0;
+  const ref = useRef<SVGSVGElement>(null);
+  useEffect(() => {
+    const scene = ref.current;
+    if (!scene) return;
+    let visible = true;
+    const update = () => { scene.dataset.active = String(visible && !document.hidden); };
+    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; update(); });
+    observer.observe(scene);
+    document.addEventListener("visibilitychange", update);
+    return () => { observer.disconnect(); document.removeEventListener("visibilitychange", update); };
+  }, []);
   return (
     <svg
+      ref={ref}
+      data-active="true"
       className={styles.canvas}
       viewBox="0 0 1440 560"
       preserveAspectRatio="xMidYMax slice"
@@ -72,29 +65,30 @@ export function ServiceMistScene({ service }: { service: ServiceKey }) {
     >
       <defs>
         <linearGradient id={`mist-sky-${service}`} x2="0" y2="1">
-          <stop stopColor={night ? "#1a3340" : "#1c3a42"} />
-          <stop offset=".62" stopColor={night ? "#2c4a48" : "#3d5c58"} />
-          <stop offset="1" stopColor={night ? "#a6baa8" : "#c3c8ac"} />
+          <stop stopColor="#1c3a42" />
+          <stop offset=".62" stopColor="#3d5c58" />
+          <stop offset="1" stopColor="#c3c8ac" />
         </linearGradient>
         <linearGradient id={`mist-ridge-${service}`} x2="0" y2="1">
-          <stop stopColor={night ? "#2e4d54" : "#5f7d6d"} />
-          <stop offset="1" stopColor={night ? "#203c40" : "#a9b99c"} />
+          <stop stopColor="#5f7d6d" />
+          <stop offset="1" stopColor="#a9b99c" />
         </linearGradient>
         <radialGradient id={`mist-moon-${service}`}>
-          <stop stopColor={night ? "#f4eccb" : "#f8dfa4"} />
+          <stop stopColor="#f8dfa4" />
           <stop
             offset=".45"
-            stopColor={night ? "#f4eccb" : "#f8dfa4"}
+            stopColor="#f8dfa4"
             stopOpacity=".45"
           />
           <stop
             offset="1"
-            stopColor={night ? "#f4eccb" : "#f8dfa4"}
+            stopColor="#f8dfa4"
             stopOpacity="0"
           />
         </radialGradient>
       </defs>
       <path d="M0 0H1440V560H0Z" fill={`url(#mist-sky-${service})`} />
+      <g className={styles.moonRise} data-scene-part="rising-moon">
       <circle
         className={styles.moonGlow}
         cx="1030"
@@ -106,21 +100,17 @@ export function ServiceMistScene({ service }: { service: ServiceKey }) {
         cx="1030"
         cy="150"
         r="50"
-        fill={night ? "#f4eccb" : "#f6d79a"}
+        fill="#f6d79a"
         opacity=".92"
       />
-      <g
-        className={styles.birds}
-        fill="none"
-        stroke={night ? "#cdd9cd" : "#e7ead9"}
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        opacity=".55"
-      >
-        {BIRDS.map(([x, y, delay]) => (
-          <g key={x} transform={`translate(${x} ${y})`}>
-            <g className={styles.bird} style={{ animationDelay: `${delay}s` }}>
-              <path d="M-8 0q4-4 8 0q4-4 8 0" />
+      </g>
+      <g className={styles.flock} fill="none" stroke="#e7ead9" strokeWidth="1.6" strokeLinecap="round" opacity=".62" data-scene-part="bird-field">
+        {BIRDS.map((bird, i) => (
+          <g key={bird.height} className={styles.birdFlight} data-bird={i} style={{ "--flight-height": `${bird.height}px`, "--flight-duration": `${bird.duration}s`, "--flight-drift": `${bird.drift}px`, "--rest-x": `${180 + i * 165}px`, animationDelay: `${bird.delay}s` } as CSSProperties}>
+            <g className={styles.bird} style={{ animationDelay: `${-i * .12}s` }}>
+              <path className={styles.wingLeft} d="M0 0Q-5-9-12-4" />
+              <path className={styles.wingRight} d="M0 0Q5-9 12-4" />
+              <path d="M-2 1 2-1" strokeWidth="2.4" />
             </g>
           </g>
         ))}
@@ -136,15 +126,15 @@ export function ServiceMistScene({ service }: { service: ServiceKey }) {
       />
       <path
         d="M0 500Q310 443 661 480T1440 463V560H0Z"
-        fill={night ? "#2a443e" : "#b9c4a4"}
+        fill="#b9c4a4"
       />
       <ellipse
         cx="720"
         cy="585"
         rx="980"
         ry="120"
-        fill={night ? "#a9b9a6" : "#f3f1de"}
-        opacity={night ? ".3" : ".5"}
+        fill="#f3f1de"
+        opacity=".5"
       />
       <g className={styles.fireflies}>
         {FIREFLIES.map(([x, y], i) => (
@@ -170,66 +160,7 @@ export function ServiceMistScene({ service }: { service: ServiceKey }) {
           </g>
         ))}
       </g>
-      <g className={styles.stage}>
-        {lodge && (
-          <g transform="translate(840 310) scale(.8)">
-            <HomeLodgeRig />
-          </g>
-        )}
-        {stop && (
-          <g transform="translate(920 392)">
-            <path d="M0 96V0h70" stroke="#6f7f5f" strokeWidth="6" fill="none" />
-            <rect
-              x="18"
-              y="0"
-              width="70"
-              height="30"
-              rx="5"
-              fill="#e7d4a4"
-              stroke="#6f7f5f"
-              strokeWidth="3"
-            />
-          </g>
-        )}
-        {service !== "tours" && (
-          <g transform="translate(884 372)">
-            <path d="M0 76V0" stroke="#6f7f5f" strokeWidth="3" />
-            <g className={styles.flag}>
-              <path d="M2 8h44l-9 10 9 10H2Z" fill="#c76a3a" />
-            </g>
-          </g>
-        )}
-        <g className={styles.vehicle}>
-          <g transform={`translate(${base.x} ${base.y}) scale(${base.s})`}>
-            {isBus ? (
-              service === "bus-tickets" || service === "combos" ? (
-                <HomeBusRig />
-              ) : (
-                <BusRig />
-              )
-            ) : isBike ? (
-              <BikeRig passenger={service === "easy-riders"} />
-            ) : (
-              <CarRig />
-            )}
-          </g>
-        </g>
-        {Array.from({ length: guestCount }, (_, i) => (
-          <g
-            key={i}
-            className={
-              service === "bus-tickets" ? styles.boarder : styles.guest
-            }
-            style={{ animationDelay: `${i * 0.5}s` }}
-          >
-            <g
-              transform={`translate(${(service === "bus-tickets" ? 880 : 800) + i * 18} 452) scale(.48)`}
-            >
-              <PersonRig color={["#dbac69", "#8ca879"][i]} backpack />
-            </g>
-          </g>
-        ))}
-      </g>
+      <ServiceSceneStory service={service} />
     </svg>
   );
 }

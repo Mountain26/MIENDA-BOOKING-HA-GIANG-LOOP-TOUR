@@ -1,13 +1,13 @@
 {
   "date": "2026-12-12",
-  "sitemapRoutes": 64,
+  "sitemapRoutes": 130,
   "browserRoutes": [
     "/",
     "/combos/",
     "/en/combos/",
     "/en/",
     "/en/bus-tickets/",
-    "/tours/loop-3-ngay/",
+    "/bus-tickets/cabin-ha-noi/",
     "/booking-lookup/",
     "/demo-admin/"
   ],

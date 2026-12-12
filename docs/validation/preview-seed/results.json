@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-12",
+  "publicProducts": 48,
+  "productsPerService": 8,
+  "fictionalReviews": 36,
+  "ownerReplies": 36,
+  "states": [
+    {
+      "route": "combos",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "homestays",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "motorbike-rentals",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "easy-riders",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "transfers",
+      "locale": "vi",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "combos",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "homestays",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "motorbike-rentals",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "easy-riders",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "transfers",
+      "locale": "vi",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "combos",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "homestays",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "motorbike-rentals",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "easy-riders",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "transfers",
+      "locale": "en",
+      "width": 1440,
+      "pagination": true,
+      "mobileSingleCard": false,
+      "seedReviews": true
+    },
+    {
+      "route": "combos",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "homestays",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "motorbike-rentals",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "easy-riders",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    },
+    {
+      "route": "transfers",
+      "locale": "en",
+      "width": 390,
+      "pagination": true,
+      "mobileSingleCard": true,
+      "seedReviews": true
+    }
+  ],
+  "gaps": [
+    {
+      "route": "combos",
+      "locale": "vi",
+      "width": 1440,
+      "gap": 36
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "vi",
+      "width": 1440,
+      "gap": 36
+    },
+    {
+      "route": "combos",
+      "locale": "vi",
+      "width": 390,
+      "gap": 28
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "vi",
+      "width": 390,
+      "gap": 28
+    },
+    {
+      "route": "combos",
+      "locale": "en",
+      "width": 1440,
+      "gap": 36
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "en",
+      "width": 1440,
+      "gap": 36
+    },
+    {
+      "route": "combos",
+      "locale": "en",
+      "width": 390,
+      "gap": 28
+    },
+    {
+      "route": "bus-tickets",
+      "locale": "en",
+      "width": 390,
+      "gap": 28
+    }
+  ],
+  "moments": [
+    {
+      "ms": 1000,
+      "moon": {
+        "y": 308.714,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 4500,
+      "moon": {
+        "y": 99.2868,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 7500,
+      "moon": {
+        "y": 14.3061,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 949.445,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 10000,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 1008,
+        "y": 469,
+        "opacity": "0"
+      }
+    },
+    {
+      "ms": 12000,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 985.812,
+        "y": 472.994,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 13800,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 18000,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 28000,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    },
+    {
+      "ms": 42000,
+      "moon": {
+        "y": 0,
+        "opacity": "1",
+        "iterations": "1"
+      },
+      "host": {
+        "x": 808,
+        "y": 505,
+        "opacity": "1"
+      }
+    }
+  ],
+  "autoplay": true,
+  "pause": true,
+  "manualScroll": true,
+  "filtersResetPage": true,
+  "sitemapRoutes": 130,
+  "errors": [],
+  "finalDataFollowUp": {
+    "sixServicesHaveEightChoices": true,
+    "paginatedSeedDetailLink": true,
+    "seedPlanSaveLookupReload": true,
+    "allMobileCardGroupsSingleWidth": true,
+    "errors": []
+  }
+}

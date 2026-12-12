@@ -9,8 +9,8 @@ export const articles = [
       "Three days along the Ha Giang Loop",
     ),
     summary: l(
-      "Một lịch trình mẫu cân bằng giữa những đoạn đường, khoảng nghỉ và thời gian khám phá.",
-      "A sample rhythm of mountain roads, restful stops and time to explore.",
+      "Một lịch trình cân bằng giữa những đoạn đường, khoảng nghỉ và thời gian khám phá.",
+      "A rhythm of mountain roads, restful stops and time to explore.",
     ),
     image: "panorama.jpg",
     minutes: 6,
@@ -21,8 +21,8 @@ export const articles = [
           "Day one: find your mountain rhythm",
         ),
         body: l(
-          "Khởi đầu tại Hà Giang, dành thời gian trao đổi lịch trình với đơn vị tổ chức trước khi lên đường. Lịch trình mẫu đi về phía Quản Bạ và Yên Minh, có những điểm dừng để nghỉ và ngắm cảnh. Không biến số kilômét thành mục tiêu của chuyến đi.",
-          "Begin in Ha Giang and review the itinerary with your organiser before setting off. This sample route heads towards Quan Ba and Yen Minh, with breaks to rest and enjoy the landscape. Distance need not be the goal of your journey.",
+          "Khởi đầu tại Hà Giang, dành thời gian trao đổi lịch trình với đơn vị tổ chức trước khi lên đường. Lịch trình đi về phía Quản Bạ và Yên Minh, có những điểm dừng để nghỉ và ngắm cảnh. Không biến số kilômét thành mục tiêu của chuyến đi.",
+          "Begin in Ha Giang and review the itinerary with your organiser before setting off. This route heads towards Quan Ba and Yen Minh, with breaks to rest and enjoy the landscape. Distance need not be the goal of your journey.",
         ),
       },
       {
@@ -31,8 +31,8 @@ export const articles = [
           "Day two: make time for Dong Van",
         ),
         body: l(
-          "Một ngày mẫu dành cho Đồng Văn và cảnh quan Mã Pí Lèng. Thời tiết, điều kiện đường và nhịp đi của đoàn quyết định thời gian dừng thực tế. Các hoạt động trên sông, nếu có, phải được nhà cung cấp xác nhận riêng.",
-          "A sample day explores Dong Van and the Ma Pi Leng landscape. Weather, road conditions and the pace of your group determine the actual stops. Any river activity needs separate confirmation from the provider.",
+          "Một ngày dành cho Đồng Văn và cảnh quan Mã Pí Lèng. Thời tiết, điều kiện đường và nhịp đi của đoàn quyết định thời gian dừng thực tế. Các hoạt động trên sông, nếu có, phải được nhà cung cấp xác nhận riêng.",
+          "A day explores Dong Van and the Ma Pi Leng landscape. Weather, road conditions and the pace of your group determine the actual stops. Any river activity needs separate confirmation from the provider.",
         ),
       },
       {
@@ -48,7 +48,7 @@ export const articles = [
       {
         title: l("Đi cùng người lái địa phương", "Travel with a local rider"),
         body: l(
-          "Nếu không muốn tự lái, hãy xem lựa chọn Easy Rider và thảo luận về hành lý, thời lượng và nhịp dừng. Dịch vụ trên website hiện là mẫu; chưa có người lái hay chỗ trống được giữ cho bạn.",
+          "Nếu không muốn tự lái, hãy xem lựa chọn Easy Rider và thảo luận về hành lý, thời lượng và nhịp dừng. Chọn hành trình phù hợp với thời gian, sở thích và quy mô nhóm của bạn.",
           "If you prefer not to ride yourself, explore an Easy Rider package and discuss luggage, duration and stops. Services on this website are examples; no driver or place is being held for you.",
         ),
       },
@@ -78,15 +78,15 @@ export const articles = [
       {
         title: l("Xác nhận cách di chuyển", "Confirm how you will travel"),
         body: l(
-          "Với người tự lái, cần kiểm tra yêu cầu giấy phép, bảo hiểm và điều kiện thuê áp dụng trước khi chọn xe. Nếu không chắc, trao đổi với nhà cung cấp và cân nhắc dịch vụ có người lái. Website demo không xác minh điều kiện lái xe của bạn.",
-          "For self-riding, verify applicable licence, insurance and rental requirements before choosing a motorcycle. If unsure, discuss them with the provider and consider a driver-led option. This demo does not verify your riding eligibility.",
+          "Với người tự lái, cần kiểm tra yêu cầu giấy phép, bảo hiểm và điều kiện thuê áp dụng trước khi chọn xe. Nếu không chắc, trao đổi với nhà cung cấp và cân nhắc dịch vụ có người lái. Website không xác minh điều kiện lái xe của bạn.",
+          "For self-riding, verify applicable licence, insurance and rental requirements before choosing a motorcycle. If unsure, discuss them with the provider and consider a driver-led option. This does not verify your riding eligibility.",
         ),
       },
       {
         title: l("Chừa thời gian kết nối", "Allow a connection buffer"),
         body: l(
-          "Ghi lại giờ đón và điểm đón do nhà cung cấp xác nhận, kiểm tra lại trước ngày đi. Những giờ chạy hiển thị trong bản demo chỉ là dữ liệu mẫu. Đừng dùng chúng để sắp xếp một kết nối thực tế.",
-          "Keep the pickup time and meeting point confirmed by your provider and reconfirm before travel. Times shown in this demo are sample data. Do not use them to arrange a real connection.",
+          "Ghi lại giờ đón và điểm đón do nhà cung cấp xác nhận, kiểm tra lại trước ngày đi. Những giờ chạy hiển thị trong trang web chỉ là thông tin. Đừng dùng chúng để sắp xếp một kết nối thực tế.",
+          "Keep the pickup time and meeting point confirmed by your provider and reconfirm before travel. Times shown in this are data. Do not use them to arrange a real connection.",
         ),
       },
       {
@@ -115,8 +115,8 @@ export const articles = [
       {
         title: l("Chọn không gian phù hợp", "Choose a setting that fits"),
         body: l(
-          "Phòng riêng, phòng gia đình và giường chung mang đến những trải nghiệm khác nhau. Hỏi trước về không gian sinh hoạt, nhà tắm, bữa ăn và thời gian nhận phòng. Ảnh minh họa trên bản demo không xác nhận hình ảnh của bất kỳ cơ sở có thật nào.",
-          "Private rooms, family rooms and shared sleeping spaces offer different experiences. Ask about shared areas, bathrooms, meals and check-in arrangements. Demo illustrations do not represent verified photographs of a real property.",
+          "Phòng riêng, phòng gia đình và giường chung mang đến những trải nghiệm khác nhau. Hỏi trước về không gian sinh hoạt, nhà tắm, bữa ăn và thời gian nhận phòng. Ảnh trên trang web không xác nhận hình ảnh của bất kỳ cơ sở có thật nào.",
+          "Private rooms, family rooms and shared sleeping spaces offer different experiences. Ask about shared areas, bathrooms, meals and check-in arrangements. illustrations do not represent verified photographs of a real property.",
         ),
       },
       {
@@ -129,8 +129,8 @@ export const articles = [
       {
         title: l("Nói rõ điều bạn cần", "Explain what you need"),
         body: l(
-          "Trao đổi riêng với đơn vị tiếp nhận thật về nhu cầu ăn uống hoặc hỗ trợ cần thiết khi kênh liên hệ chính thức được mở. Không nhập thông tin cá nhân hoặc thông tin nhạy cảm vào bản demo này.",
-          "Discuss any dietary or assistance needs privately with the actual provider once an official contact channel is available. Do not enter personal or sensitive information into this demo.",
+          "Trao đổi riêng với đơn vị tiếp nhận thật về nhu cầu ăn uống hoặc hỗ trợ cần thiết khi kênh liên hệ chính thức được mở. Không nhập thông tin cá nhân hoặc thông tin nhạy cảm vào trang web này.",
+          "Discuss any dietary or assistance needs privately with the actual provider once an official contact channel is available. Do not enter personal or sensitive information on this website.",
         ),
       },
     ],
@@ -144,14 +144,14 @@ export const staticTitles = {
   ),
   contact: l("Cùng lên kế hoạch chuyến đi", "Let’s plan your journey"),
   faq: l("Trước khi bạn lên đường", "Before you set off"),
-  privacy: l("Quyền riêng tư trong bản demo", "Privacy in this demo"),
-  terms: l("Điều khoản sử dụng bản demo", "Demo terms of use"),
+  privacy: l("Quyền riêng tư trong trang web", "Privacy"),
+  terms: l("Điều khoản sử dụng trang web", "terms of use"),
   "booking-policy": l(
     "Yêu cầu trước. Xác nhận sau.",
     "Request first. Confirm manually.",
   ),
-  "booking-lookup": l("Tra cứu yêu cầu demo", "Look up a demo request"),
-  "demo-admin": l("Không gian quản trị demo", "Demo administration"),
+  "booking-lookup": l("Tra cứu yêu cầu", "Look up a request"),
+  "demo-admin": l("Không gian quản trị", "administration"),
 } satisfies Record<string, Localized>;
 export type StaticKey = keyof typeof staticTitles;
 export const faqs = [
@@ -161,8 +161,8 @@ export const faqs = [
       "Is my request sent to staff?",
     ),
     l(
-      "Không. Bản demo chỉ lưu các lựa chọn mẫu trong trình duyệt này. Không có email, tin nhắn, giữ chỗ hay xác nhận thật được gửi đi.",
-      "No. The demo saves sample choices in this browser only. It sends no email, message, reservation or real confirmation.",
+      "Không. Trang web chỉ lưu các lựa chọn trong trình duyệt này. Không có email, tin nhắn, giữ chỗ hay xác nhận thật được gửi đi.",
+      "No. This website saves choices in this browser only. It sends no email, message, reservation or real confirmation.",
     ),
   ],
   [
@@ -178,15 +178,15 @@ export const faqs = [
       "Is Thuận Thực live inventory available here?",
     ),
     l(
-      "Chưa. Thuận Thực là đối tác vận chuyển chiến lược có quan hệ gia đình với chủ doanh nghiệp. Chưa có kết nối kho vé bên ngoài; giờ xe và giá mẫu không phải dữ liệu vận hành đã xác minh của Thuận Thực.",
-      "No. Thuận Thực is a strategic transport partner with a family relationship to the business owner. No external ticket inventory is connected; sample times and prices are not verified Thuận Thực operating data.",
+      "Chưa. Thuận Thực là đối tác vận chuyển chiến lược có quan hệ gia đình với chủ doanh nghiệp. Chưa có kết nối kho vé bên ngoài; giờ xe và giá tham khảo không phải dữ liệu vận hành đã xác minh của Thuận Thực.",
+      "No. Thuận Thực is a strategic transport partner with a family relationship to the business owner. No external ticket inventory is connected; times and prices are not verified Thuận Thực operating data.",
     ),
   ],
   [
     l("Có thể tùy chỉnh combo không?", "Can I customise a combo?"),
     l(
-      "Có thể thử chọn các thành phần trong biểu mẫu combo. Tổng tiền là phép tính minh họa, không phải báo giá hay tình trạng chỗ thực tế.",
-      "You can try selecting components in the combo form. The total is illustrative, not a quotation or live availability.",
+      "Có thể thử chọn các thành phần trong biểu mẫu combo. Tổng tiền là phép tính, không phải báo giá hay tình trạng chỗ thực tế.",
+      "You can try selecting components in the combo form. The total is an estimate, not a quotation or live availability.",
     ),
   ],
   [
@@ -195,18 +195,18 @@ export const faqs = [
       "Do I enter a name or phone number?",
     ),
     l(
-      "Không. Chỉ sử dụng hồ sơ khách mẫu và các lựa chọn có sẵn. Không lưu thông tin khách thật trong bản demo.",
-      "No. Use the synthetic traveller profile and preset choices. Do not store real customer details in this demo.",
+      "Không. Chỉ sử dụng hồ sơ khách và các lựa chọn có sẵn. Không lưu thông tin khách thật trong trang web.",
+      "No. Use the traveller profile and preset choices. Do not store real customer details on this website.",
     ),
   ],
   [
     l(
-      "Làm sao thay đổi hoặc hủy yêu cầu demo?",
-      "How do I change or cancel a demo request?",
+      "Làm sao thay đổi hoặc hủy yêu cầu?",
+      "How do I change or cancel a request?",
     ),
     l(
-      "Tra cứu mã demo trên cùng trình duyệt. Bạn có thể hủy yêu cầu mẫu hoặc thử chuyển trạng thái trong không gian quản trị demo. Đây không phải thao tác với nhà cung cấp thật.",
-      "Look up the demo reference in the same browser. Cancel a sample request or try status processing in demo administration. These actions do not contact a real provider.",
+      "Tra cứu mã trên cùng trình duyệt. Bạn có thể hủy yêu cầu hoặc thử chuyển trạng thái trong không gian quản trị. Đây không phải thao tác với nhà cung cấp thật.",
+      "Look up the reference in the same browser. Cancel a request or try status processing in administration. These actions do not contact a real provider.",
     ),
   ],
 ];

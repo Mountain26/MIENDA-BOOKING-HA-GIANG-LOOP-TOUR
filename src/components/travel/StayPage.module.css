@@ -29,7 +29,7 @@
   position: absolute;
   z-index: 3;
   inset: auto 0 0;
-  height: 115px;
+  height: 65px;
   background: linear-gradient(transparent, #f1f7f3);
   pointer-events: none;
 }
@@ -775,9 +775,9 @@
     margin-top: 20px;
   }
   .art {
-    inset: auto 0 0;
+    inset: 0;
     width: 100%;
-    height: 370px;
+    height: 100%;
   }
   .shade {
     background: linear-gradient(180deg, #123d3980, transparent 85%);
@@ -961,3 +961,5 @@
     transition: none !important;
   }
 }
+
+@media(max-width:767px) { .tableScroll { max-height:360px; overflow:auto; } }

@@ -1,4 +1,5 @@
 "use client";
+import { RatingSummary } from "@/components/travel/Reviews";
 
 import Image from "@/components/SiteImage";
 import Link from "next/link";
@@ -31,17 +32,13 @@ export function ProductCard({
         <Image
           src={`/sites/hagiang/${product.image}`}
           alt={t(
-            "Cảnh quan hoặc minh họa Hà Giang, không phải cơ sở thực tế",
-            "Ha Giang landscape or illustration; not a real property listing",
+            "Hành trình giữa núi rừng Hà Giang",
+            "A journey through the Ha Giang highlands",
           )}
           fill
           sizes="(max-width:650px) 92vw, (max-width:950px) 46vw, 30vw"
         />
-        <span className="product-badge">
-          {product.image.startsWith("generated/")
-            ? t("Ảnh minh họa AI", "AI illustration")
-            : t("Lựa chọn minh họa", "Sample service")}
-        </span>
+
         <span className="product-image-arrow" aria-hidden="true">
           <ArrowUpRight size={19} />
         </span>
@@ -63,13 +60,14 @@ export function ProductCard({
             {product.name}
           </Link>
         </h3>
+        <RatingSummary locale={locale} service={serviceRoutes[product.category]} />
         <p className="product-location">
           <MapPin size={13} />
           {product.location}
         </p>
         <div className="product-price">
           <span>
-            <small>{t("Giá mẫu từ", "Sample price from")}</small>
+            <small>{t("Giá tham khảo từ", "price from")}</small>
             <strong>{money(product.price)}</strong>
             <small> / {category.unit}</small>
           </span>

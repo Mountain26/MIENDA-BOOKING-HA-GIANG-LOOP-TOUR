@@ -3,7 +3,7 @@
 import { createContext, useContext } from "react";
 import type { Locale, ServiceKey } from "@/lib/travel/types";
 import { categories, type Category, type Product } from "./data";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 
 export const HomeLocaleContext = createContext<Locale>("vi");
 export function useHomeCopy() {
@@ -52,28 +52,28 @@ export function homeProduct(product: Product, locale: Locale): Product {
         description: item.summary.en,
         duration: item.duration.en,
         features: item.highlights.map((x) => x.en),
-        tag: "Sample itinerary",
+        tag: "itinerary",
       }
     : product;
 }
 export const homepageFaq = [
   [
-    "Tôi có thể đặt dịch vụ thật ở đây không?",
-    "Can I make a real booking here?",
-    "Chưa. Bạn chỉ tạo yêu cầu demo trên trình duyệt này. Không có yêu cầu được gửi đến nhân viên, không giữ chỗ hay xác nhận dịch vụ thật.",
-    "Not yet. Requests are demos saved in this browser only. Nothing is sent to staff, inventory is not held, and no real reservation is confirmed.",
+    "Nên dành bao nhiêu ngày cho Hà Giang?",
+    "How many days should I spend in Ha Giang?",
+    "Ba ngày cho những cung đường nổi bật; bốn ngày để có thêm thời gian nghỉ lại, thăm bản làng và đi theo nhịp của bạn. Xem từng lịch trình để chọn hành trình phù hợp.",
+    "Three days for the essential roads, four days for more time in villages and quiet stays. Explore each itinerary to find your pace.",
   ],
   [
     "Tôi nên bắt đầu lên kế hoạch từ đâu?",
     "Where should I start?",
-    "Chọn loại dịch vụ, ngày và số khách để xem dữ liệu mẫu. Mở trang chi tiết để xem lịch trình, so sánh lựa chọn và tạo yêu cầu demo.",
-    "Choose a service, date and group size to explore sample inventory. Open its detail page for itineraries, options and a demo request.",
+    "Chọn ngày đi, số người và cách di chuyển. Bạn có thể ghép xe cabin, nơi ở và trải nghiệm trong mục Combo hoặc chọn từng dịch vụ riêng.",
+    "Choose your dates, group size and way to travel. Combine a cabin ride, a stay and experiences in Combos, or explore each service separately.",
   ],
   [
     "Tôi có cần thanh toán hoặc nhập thông tin cá nhân?",
     "Do I need to pay or enter personal details?",
-    "Không. Bản demo không nhận thanh toán hoặc tên, số điện thoại, email thật. Mã yêu cầu và các lựa chọn mẫu được lưu tại máy này; bạn có thể xóa trong trang tra cứu.",
-    "No. This demo accepts no payments or real names, phone numbers or emails. Your reference and sample choices stay on this device and can be removed from lookup.",
+    "Không có thanh toán trực tuyến. Bạn có thể chọn dịch vụ và lưu kế hoạch để xem lại trên thiết bị này.",
+    "There are no online payments. Explore the services and save your plan to revisit on this device.",
   ],
   [
     "Nếu chưa có kinh nghiệm lái xe đường núi?",

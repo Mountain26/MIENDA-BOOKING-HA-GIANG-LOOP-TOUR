@@ -29,7 +29,6 @@ export function RentalScene({ locale }: { locale: Locale }) {
       <div className={styles.art} aria-hidden="true">
         <ServiceMistScene service="motorbike-rentals" />
       </div>
-      <div className={styles.shade} aria-hidden="true" />
       <div className={styles.heroContent}>
         <nav className="page-in page-in-1" aria-label={vi ? "Đường dẫn" : "Breadcrumb"}>
           <Link href={pathFor("/", locale)}>{vi ? "Trang chủ" : "Home"}</Link>
@@ -48,8 +47,8 @@ export function RentalScene({ locale }: { locale: Locale }) {
         </h1>
         <div className="page-in page-in-4">
           {vi
-            ? "Xe số hay xe côn, nhận tại điểm hẹn hoặc lên kế hoạch giao xe. Chọn một cấu hình mẫu cho hành trình của bạn."
-            : "Semi-automatic or manual, meeting-point pickup or planned delivery. Explore sample options for your journey."}
+            ? "Xe số hay xe côn, nhận tại điểm hẹn hoặc lên kế hoạch giao xe. Chọn một cấu hình cho hành trình của bạn."
+            : "Semi-automatic or manual, meeting-point pickup or planned delivery. Explore options for your journey."}
         </div>
       </div>
     </section>

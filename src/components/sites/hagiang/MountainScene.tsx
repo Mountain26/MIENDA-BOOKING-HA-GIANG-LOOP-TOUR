@@ -5,6 +5,7 @@ import { ArrowUpRight, Clock3 } from "lucide-react";
 import styles from "./MountainScene.module.css";
 import { HomeLodgeRig } from "./HomeLodgeRig";
 import { HomeBusRig } from "./HomeBusRig";
+import { SceneCharacter } from "@/components/travel/SceneCharacter";
 import { useHomeCopy } from "./homepage-copy";
 
 const outbound = [
@@ -22,12 +23,20 @@ const inbound = [
 
 /** Independently drawn limestone valley. Ambient weather, scroll depth and the
  * 24-second arrival sequence have separate wrappers and separate clocks. */
-function JourneyArtwork() {
+function JourneyArtwork({ returning }: { returning: boolean }) {
   const { t } = useHomeCopy();
   return (
     <div className={styles.art} aria-hidden="true">
       <div className={styles.sun} />
-      <span className={styles.birds}>⌁ ⌁ ⌁</span>
+      <svg className={styles.birds} viewBox="0 0 1200 180" fill="none" stroke="#426957" strokeWidth="2" strokeLinecap="round">
+        <g className={styles.flock}>
+          {[0, 1, 2, 3, 4, 5].map((bird) => (
+            <g key={bird} transform={`translate(${bird * 35} ${bird % 2 ? -14 : 0})`}>
+              <path className={styles.birdWing} d="M-10-4Q-4-9 0 0Q4-9 10-4" />
+            </g>
+          ))}
+        </g>
+      </svg>
       <svg
         className={`${styles.layer} ${styles.back}`}
         viewBox="0 0 1200 440"
@@ -155,33 +164,21 @@ function JourneyArtwork() {
           viewBox="0 0 240 108"
           data-scene-part="bus"
         >
-          <HomeBusRig />
+          <g transform={returning ? "translate(240 0) scale(-1 1)" : undefined} data-facing={returning ? "left" : "right"}>
+            <HomeBusRig mirrored={returning} />
+          </g>
         </svg>
         {[styles.personOne, styles.personTwo, styles.personThree].map(
           (variant, index) => (
             <svg
               key={index}
               className={`${styles.person} ${variant || ""}`}
-              viewBox="0 0 22 48"
+              viewBox="-12 -62 24 62"
               data-scene-part={`passenger-${index + 1}`}
             >
-              <g stroke="#2b4337" strokeWidth="4" strokeLinecap="round">
-                <path className={styles.leg} d="M10 30 7 45" />
-                <path
-                  className={`${styles.leg} ${styles.legTwo}`}
-                  d="m13 30 4 15"
-                />
+              <g transform={returning ? "scale(-1 1)" : undefined}>
+                <SceneCharacter walking greeting flag={index === 0 && !returning} />
               </g>
-              <path d="M5 15q6-5 12 0l1 17H4Z" fill="#d7a85d" />
-              <path
-                d="m5 18-3 12m14-12 4 10"
-                stroke="#cf9d72"
-                strokeWidth="3"
-                strokeLinecap="round"
-              />
-              <circle cx="11" cy="8" r="6" fill="#d1a078" />
-              <path d="M5 7q0-9 11-4l2 5H5Z" fill="#344d3a" />
-              <path d="M4 18H1v12h4Z" fill="#678364" />
             </svg>
           ),
         )}
@@ -294,14 +291,9 @@ export function MountainScene() {
 
       <figure className={styles.figure}>
         <div className={styles.artworkFrame} data-returning={returning}>
-          <JourneyArtwork />
+          <JourneyArtwork key={String(returning)} returning={returning} />
         </div>
-        <figcaption>
-          {t(
-            "Minh họa nguyên bản cho hành trình Hà Giang. Lịch xe bên dưới là dữ liệu mẫu.",
-            "Original Ha Giang journey illustration. The schedule below is sample data.",
-          )}
-        </figcaption>
+
       </figure>
 
       <div className={styles.schedule}>
@@ -338,8 +330,8 @@ export function MountainScene() {
           aria-live="polite"
           aria-label={
             returning
-              ? t("Lịch trình mẫu chiều về", "Sample return schedule")
-              : t("Lịch trình mẫu chiều đi", "Sample outbound schedule")
+              ? t("Lịch trình chiều về", "return schedule")
+              : t("Lịch trình chiều đi", "outbound schedule")
           }
         >
           {(returning ? inbound : outbound).map((stop) => (
@@ -367,8 +359,8 @@ export function MountainScene() {
         </ol>
         <p className={styles.disclaimer}>
           {t(
-            "Lịch trình minh họa · Không phải thông tin chuyến xe trực tiếp hay xác nhận đặt vé.",
-            "Illustrative schedule · Not live bus information or a ticket confirmation.",
+            "Lịch trình · Không phải thông tin chuyến xe trực tiếp hay xác nhận đặt vé.",
+            "schedule · Not live bus information or a ticket confirmation.",
           )}
         </p>
       </div>

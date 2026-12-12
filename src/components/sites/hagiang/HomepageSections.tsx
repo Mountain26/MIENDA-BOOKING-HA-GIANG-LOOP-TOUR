@@ -1,4 +1,6 @@
 "use client";
+import { Reviews } from "@/components/travel/Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 import Link from "next/link";
 
 
@@ -6,7 +8,6 @@ import Image from "@/components/SiteImage";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import {
-  ArrowDown,
   ArrowUp,
   ArrowUpRight,
   Check,
@@ -15,7 +16,6 @@ import {
   Mountain,
   ShieldCheck,
   Bike,
-  MessageCircle,
 } from "lucide-react";
 import { guides, products, type Category } from "./data";
 import { Brand, Reveal, ServiceIcon } from "./primitives";
@@ -44,14 +44,11 @@ export function HomepageSections() {
   const [filter, setFilter] = useState<Category | "all">("all");
   const featured =
     filter === "all"
-      ? [
-          products[0],
-          products[4],
-          products[10],
-          products[2],
-          products[6],
-          products[8],
-        ]
+      ? categories.flatMap((category) =>
+          products
+            .filter((product) => product.category === category.slug)
+            .slice(0, category.slug === "combo" ? 2 : 1),
+        )
       : products.filter((p) => p.category === filter);
   return (
     <>
@@ -66,9 +63,9 @@ export function HomepageSections() {
         </span>
         <span>
           <ShieldCheck size={17} />
-          {t("Thông tin mẫu, giá rõ ràng", "Clear sample pricing")}
+          {t("Thông tin rõ ràng, dễ lựa chọn", "Clear pricing, easy planning")}
         </span>
-        <span className="demo-badge">{t("BẢN TRẢI NGHIỆM", "LOCAL DEMO")}</span>
+
       </div>
       <section
         className="section container"
@@ -103,7 +100,7 @@ export function HomepageSections() {
             </p>
           </div>
         </Reveal>
-        <div className="experience-grid">
+        <CardCollection className="experience-grid" locale={locale}>
           {categories.map((item, index) => (
             <button
               type="button"
@@ -130,7 +127,7 @@ export function HomepageSections() {
               </span>
             </button>
           ))}
-        </div>
+        </CardCollection>
         <div className={styles.extraServices}>
           <Link href={homePath("/easy-riders", locale)}>
             <Bike size={18} />{" "}
@@ -199,63 +196,18 @@ export function HomepageSections() {
         </div>
         <p className="sr-only" role="status">
           {featured.length}{" "}
-          {t("dịch vụ minh họa được hiển thị.", "sample services shown.")}
+          {t("dịch vụ được hiển thị.", "services shown.")}
         </p>
-        <div className="product-grid">
+        <CardCollection className="product-grid" locale={locale}>
           {featured.map((product, index) => (
             <Reveal key={product.slug} delay={(index % 3) * 80}>
               <ProductCard product={product} />
             </Reveal>
           ))}
-        </div>
-        <p className="sample-caption">
-          {t(
-            "Dịch vụ và giá là dữ liệu mô phỏng. Hình ảnh minh họa, không đại diện cơ sở kinh doanh thực tế.",
-            "Services and prices are samples. Images are illustrative and do not represent verified businesses.",
-          )}
-        </p>
+        </CardCollection>
+
       </section>
-      <section
-        className={`container ${styles.reviews}`}
-        aria-labelledby="reviews-title"
-      >
-        <div>
-          <p className="eyebrow">
-            {t("TIẾNG NÓI TỪ NHỮNG HÀNH TRÌNH", "STORIES FROM THE ROAD")}
-          </p>
-          <h2 id="reviews-title">
-            {t(
-              "Những điều khách muốn kể.",
-              "The stories travelers bring home.",
-            )}
-          </h2>
-          <p>
-            {t(
-              "Chúng tôi dành chỗ này cho trải nghiệm thật, được chia sẻ với sự đồng ý của khách.",
-              "A space for genuine experiences, shared with travelers’ permission.",
-            )}
-          </p>
-        </div>
-        <div className={styles.reviewEmpty}>
-          <MessageCircle size={27} strokeWidth={1.4} />
-          <h3>
-            {t(
-              "Chưa có đánh giá được xác minh.",
-              "No verified reviews published yet.",
-            )}
-          </h3>
-          <p>
-            {t(
-              "Bản demo không tạo đánh giá, tên khách hoặc điểm số giả. Phản hồi có xác minh và chấp thuận sẽ được bổ sung trước khi công bố.",
-              "This demo contains no invented reviews, customer identities or ratings. Verified, approved feedback can be added before launch.",
-            )}
-          </p>
-          <Link className="text-link" href={homePath("/about", locale)}>
-            {t("Tìm hiểu cách chúng tôi làm việc", "How we work")}
-            <ArrowUpRight size={16} />
-          </Link>
-        </div>
-      </section>
+      <div className="container"><Reviews locale={locale} /></div>
       <section
         className="manifesto"
         aria-label={t(
@@ -311,7 +263,7 @@ export function HomepageSections() {
             </Link>
           </div>
         </Reveal>
-        <div className="guide-grid">
+        <CardCollection className="guide-grid" locale={locale}>
           {guides.map((guide, index) => (
             <Reveal key={guide.slug} delay={index * 100}>
               <article className="guide-card">
@@ -319,7 +271,7 @@ export function HomepageSections() {
                   <Image
                     src={`/sites/hagiang/${guide.image}`}
                     alt={t(
-                      "Cảnh quan hoặc minh họa miền núi Hà Giang",
+                      "Cảnh quan hoặc miền núi Hà Giang",
                       "Ha Giang mountain landscape or original illustration",
                     )}
                     fill
@@ -351,7 +303,7 @@ export function HomepageSections() {
               </article>
             </Reveal>
           ))}
-        </div>
+        </CardCollection>
       </section>
       <section
         className="faq-section container"
@@ -433,9 +385,6 @@ export function Footer() {
                 "The road is better with good company. Discover Ha Giang, your way.",
               )}
             </p>
-            <span className="footer-demo">
-              {t("DEMO · KHÔNG ĐẶT CHỖ THẬT", "DEMO · NO REAL RESERVATIONS")}
-            </span>
           </div>
           <div>
             <h3>{t("Chọn hành trình", "Choose your journey")}</h3>
@@ -458,17 +407,14 @@ export function Footer() {
               ["/faq", t("Câu hỏi thường gặp", "FAQ")],
               [
                 "/booking-lookup",
-                t("Tra cứu yêu cầu demo", "Demo booking lookup"),
+                t("Tra cứu yêu cầu", "booking lookup"),
               ],
             ].map(([href, label]) => (
               <Link key={href} href={homePath(href, locale)}>
                 {label}
               </Link>
             ))}
-            <a href="#image-credits">
-              {t("Nguồn ảnh & bản quyền", "Image credits & licenses")}
-              <ArrowDown size={11} />
-            </a>
+
           </div>
           <div className="footer-promise">
             <Compass size={29} strokeWidth={1.3} />
@@ -480,8 +426,8 @@ export function Footer() {
             </h3>
             <p>
               {t(
-                "Dữ liệu mẫu. Yêu cầu chỉ lưu trên trình duyệt này; không gửi đến nhân viên hay giữ chỗ. Không nhận thanh toán.",
-                "Sample inventory. Demo requests stay in this browser; nothing is sent to staff or reserved. No payments.",
+                "Những cung đường mới, những trải nghiệm đáng nhớ. Hẹn bạn ở Hà Giang.",
+                "New roads, memorable experiences. See you in Ha Giang.",
               )}
             </p>
             {[
@@ -498,58 +444,11 @@ export function Footer() {
             ))}
           </div>
         </div>
-        <details className="image-credits" id="image-credits">
-          <summary>
-            {t("Nguồn ảnh & minh họa", "Photography & illustration credits")}
-          </summary>
-          <p className={styles.credits}>
-            {t("Ảnh thung lũng", "Valley photograph")} “
-            <a
-              href="https://commons.wikimedia.org/wiki/File:Ha_Giang_panorama_bis.jpg"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Ha Giang panorama bis
-            </a>
-            ” © Velvet,{" "}
-            <a
-              href="https://creativecommons.org/licenses/by-sa/4.0/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              CC BY-SA 4.0
-            </a>
-            .{" "}
-            {t(
-              "Dùng bản 1920px, cắt khung bằng CSS; ảnh giữ giấy phép CC BY-SA 4.0.",
-              "1920px derivative, cropped with CSS; photograph remains under CC BY-SA 4.0.",
-            )}{" "}
-            <a
-              href="https://commons.wikimedia.org/wiki/File:Ha_Giang,_Vietnam.jpg"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Ha Giang, Vietnam
-            </a>{" "}
-            © Quangpraha,{" "}
-            <a
-              href="https://creativecommons.org/publicdomain/zero/1.0/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              CC0
-            </a>
-            .{" "}
-            {t(
-              "Logo, đường đồng mức và minh họa SVG tạo riêng cho dự án (MIT). Biểu tượng Lucide (ISC). Không sử dụng đồ họa hoặc thương hiệu của website tham khảo.",
-              "Project logo, contour lines and SVG illustrations are original (MIT). Lucide icons (ISC). No reference-site branding or graphics are used.",
-            )}
-          </p>
-        </details>
+
         <div className="footer-bottom">
           <span>
             © 2026 MIENDA ·{" "}
-            {t("Dữ liệu mô phỏng", "Sample data")}
+            {t("Hà Giang, Việt Nam", "Ha Giang, Vietnam")}
           </span>
           <a href="#main">
             {t("Về đầu trang", "Back to top")}

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
-import { catalog } from "@/lib/travel/catalog";
+import { publicCatalog as catalog } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, TravelProduct } from "@/lib/travel/types";
 import { browserRepository } from "@/lib/demo/use-demo";
@@ -181,8 +181,8 @@ export function BookingRequest({
     if (!consent) {
       setError(
         t(
-          "Hãy xác nhận đây chỉ là thao tác demo.",
-          "Confirm that this is only a demo action.",
+          "Vui lòng đồng ý lưu kế hoạch trên thiết bị này.",
+          "Please agree to save your plan on this device.",
         ),
       );
       return;
@@ -209,13 +209,13 @@ export function BookingRequest({
         {t("LÊN KẾ HOẠCH CÙNG CHÚNG MÌNH", "LET'S PLAN YOUR JOURNEY")}
       </p>
       <h2 id={`${id}-heading`}>
-        {t("Yêu cầu đặt dịch vụ mẫu", "Demo booking request")}
+        {t("Lên kế hoạch đặt dịch vụ", "Plan your booking")}
       </h2>
       <p className={styles.notice}>
         <ShieldCheck size={16} aria-hidden="true" />{" "}
         {t(
-          "Chỉ lưu trong trình duyệt này. Không gửi cho nhân viên, không giữ chỗ và không xác nhận đặt dịch vụ thật. Không nhập thông tin cá nhân.",
-          "Saved in this browser only. Nothing is sent to staff, reserved or confirmed. Do not enter personal information.",
+          "Lưu kế hoạch trên thiết bị này để xem lại. Yêu cầu chưa được gửi tới nhân viên.",
+          "Save your plan on this device to revisit it. It has not been sent to staff.",
         )}
       </p>
       {booking ? (
@@ -228,29 +228,29 @@ export function BookingRequest({
           <CheckCircle2 size={28} aria-hidden="true" />
           <h3>
             {t(
-              "Đã lưu yêu cầu demo trên máy này",
-              "Demo request saved on this device",
+              "Đã lưu kế hoạch trên thiết bị này",
+              "Plan saved on this device",
             )}
           </h3>
           <p className={styles.small}>
             {t(
-              "Đây không phải xác nhận đặt chỗ. Mã chỉ tra cứu được trong cùng trình duyệt, cho đến khi xóa dữ liệu demo.",
-              "This is not a booking confirmation. The reference works only in this browser until demo data is cleared.",
+              "Đây không phải xác nhận đặt chỗ. Mã chỉ tra cứu được trong cùng trình duyệt, cho đến khi xóa dữ liệu.",
+              "This is not a booking confirmation. The reference works only in this browser until data is cleared.",
             )}
           </p>
           <code className={styles.reference}>{booking.reference}</code>
           <p className={styles.small}>
-            {t("Tổng mẫu", "Sample total")}:{" "}
+            {t("Tổng", "total")}:{" "}
             <strong>{money(booking.total, locale)}</strong>
           </p>
           <div className={styles.actions}>
-            <a
+            <Link
               className={styles.submit}
               href={`${pathFor("/booking-lookup", locale)}?ref=${booking.reference}`}
             >
-              {t("Tra cứu demo", "Look up demo")}{" "}
+              {t("Tra cứu", "Look up")}{" "}
               <ArrowRight size={15} aria-hidden="true" />
-            </a>
+            </Link>
             <button
               className={styles.secondary}
               type="button"
@@ -266,20 +266,20 @@ export function BookingRequest({
       ) : (
         <form className={styles.form} onSubmit={submit}>
           <label className={styles.field}>
-            {t("Hành khách giả lập", "Synthetic traveler preset")}
+            {t("Hành khách", "traveler preset")}
             <select
-              aria-label={t("Hành khách giả lập", "Synthetic traveler preset")}
+              aria-label={t("Hành khách", "traveler preset")}
               value={traveler}
               onChange={(e) => setTraveler(e.target.value as typeof traveler)}
             >
               <option value="solo">
-                {t("Khách demo · một mình", "Demo traveler · solo")}
+                {t("Khách · một mình", "traveler · solo")}
               </option>
               <option value="couple">
-                {t("Khách demo · cặp đôi", "Demo travelers · couple")}
+                {t("Khách · cặp đôi", "travelers · couple")}
               </option>
               <option value="group">
-                {t("Khách demo · nhóm nhỏ", "Demo travelers · small group")}
+                {t("Khách · nhóm nhỏ", "travelers · small group")}
               </option>
             </select>
           </label>
@@ -304,16 +304,16 @@ export function BookingRequest({
                 ))}
               </select>
               <span className={styles.small}>
-                {t("Sức chứa mẫu mỗi lựa chọn", "Sample capacity per option")}:{" "}
+                {t("Sức chứa mỗi lựa chọn", "capacity per option")}:{" "}
                 {selected?.capacity ?? product.capacity}
               </span>
             </label>
           )}
           {!!product.schedules.length && (
             <label className={styles.field}>
-              {t("Chuyến xe mẫu", "Sample departure")}
+              {t("Chuyến xe", "departure")}
               <select
-                aria-label={t("Chuyến xe mẫu", "Sample departure")}
+                aria-label={t("Chuyến xe", "departure")}
                 value={route}
                 onChange={(e) => {
                   setRoute(e.target.value);
@@ -344,8 +344,8 @@ export function BookingRequest({
                 <option value="one-way">{t("Một chiều", "One way")}</option>
                 <option value="round-trip">
                   {t(
-                    "Khứ hồi · tổng giá mẫu gấp đôi",
-                    "Round trip · sample fare doubles",
+                    "Khứ hồi · tổng giá tham khảo gấp đôi",
+                    "Round trip · fare doubles",
                   )}
                 </option>
               </select>
@@ -411,7 +411,7 @@ export function BookingRequest({
           ].includes(product.service) && (
             <fieldset>
               <legend>
-                {t("Điểm đón / trả mẫu", "Demo pickup / drop-off")}
+                {t("Điểm đón / trả", "pickup / drop-off")}
               </legend>
               <div className={styles.form}>
                 {product.service === "motorbike-rentals" && (
@@ -425,12 +425,12 @@ export function BookingRequest({
                       }
                     >
                       <option value="office">
-                        {t("Nhận tại điểm mẫu", "Collect at demo office")}
+                        {t("Nhận tại điểm", "Collect at office")}
                       </option>
                       <option value="demo-hotel">
                         {t(
-                          "Giao đến khách sạn giả lập",
-                          "Deliver to synthetic hotel preset",
+                          "Giao đến khách sạn",
+                          "Deliver to hotel preset",
                         )}
                       </option>
                     </select>
@@ -473,8 +473,8 @@ export function BookingRequest({
             <fieldset>
               <legend>
                 {t(
-                  "Tùy chỉnh · dịch vụ bổ sung mẫu",
-                  "Customize · sample add-ons",
+                  "Tùy chỉnh · dịch vụ bổ sung",
+                  "Customize · add-ons",
                 )}
               </legend>
               <div className={styles.checks}>
@@ -504,8 +504,8 @@ export function BookingRequest({
               </div>
               <p className={styles.small}>
                 {t(
-                  "Các mục này được cộng thêm vào combo mẫu. Homestay cần ngày trả phòng.",
-                  "These items are added to the sample combo. A homestay add-on requires a check-out date.",
+                  "Các mục này được cộng thêm vào combo. Homestay cần ngày trả phòng.",
+                  "These items are added to the combo. A homestay add-on requires a check-out date.",
                 )}
               </p>
             </fieldset>
@@ -513,8 +513,8 @@ export function BookingRequest({
           <div className={styles.summary}>
             <span>
               {t(
-                "Tổng ước tính theo dữ liệu mẫu; chưa kiểm tra chỗ trống",
-                "Estimate from sample prices; availability has not been checked",
+                "Tổng ước tính theo thông tin; chưa kiểm tra chỗ trống",
+                "Estimate from prices; availability has not been checked",
               )}
             </span>
             <strong>
@@ -532,8 +532,8 @@ export function BookingRequest({
             />
             <span>
               {t(
-                "Tôi hiểu đây là yêu cầu demo cục bộ, không phải đặt chỗ thật.",
-                "I understand this is a local demo request, not a real reservation.",
+                "Tôi đồng ý lưu kế hoạch trên thiết bị này. Yêu cầu chưa được gửi tới nhân viên.",
+                "I agree to save this plan on this device. It has not been sent to staff.",
               )}
             </span>
           </label>
@@ -548,13 +548,13 @@ export function BookingRequest({
             </p>
           )}
           <button type="submit" className={styles.submit}>
-            {t("Lưu yêu cầu demo", "Save demo request")}{" "}
+            {t("Lưu yêu cầu", "Save request")}{" "}
             <ArrowRight size={16} aria-hidden="true" />
           </button>
           <Link className={styles.small} href={pathFor("/booking-policy", locale)}>
             {t(
-              "Đọc chính sách đặt dịch vụ & giới hạn demo",
-              "Read booking policy & demo limitations",
+              "Đọc chính sách đặt dịch vụ & giới hạn",
+              "Read booking policy & limitations",
             )}
           </Link>
         </form>

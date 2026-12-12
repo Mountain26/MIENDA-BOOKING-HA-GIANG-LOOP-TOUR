@@ -1,4 +1,6 @@
 "use client";
+import { Reviews } from "./Reviews";
+import { CardCollection } from "@/components/travel/CardCollection";
 import { useEffect, useRef, useState } from "react";
 import Image from "@/components/SiteImage";
 import Link from "next/link";
@@ -13,7 +15,7 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { catalog, providers, services } from "@/lib/travel/catalog";
+import { publicCatalog as catalog, providers, services } from "@/lib/travel/catalog";
 import { money, pathFor, text } from "@/lib/travel/i18n";
 import type { Locale, TravelProduct } from "@/lib/travel/types";
 import { BookingRequest } from "./BookingRequest";
@@ -90,13 +92,11 @@ export function ProductDetailPage({
                 <Clock3 size={14} />
                 {text(p.duration, locale)}
               </span>
-              <span className={styles.demo}>
-                {locale === "vi" ? "SẢN PHẨM MẪU" : "SAMPLE PRODUCT"}
-              </span>
+
             </div>
           </div>
           <div className={styles.price}>
-            <small>{locale === "vi" ? "GIÁ MẪU TỪ" : "SAMPLE FROM"}</small>
+            <small>{locale === "vi" ? "Giá tham khảo TỪ" : "FROM"}</small>
             <strong>{money(p.price, locale)}</strong>
             <span>/ {text(p.unit, locale)}</span>
           </div>
@@ -108,7 +108,7 @@ export function ProductDetailPage({
               type="button"
               onClick={() => openPhoto(i)}
               className={i === 0 ? styles.mainPhoto : styles.sidePhoto}
-              aria-label={`${locale === "vi" ? "Mở ảnh minh họa" : "Open illustrative image"} ${i + 1}`}
+              aria-label={`${locale === "vi" ? "Mở ảnh" : "Open image"} ${i + 1}`}
             >
               <Image
                 src={img}
@@ -117,11 +117,11 @@ export function ProductDetailPage({
                 alt={
                   img.includes("/generated/")
                     ? locale === "vi"
-                      ? "Ảnh minh họa AI tạm thời, không phải ảnh xác thực về dịch vụ hoặc nhà cung cấp"
-                      : "Temporary AI illustration, not a verified photograph of a service or provider"
+                      ? "Không gian và trải nghiệm tại Hà Giang"
+                      : "Highland spaces and travel experiences"
                     : img.endsWith(".svg")
                       ? locale === "vi"
-                        ? "Minh họa nguyên bản về Hà Giang"
+                        ? "nguyên bản về Hà Giang"
                         : "Original Ha Giang illustration"
                       : locale === "vi"
                         ? "Ảnh cảnh quan Hà Giang có giấy phép"
@@ -137,18 +137,14 @@ export function ProductDetailPage({
                 <span>
                   <Expand size={13} />
                   {locale === "vi"
-                    ? "Xem bộ ảnh minh họa"
-                    : "View illustrative gallery"}
+                    ? "Xem bộ ảnh"
+                    : "View gallery"}
                 </span>
               )}
             </button>
           ))}
         </div>
-        <p className={`${styles.galleryNote} page-in page-in-2`}>
-          {locale === "vi"
-            ? "Ảnh phong cảnh có giấy phép và ảnh minh họa (có ảnh AI tạm thời), không phải ảnh xác thực của nhà cung cấp, dịch vụ, phòng hay phương tiện đang bán."
-            : "Licensed landscapes and illustrations (including temporary AI images); not verified photographs of the providers, services, rooms or vehicles shown."}
-        </p>
+
         <nav
           className={`${styles.sectionNav} page-in page-in-3`}
           aria-label={locale === "vi" ? "Nội dung dịch vụ" : "Service details"}
@@ -164,7 +160,7 @@ export function ProductDetailPage({
           )}
           <a href="#included">{locale === "vi" ? "Bao gồm" : "Inclusions"}</a>
           <a href="#request">
-            {locale === "vi" ? "Yêu cầu demo" : "Demo request"}
+            {locale === "vi" ? "Yêu cầu" : "request"}
           </a>
         </nav>
         <div className={`${styles.columns} page-in page-in-4`}>
@@ -190,8 +186,8 @@ export function ProductDetailPage({
                   <Users size={17} />
                   <span>
                     {locale === "vi"
-                      ? `Quy mô / sức chứa mẫu: tối đa ${p.capacity} khách`
-                      : `Sample group / capacity: up to ${p.capacity} guests`}
+                      ? `Quy mô / sức chứa: tối đa ${p.capacity} khách`
+                      : `Group / capacity: up to ${p.capacity} guests`}
                   </span>
                 </div>
               </div>
@@ -221,21 +217,21 @@ export function ProductDetailPage({
                 </p>
                 <h2>
                   {locale === "vi"
-                    ? "Kế hoạch khởi hành mẫu"
-                    : "Sample departure plan"}
+                    ? "Kế hoạch khởi hành"
+                    : "departure plan"}
                 </h2>
                 <div className={styles.provider}>
                   <Clock3 size={22} />
                   <div>
                     <strong>
                       {locale === "vi"
-                        ? "Chọn ngày mong muốn trong yêu cầu demo"
-                        : "Choose your preferred date in the demo request"}
+                        ? "Chọn ngày mong muốn trong yêu cầu"
+                        : "Choose your preferred date in the request"}
                     </strong>
                     <p>
                       {locale === "vi"
-                        ? "Điểm tập trung minh họa: trung tâm Hà Giang. Không có lịch đoàn hoặc số chỗ được xác nhận trong bản mẫu. Ngày đi, giờ gặp, điểm đón và tình trạng đường phải được nhân viên xác nhận thủ công khi triển khai dịch vụ thật."
-                        : "Illustrative meeting area: central Ha Giang. This demo has no confirmed departures or places. Staff must manually confirm the date, meeting time, pickup and road conditions when a live service is implemented."}
+                        ? "Điểm tập trung: trung tâm Hà Giang. Không có lịch đoàn hoặc số chỗ được xác nhận trong trang web. Ngày đi, giờ gặp, điểm đón và tình trạng đường phải được nhân viên xác nhận thủ công khi triển khai dịch vụ thật."
+                        : "meeting area: central Ha Giang. This has no confirmed departures or places. Staff must manually confirm the date, meeting time, pickup and road conditions when a live service is implemented."}
                     </p>
                   </div>
                 </div>
@@ -250,8 +246,8 @@ export function ProductDetailPage({
                 </p>
                 <h2>
                   {locale === "vi"
-                    ? "Lịch xe minh họa"
-                    : "Illustrative bus schedule"}
+                    ? "Lịch xe"
+                    : "bus schedule"}
                 </h2>
                 <div className={styles.tableWrap}>
                   <table>
@@ -320,8 +316,8 @@ export function ProductDetailPage({
                 <h2>
                   {p.service === "homestays"
                     ? locale === "vi"
-                      ? "Loại phòng mẫu"
-                      : "Sample room types"
+                      ? "Loại phòng"
+                      : "room types"
                     : locale === "vi"
                       ? "Lựa chọn gói / phương tiện"
                       : "Package / vehicle options"}
@@ -330,7 +326,7 @@ export function ProductDetailPage({
                   {p.options.map((o) => (
                     <article key={o.id}>
                       <span>
-                        {locale === "vi" ? "LỰA CHỌN MẪU" : "SAMPLE OPTION"}
+                        {locale === "vi" ? "LỰA CHỌN" : "OPTION"}
                       </span>
                       <h3>{text(o.title, locale)}</h3>
                       <p>
@@ -343,8 +339,8 @@ export function ProductDetailPage({
                       <small>/ {text(p.unit, locale)}</small>
                       <a href="#request">
                         {locale === "vi"
-                          ? "Chọn trong yêu cầu demo"
-                          : "Choose in demo request"}
+                          ? "Chọn trong yêu cầu"
+                          : "Choose in request"}
                         <ArrowRight size={13} />
                       </a>
                     </article>
@@ -360,11 +356,11 @@ export function ProductDetailPage({
                 <h2>
                   {p.service === "homestays"
                     ? locale === "vi"
-                      ? "Tiện nghi minh họa"
-                      : "Illustrative amenities"
+                      ? "Tiện nghi"
+                      : "amenities"
                     : locale === "vi"
-                      ? "Thiết bị & thông số mẫu"
-                      : "Sample equipment & specifications"}
+                      ? "Thiết bị & thông số"
+                      : "equipment & specifications"}
                 </h2>
                 <ul className={styles.amenities}>
                   {p.amenities.map((a) => (
@@ -391,8 +387,8 @@ export function ProductDetailPage({
                 <div>
                   <h3>
                     {locale === "vi"
-                      ? "Bao gồm trong mẫu"
-                      : "Included in the sample"}
+                      ? "Bao gồm trong"
+                      : "What's included"}
                   </h3>
                   <ul>
                     {p.inclusions.map((v) => (
@@ -435,8 +431,8 @@ export function ProductDetailPage({
                   </summary>
                   <p>
                     {locale === "vi"
-                      ? "Không. Yêu cầu demo chỉ lưu trong trình duyệt này, không gửi nhân viên hay nhà cung cấp và không giữ chỗ."
-                      : "No. A demo request is saved only in this browser, not sent to staff or suppliers, and holds no inventory."}
+                      ? "Không. Yêu cầu chỉ lưu trong trình duyệt này, không gửi nhân viên hay nhà cung cấp và không giữ chỗ."
+                      : "No. A request is saved only in this browser, not sent to staff or suppliers, and holds no inventory."}
                   </p>
                 </details>
                 <details>
@@ -459,8 +455,8 @@ export function ProductDetailPage({
                   </summary>
                   <p>
                     {locale === "vi"
-                      ? "Không có thanh toán trực tuyến. Không nhập thông tin thẻ, giấy tờ, số điện thoại hay dữ liệu cá nhân vào bản demo."
-                      : "There is no online payment. Do not enter card, identity, phone or personal information into this demo."}
+                      ? "Không có thanh toán trực tuyến. Không nhập thông tin thẻ, giấy tờ, số điện thoại hay dữ liệu cá nhân vào trang web."
+                      : "There is no online payment. Do not enter card, identity, phone or personal information on this website."}
                   </p>
                 </details>
               </div>
@@ -479,6 +475,7 @@ export function ProductDetailPage({
             <BookingRequest key={p.id} product={p} locale={locale} />
           </aside>
         </div>
+        <Reviews locale={locale} service={p.service} />
         {related.length > 0 && (
           <section className={styles.related}>
             <div>
@@ -491,11 +488,11 @@ export function ProductDetailPage({
                 {locale === "vi" ? "Cùng bạn lên kế hoạch" : "Keep exploring"}
               </h2>
             </div>
-            <div className={styles.relatedGrid}>
+            <CardCollection className={styles.relatedGrid} locale={locale}>
               {related.map((v) => (
                 <CatalogCard key={v.id} product={v} locale={locale} />
               ))}
-            </div>
+            </CardCollection>
           </section>
         )}
         <Link className={styles.back} href={pathFor(`/${p.service}`, locale)}>
@@ -506,13 +503,13 @@ export function ProductDetailPage({
           ref={gallery}
           className={styles.lightbox}
           aria-label={
-            locale === "vi" ? "Bộ ảnh minh họa" : "Illustrative image gallery"
+            locale === "vi" ? "Bộ ảnh" : "image gallery"
           }
         >
           <div className={styles.lightboxTop}>
             <p>
               {galleryIndex + 1} / {images.length} ·{" "}
-              {locale === "vi" ? "Ảnh minh họa" : "Illustrative images"}
+              {locale === "vi" ? "Ảnh" : "images"}
             </p>
             <button
               type="button"
@@ -528,8 +525,8 @@ export function ProductDetailPage({
               fill
               alt={
                 locale === "vi"
-                  ? "Phong cảnh / minh họa cho bản mẫu Hà Giang"
-                  : "Landscape / illustration for the Ha Giang demo"
+                  ? "Phong cảnh / cho trang web Hà Giang"
+                  : "Landscape / illustration for the Ha Giang"
               }
               sizes="90vw"
             />
