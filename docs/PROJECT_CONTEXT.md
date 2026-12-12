@@ -1,5 +1,7 @@
 ﻿# Project context
 
+Latest homepage reveal correction (2026-12-12): use only the existing Homepage RouteCloudReveal. Hero no longer mounts MiendaCloudCurtain; prior entries about adding that layer are superseded. Loading remains1000ms.
+
 Latest timing (2026-12-12):1000ms minimum supersedes1500/2000ms below. Homepage mounts shared cloud curtains with zero delay, paused under loading and released immediately afterward. No local validation for this follow-up, as requested.
 
 Latest loading timing (2026-12-12):1500ms minimum supersedes2000ms below; route animations pause while the loading wrapper is inert, so cloud curtains begin opening after the overlay closes. No local validation run, per explicit user instruction.

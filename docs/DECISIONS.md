@@ -55,3 +55,5 @@ Unresolved: verified Thuận Thực operating facts, supplier inventory, final c
 | D39 | Explicit homepage/loading timing request, 2026-12-12 | Loading minimum1000ms; homepage uses shared cloud curtain with0s bank/veil delays, released when loading ends. Push immediately without local tests as requested. |
 
 | D40 | Explicit homepage cloud correction, 2026-12-12 | Homepage reveal uses white-only curtains/veil; remove ambient drifting clouds and tinted edge mist from Hero. Preserve1000ms loading and immediate opening. Other surfaces retain their cloud styles. |
+
+| D41 | Explicit duplicate-cloud correction, 2026-12-12 | Remove the recently added Hero MiendaCloudCurtain entirely; retain only the original Homepage RouteCloudReveal. Color-only overrides were insufficient and are removed. Preserve1000ms loading and post-loading animation release. |

@@ -1,5 +1,9 @@
 ﻿# Session handoff
 
+## Remove duplicate homepage cloud opening — 2026-12-12
+
+Confirmed: retain only the first cloud opening; remove the second scalloped layer. Source finding: Homepage already mounts RouteCloudReveal (fixed full-screen white split), while the recent Hero change added MiendaCloudCurtain underneath. Removed that Hero import/render and its recent scoped styling; retained original RouteCloudReveal. Loading remains1000ms and its inert-wrapper pause releases the original reveal afterward. Previous color-only fix did not resolve the duplicate layer. No local tests/build/browser checks run per standing user instruction; next: automatic Pages deployment and owner review.
+
 ## White-only homepage cloud reveal — 2026-12-12
 
 Confirmed correction: remove the blue/green cloud trails and keep only white clouds opening to both sides. Implemented: homepage Hero no longer renders MiendaAmbientClouds (drifting clouds and tinted bottom mist); scoped curtain-bank gradients and center veil use white only. One-second loading and immediate post-loading opening remain. No local tests/build/browser checks run, following the standing request to push these refinements without tests. Next: automatic Pages deployment and owner review.
