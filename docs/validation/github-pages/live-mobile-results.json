@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "root": "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR",
+  "states": [
+    {
+      "locale": "vi",
+      "width": 360,
+      "primaryLabels": [
+        "Combo",
+        "Xe cabin",
+        "Homestay",
+        "Thuê xe máy",
+        "Easy Rider",
+        "Xe riêng"
+      ],
+      "groups": [
+        "Cẩm nang",
+        "Về chúng tôi"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "primaryLabels": [
+        "Combo",
+        "Xe cabin",
+        "Homestay",
+        "Thuê xe máy",
+        "Easy Rider",
+        "Xe riêng"
+      ],
+      "groups": [
+        "Cẩm nang",
+        "Về chúng tôi"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "primaryLabels": [
+        "Combo",
+        "Xe cabin",
+        "Homestay",
+        "Thuê xe máy",
+        "Easy Rider",
+        "Xe riêng"
+      ],
+      "groups": [
+        "Cẩm nang",
+        "Về chúng tôi"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "vi",
+      "width": 1100,
+      "primaryLabels": [
+        "Combo",
+        "Xe cabin",
+        "Homestay",
+        "Thuê xe máy",
+        "Easy Rider",
+        "Xe riêng"
+      ],
+      "groups": [
+        "Cẩm nang",
+        "Về chúng tôi"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "primaryLabels": [
+        "Combos",
+        "Cabin bus",
+        "Homestay",
+        "Motorbikes",
+        "Easy Rider",
+        "Transfers"
+      ],
+      "groups": [
+        "Guides",
+        "About us"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "primaryLabels": [
+        "Combos",
+        "Cabin bus",
+        "Homestay",
+        "Motorbikes",
+        "Easy Rider",
+        "Transfers"
+      ],
+      "groups": [
+        "Guides",
+        "About us"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "primaryLabels": [
+        "Combos",
+        "Cabin bus",
+        "Homestay",
+        "Motorbikes",
+        "Easy Rider",
+        "Transfers"
+      ],
+      "groups": [
+        "Guides",
+        "About us"
+      ],
+      "passed": true
+    },
+    {
+      "locale": "en",
+      "width": 1100,
+      "primaryLabels": [
+        "Combos",
+        "Cabin bus",
+        "Homestay",
+        "Motorbikes",
+        "Easy Rider",
+        "Transfers"
+      ],
+      "groups": [
+        "Guides",
+        "About us"
+      ],
+      "passed": true
+    }
+  ],
+  "errors": []
+}
