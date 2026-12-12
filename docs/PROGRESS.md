@@ -1,5 +1,9 @@
 ﻿# Progress
 
+## One-second loading and immediate homepage clouds — 2026-12-12
+
+Confirmed:1000ms loading minimum, then homepage clouds immediately open to both sides; push without tests. Implemented: timer1000ms; homepage Hero now mounts the shared MiendaCloudCurtain and overrides its bank/veil delays to0s. Existing inert-wrapper animation pause holds curtains until loading closes. Reduced motion retained. No local tests, build or browser validation run per user request; previous timing evidence is historical. Next: automatic Pages deployment and owner review.
+
 ## Loading/cloud timing follow-up — 2026-12-12
 
 Confirmed: shorten the loading minimum to1500ms; clouds must start opening only after loading finishes. Implemented: timer1500ms; scoped CSS pauses underlying route animations (including cloud curtains and their veil) while the loading wrapper is inert, then releases them when the overlay closes. Reduced-motion rules remain. User explicitly requested no tests and an immediate push; no local tests/build/browser checks were run for this follow-up. Earlier2000ms validation below is historical and does not validate this revision. Next: GitHub Pages automatic workflow deploy and owner review.

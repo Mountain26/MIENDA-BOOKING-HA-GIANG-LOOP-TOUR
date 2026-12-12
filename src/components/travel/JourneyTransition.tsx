@@ -11,7 +11,7 @@ export function JourneyTransition({ children }: { children: ReactNode }) {
   const active = completedPath !== pathname;
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setCompletedPath(pathname), 1500);
+    const timer = window.setTimeout(() => setCompletedPath(pathname), 1000);
     return () => window.clearTimeout(timer);
   }, [pathname]);
 

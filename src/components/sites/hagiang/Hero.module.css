@@ -218,6 +218,9 @@
   width: 115%;
   opacity: 0.8;
 }
+.hero :global([data-cloud-curtain]) > * {
+  animation-delay: 0s;
+}
 .hero :global(.curtain-left) {
   left: -22%;
   animation: curtain-left-open 3.2s 0.15s cubic-bezier(0.65, 0, 0.35, 1) both;

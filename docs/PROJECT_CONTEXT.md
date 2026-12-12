@@ -1,5 +1,7 @@
 ﻿# Project context
 
+Latest timing (2026-12-12):1000ms minimum supersedes1500/2000ms below. Homepage mounts shared cloud curtains with zero delay, paused under loading and released immediately afterward. No local validation for this follow-up, as requested.
+
 Latest loading timing (2026-12-12):1500ms minimum supersedes2000ms below; route animations pause while the loading wrapper is inert, so cloud curtains begin opening after the overlay closes. No local validation run, per explicit user instruction.
 
 Latest explicit authorization (2026-12-12): redesign loading, hold the visible scene for at least2000ms and push the entire current owner-preview site to GitHub Pages. This supersedes the prior local-only status of the accumulated scene/family/seed/pagination work. Fictional review disclosure and synthetic device-only storage remain; no live booking operations are authorized.

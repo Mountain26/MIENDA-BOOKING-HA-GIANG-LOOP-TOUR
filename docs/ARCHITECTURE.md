@@ -1,5 +1,7 @@
 ﻿# Implemented architecture
 
+Latest timing (2026-12-12):1000ms minimum supersedes1500/2000ms below. Homepage mounts shared cloud curtains with zero delay, paused under loading and released immediately afterward. No local validation for this follow-up, as requested.
+
 Latest loading timing (2026-12-12):1500ms minimum supersedes2000ms below; route animations pause while the loading wrapper is inert, so cloud curtains begin opening after the overlay closes. No local validation run, per explicit user instruction.
 
 Loading refinement (2026-12-12): root JourneyTransition is a thin client wrapper around server-rendered children. It uses pathname-scoped2000ms timers and a fixed JourneyLoading overlay, with underlying content inert/aria-hidden and body scroll temporarily locked. Root loading.tsx reuses JourneyLoading while route content is pending. Artwork is self-contained SVG/CSS; reduced motion is static; no asset requests or new dependency.

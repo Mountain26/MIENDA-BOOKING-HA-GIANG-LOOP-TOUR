@@ -51,3 +51,5 @@ Unresolved: verified Thuận Thực operating facts, supplier inventory, final c
 | D37 | Explicit loading/publication request, 2026-12-12 | Replace skeleton loading with the existing mountain/cream/forest identity and a cabin-bus scene. A root pathname-scoped overlay keeps it visible for a minimum2000ms, with inert underlying content and static reduced motion. User explicitly authorizes pushing the accumulated owner-preview changes to Pages; fictional disclosure and local synthetic storage remain. |
 
 | D38 | Explicit loading timing refinement, 2026-12-12 | Reduce minimum loading to1500ms. Pause underlying route CSS animations while the loading overlay is active so cloud curtains open afterward; retain reduced motion. User requests immediate push without local tests. |
+
+| D39 | Explicit homepage/loading timing request, 2026-12-12 | Loading minimum1000ms; homepage uses shared cloud curtain with0s bank/veil delays, released when loading ends. Push immediately without local tests as requested. |
