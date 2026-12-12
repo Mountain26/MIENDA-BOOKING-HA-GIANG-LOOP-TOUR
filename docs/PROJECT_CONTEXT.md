@@ -1,5 +1,7 @@
 ﻿# Project context
 
+Latest loading timing (2026-12-12):1500ms minimum supersedes2000ms below; route animations pause while the loading wrapper is inert, so cloud curtains begin opening after the overlay closes. No local validation run, per explicit user instruction.
+
 Latest explicit authorization (2026-12-12): redesign loading, hold the visible scene for at least2000ms and push the entire current owner-preview site to GitHub Pages. This supersedes the prior local-only status of the accumulated scene/family/seed/pagination work. Fictional review disclosure and synthetic device-only storage remain; no live booking operations are authorized.
 
 Latest confirmed owner-preview scope (2026-12-12): add fictional inventory and fictional star reviews/owner replies for visual review, desktop card pagination and mobile one-card swipe/autoplay. This explicitly supersedes the old no-invented-review restriction for the **labeled local preview only**; nothing is represented as a verified customer feed and no review SEO markup is added. Current public catalog48 products across6 services,36 stories/replies; prices/providers remain unverified assumptions. Sun rises once per route mount, actor stories repeat; Combo host escorts guests and returns to the cabin pickup. [Details](implementation/preview-seed.md).

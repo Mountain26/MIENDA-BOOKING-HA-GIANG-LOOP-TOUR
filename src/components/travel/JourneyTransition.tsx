@@ -11,7 +11,7 @@ export function JourneyTransition({ children }: { children: ReactNode }) {
   const active = completedPath !== pathname;
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setCompletedPath(pathname), 2000);
+    const timer = window.setTimeout(() => setCompletedPath(pathname), 1500);
     return () => window.clearTimeout(timer);
   }, [pathname]);
 
@@ -25,7 +25,7 @@ export function JourneyTransition({ children }: { children: ReactNode }) {
   return (
     <>
       {active && <div className={styles.overlay} data-journey-overlay><JourneyLoading locale={pathname.startsWith("/en") ? "en" : "vi"} /></div>}
-      <div data-journey-content inert={active} aria-hidden={active || undefined}>{children}</div>
+      <div className={styles.routeContent} data-journey-content inert={active} aria-hidden={active || undefined}>{children}</div>
     </>
   );
 }

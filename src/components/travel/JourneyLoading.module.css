@@ -1,4 +1,7 @@
 .overlay { position:fixed; inset:0; z-index:10000; overflow:auto; background:#f7f6ee; }
+.routeContent[inert] *,
+.routeContent[inert] *::before,
+.routeContent[inert] *::after { animation-play-state:paused !important; }
 .page {
   display:grid;
   place-items:center;

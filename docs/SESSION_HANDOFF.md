@@ -1,5 +1,9 @@
 ﻿# Session handoff
 
+## Loading/cloud timing follow-up — 2026-12-12
+
+Confirmed: shorten the loading minimum to1500ms; clouds must start opening only after loading finishes. Implemented: timer1500ms; scoped CSS pauses underlying route animations (including cloud curtains and their veil) while the loading wrapper is inert, then releases them when the overlay closes. Reduced-motion rules remain. User explicitly requested no tests and an immediate push; no local tests/build/browser checks were run for this follow-up. Earlier2000ms validation below is historical and does not validate this revision. Next: GitHub Pages automatic workflow deploy and owner review.
+
 ## Journey loading and authorized Pages update — 2026-12-12
 
 Confirmed requirement: replace the basic loading screen, keep it visible for about two seconds and push the current site to GitHub Pages. This explicitly authorizes publication of the accumulated scene/family/catalog/review/pagination refinements described below; fictional content remains disclosed and device-only plan saving stays unchanged.

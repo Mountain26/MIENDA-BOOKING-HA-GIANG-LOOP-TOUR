@@ -41,7 +41,7 @@ try {
   assert.equal(geometry.overflow,false);assert.ok(geometry.height>=844);
   const animations=await scene.evaluate(el=>el.getAnimations({subtree:true}).length);assert.equal(animations,3);
   await page.screenshot({path:dir+'/'+width+'-'+locale+'.png'});
-  await scene.waitFor({state:'hidden'});const observedMs=Date.now()-shown;assert.ok(observedMs>=1700,'minimum wait: '+observedMs);
+  await scene.waitFor({state:'hidden'});const observedMs=Date.now()-shown;assert.ok(observedMs>=1200,'minimum wait: '+observedMs);
   assert.equal(await page.locator('[data-journey-content]').evaluate(el=>el.inert),false);
   states.push({width,locale,observedMs,geometry,animations});
  }
@@ -50,7 +50,7 @@ try {
  await page.locator('.travel-nav > a[href$="/bus-tickets/"]').click();
  await page.waitForURL('**/bus-tickets/');
  const scene=page.locator('[data-journey-overlay] [data-journey-loading]').first();await scene.waitFor({state:'visible'});const started=Date.now();
- await scene.waitFor({state:'hidden'});const transitionMs=Date.now()-started;assert.ok(transitionMs>=1700);
+ await scene.waitFor({state:'hidden'});const transitionMs=Date.now()-started;assert.ok(transitionMs>=1200);
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.reload({waitUntil:'domcontentloaded'});await scene.waitFor({state:'visible'});
  const reducedAnimations=await scene.evaluate(el=>el.getAnimations({subtree:true}).length);assert.equal(reducedAnimations,0);
@@ -60,7 +60,7 @@ try {
  const rail=page.locator('[data-card-viewport]').first();assert.ok(await rail.evaluate(el=>Math.abs(el.clientWidth-el.firstElementChild.getBoundingClientRect().width)<2));
  assert.equal(await page.locator('[data-card-collection]').first().getAttribute('data-count'),'8');
  assert.deepEqual(errors,[]);
- const results={date:'2026-12-12',root,minimumWaitMs:2000,states,transitionMs,reducedAnimations,mobileOneCard:true,seededCombos:8,errors};
+ const results={date:'2026-12-12',root,minimumWaitMs:1500,states,transitionMs,reducedAnimations,mobileOneCard:true,seededCombos:8,errors};
  await fs.writeFile(dir+(process.env.LOADING_LIVE_URL?'/live-results.json':'/results.json'),JSON.stringify(results,null,2)+'\n');
  console.log(JSON.stringify(results));
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
