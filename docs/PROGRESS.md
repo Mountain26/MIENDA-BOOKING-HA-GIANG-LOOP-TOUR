@@ -1,5 +1,9 @@
 ﻿# Progress
 
+## White-only homepage cloud reveal — 2026-12-12
+
+Confirmed correction: remove the blue/green cloud trails and keep only white clouds opening to both sides. Implemented: homepage Hero no longer renders MiendaAmbientClouds (drifting clouds and tinted bottom mist); scoped curtain-bank gradients and center veil use white only. One-second loading and immediate post-loading opening remain. No local tests/build/browser checks run, following the standing request to push these refinements without tests. Next: automatic Pages deployment and owner review.
+
 ## One-second loading and immediate homepage clouds — 2026-12-12
 
 Confirmed:1000ms loading minimum, then homepage clouds immediately open to both sides; push without tests. Implemented: timer1000ms; homepage Hero now mounts the shared MiendaCloudCurtain and overrides its bank/veil delays to0s. Existing inert-wrapper animation pause holds curtains until loading closes. Reduced motion retained. No local tests, build or browser validation run per user request; previous timing evidence is historical. Next: automatic Pages deployment and owner review.

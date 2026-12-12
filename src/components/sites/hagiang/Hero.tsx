@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import Image from "@/components/SiteImage";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import styles from "./Hero.module.css";
-import { MiendaAmbientClouds } from "./MiendaAmbientClouds";
 import { MiendaCloudCurtain } from "./MiendaCloudCurtain";
 import { useHomeCopy } from "./homepage-copy";
 
@@ -129,7 +128,6 @@ export function Hero() {
         </div>
       </div>
       <MiendaCloudCurtain />
-      <MiendaAmbientClouds edgeMist vivid />
       <div className="hero-ground-fade" aria-hidden="true" />
       <span className="hero-edge-caption" aria-hidden="true">
         THE NORTHERN WAY OF WANDERING

@@ -53,3 +53,5 @@ Unresolved: verified Thuận Thực operating facts, supplier inventory, final c
 | D38 | Explicit loading timing refinement, 2026-12-12 | Reduce minimum loading to1500ms. Pause underlying route CSS animations while the loading overlay is active so cloud curtains open afterward; retain reduced motion. User requests immediate push without local tests. |
 
 | D39 | Explicit homepage/loading timing request, 2026-12-12 | Loading minimum1000ms; homepage uses shared cloud curtain with0s bank/veil delays, released when loading ends. Push immediately without local tests as requested. |
+
+| D40 | Explicit homepage cloud correction, 2026-12-12 | Homepage reveal uses white-only curtains/veil; remove ambient drifting clouds and tinted edge mist from Hero. Preserve1000ms loading and immediate opening. Other surfaces retain their cloud styles. |
