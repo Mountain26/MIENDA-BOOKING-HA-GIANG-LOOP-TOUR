@@ -4,6 +4,7 @@
   "browserRoutes": [
     "/",
     "/combos/",
+    "/en/combos/",
     "/en/",
     "/en/bus-tickets/",
     "/tours/loop-3-ngay/",
@@ -13,15 +14,79 @@
   "clientNavigation": true,
   "nestedReload": true,
   "imagesLoaded": true,
-  "errors": [],
-  "deployment": {
-    "commit": "53a8bdd",
-    "run": "https://github.com/Mountain26/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/actions/runs/48877712946",
-    "conclusion": "success",
-    "liveHttp200": [
-      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/",
-      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/combos/",
-      "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/en/"
-    ]
-  }
+  "mobileNavigation": [
+    {
+      "locale": "vi",
+      "width": 360,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "vi",
+      "width": 390,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "vi",
+      "width": 768,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "vi",
+      "width": 1100,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "en",
+      "width": 360,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    },
+    {
+      "locale": "en",
+      "width": 1100,
+      "linksMatch": true,
+      "groupsMatch": true,
+      "activeLink": true,
+      "noOverflow": true,
+      "escapeCloses": true
+    }
+  ],
+  "errors": []
 }

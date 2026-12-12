@@ -36,3 +36,5 @@ Recorded: 2026-12-11. “Implemented choice” does not mean final business appr
 Unresolved: verified Thuận Thực operating facts, supplier inventory, final commercial contact/legal content, secure server architecture, staff authentication/confirmation channels and hosting. No database, live integration or notification system is selected by this record. See [PROJECT_CONTEXT](PROJECT_CONTEXT.md).
 
 | D29 | User-authorized hosting, 2026-12-12 | Publish existing synthetic demo on GitHub Pages with Actions/static export and a repository base path. Retain standalone as default for other hosts. No booking backend or real operations inferred. Static build/browser verification is recorded in [PROGRESS](PROGRESS.md); deployment state is separate. |
+
+| D30 | Confirmed navigation requirement, 2026-12-12 | Desktop is the reference for mobile labels/order/targets. Share six service links and Guides/About groups; Tours remains under Guides. The complaint concerns responsive menu differences, not route removal. Normalize trailing slashes for Pages. [Checks](validation/github-pages/results.json). |

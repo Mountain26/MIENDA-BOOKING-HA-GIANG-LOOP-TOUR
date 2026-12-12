@@ -91,8 +91,37 @@ export function SiteHeader({
   }, [variant]);
   const path = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
-  const clean = (pathOverride ?? path).replace(/^\/en(?=\/|$)/, "") || "/";
+  const clean =
+    (pathOverride ?? path)
+      .replace(/^\/en(?=\/|$)/, "")
+      .replace(/\/+$/, "") || "/";
   const t = (vi: string, en: string) => (locale === "vi" ? vi : en);
+  const serviceLinks = [
+    ["combos", t("Combo", "Combos")],
+    ["bus-tickets", t("Xe cabin", "Cabin bus")],
+    ["homestays", "Homestay"],
+    ["motorbike-rentals", t("Thuê xe máy", "Motorbikes")],
+    ["easy-riders", "Easy Rider"],
+    ["transfers", t("Xe riêng", "Transfers")],
+  ];
+  const navigationGroups = [
+    {
+      label: t("Cẩm nang", "Guides"),
+      links: [
+        ["travel-guide", t("Cẩm nang Hà Giang", "Ha Giang travel guide")],
+        ["tours", t("Tour Hà Giang Loop", "Ha Giang Loop tours")],
+        ["faq", t("Câu hỏi thường gặp", "Frequently asked questions")],
+      ],
+    },
+    {
+      label: t("Về chúng tôi", "About us"),
+      links: [
+        ["about", t("Câu chuyện của chúng tôi", "Our story")],
+        ["contact", t("Liên hệ", "Contact")],
+        ["booking-policy", t("Chính sách đặt dịch vụ", "Booking policy")],
+      ],
+    },
+  ];
   return (
     <>
       <LocaleSync locale={locale} />
@@ -125,14 +154,7 @@ export function SiteHeader({
             className="travel-nav"
             aria-label={t("Điều hướng chính", "Main navigation")}
           >
-            {[
-              ["combos", t("Combo", "Combos")],
-              ["bus-tickets", t("Xe cabin", "Cabin bus")],
-              ["homestays", "Homestay"],
-              ["motorbike-rentals", t("Thuê xe máy", "Motorbikes")],
-              ["easy-riders", "Easy Rider"],
-              ["transfers", t("Xe riêng", "Transfers")],
-            ].map(([url, label]) => (
+            {serviceLinks.map(([url, label]) => (
               <Link
                 key={url}
                 href={pathFor(`/${url}`, locale)}
@@ -141,28 +163,15 @@ export function SiteHeader({
                 {label}
               </Link>
             ))}
-            <HeaderDropdown label={t("Cẩm nang", "Guides")}>
-              <Link href={pathFor("/travel-guide", locale)}>
-                {t("Cẩm nang Hà Giang", "Ha Giang travel guide")}
-              </Link>
-              <Link href={pathFor("/tours", locale)}>
-                {t("Tour Hà Giang Loop", "Ha Giang Loop tours")}
-              </Link>
-              <Link href={pathFor("/faq", locale)}>
-                {t("Câu hỏi thường gặp", "Frequently asked questions")}
-              </Link>
-            </HeaderDropdown>
-            <HeaderDropdown label={t("Về chúng tôi", "About us")}>
-              <Link href={pathFor("/about", locale)}>
-                {t("Câu chuyện của chúng tôi", "Our story")}
-              </Link>
-              <Link href={pathFor("/contact", locale)}>
-                {t("Liên hệ", "Contact")}
-              </Link>
-              <Link href={pathFor("/booking-policy", locale)}>
-                {t("Chính sách đặt dịch vụ", "Booking policy")}
-              </Link>
-            </HeaderDropdown>
+            {navigationGroups.map((group) => (
+              <HeaderDropdown key={group.label} label={group.label}>
+                {group.links.map(([url, label]) => (
+                  <Link key={url} href={pathFor(`/${url}`, locale)}>
+                    {label}
+                  </Link>
+                ))}
+              </HeaderDropdown>
+            ))}
           </nav>
           <div className="travel-header-actions">
             <HeaderDropdown
@@ -222,27 +231,39 @@ export function SiteHeader({
             <X />
           </button>
         </div>
-        <nav>
-          {[
-            ...services.map((s) => ({
-              url: `/${s.key}`,
-              label: text(s.title, locale),
-            })),
-            { url: "/travel-guide", label: t("Cẩm nang", "Travel guide") },
-            { url: "/booking-lookup", label: t("Tra cứu demo", "Demo lookup") },
-            { url: "/about", label: t("Về chúng tôi", "About") },
-            { url: "/contact", label: t("Liên hệ", "Contact") },
-            { url: "/faq", label: "FAQ" },
-          ].map((item) => (
+        <nav className={headerStyles.mobileNav}>
+          {serviceLinks.map(([url, label]) => (
             <Link
-              key={item.url}
-              href={pathFor(item.url, locale)}
+              key={url}
+              href={pathFor(`/${url}`, locale)}
+              aria-current={clean === `/${url}` ? "page" : undefined}
               onClick={() => dialog.current?.close()}
             >
-              {item.label}
+              {label}
               <ArrowUpRight size={17} />
             </Link>
           ))}
+          {navigationGroups.map((group) => (
+            <HeaderDropdown key={group.label} label={group.label}>
+              {group.links.map(([url, label]) => (
+                <Link
+                  key={url}
+                  href={pathFor(`/${url}`, locale)}
+                  onClick={() => dialog.current?.close()}
+                >
+                  {label}
+                  <ArrowUpRight size={17} />
+                </Link>
+              ))}
+            </HeaderDropdown>
+          ))}
+          <Link
+            href={pathFor("/booking-lookup", locale)}
+            onClick={() => dialog.current?.close()}
+          >
+            {t("Tra cứu", "Lookup")}
+            <ArrowUpRight size={17} />
+          </Link>
         </nav>
         <p>
           {t(

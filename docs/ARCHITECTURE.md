@@ -4,6 +4,8 @@ Verified 2026-12-11 against full-site source. This describes a navigable bilingu
 
 ## GitHub Pages delivery (2026-12-12)
 
+Mobile navigation correction (2026-12-12): SiteHeader shares service-link and Guides/About-group arrays across desktop and mobile instead of using full catalog labels for mobile. Native disclosures inside the mobile dialog use scoped SiteHeader.module.css styling. Path matching strips trailing slashes for Pages active/locale parity. Existing routes remain.
+
 User authorized GitHub Pages publication. Default output remains standalone; `npm run build:pages` exports `out/` with trailing slashes, unoptimized images and a build-time base path. Workflow `.github/workflows/pages.yml` deploys master using Pages artifacts/OIDC. `SiteImage` and `withBasePath` handle media/metadata prefixes; Next Link handles navigation. Metadata handlers are explicitly static. The export script normalizes Windows segment filenames observed in Next 16.4; Linux already emits the requested dotted names. Demo persistence remains browser-only and noindex remains enabled.
 
 ## Stack

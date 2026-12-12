@@ -29,7 +29,7 @@ try{
  const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
  page.on('response',r=>{if(r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
- const routes=['/','/combos/','/en/','/en/bus-tickets/','/tours/loop-3-ngay/','/booking-lookup/','/demo-admin/'];
+ const routes=['/','/combos/','/en/combos/','/en/','/en/bus-tickets/','/tours/loop-3-ngay/','/booking-lookup/','/demo-admin/'];
  for(const route of routes){
   assert.equal((await page.goto(root+prefix+route)).status(),200);
   await page.waitForTimeout(350);
@@ -37,14 +37,44 @@ try{
   await page.waitForFunction(()=>[...document.images].every(img=>img.complete&&img.naturalWidth>0));
   const bad=await page.locator('a[href]').evaluateAll((links,prefix)=>links.map(a=>a.getAttribute('href')).filter(h=>h.startsWith('/')&&!h.startsWith(prefix+'/')),prefix);
   assert.deepEqual(bad,[],route);
+  if(['/combos/','/en/combos/','/en/bus-tickets/'].includes(route)) {
+   assert.equal(await page.locator('.travel-nav > a[aria-current="page"]').getAttribute('href'),prefix+route,route);
+  }
  }
  await page.goto(root+prefix+'/');
  await page.locator(`a[href="${prefix}/combos/"]`).first().click();
  await page.waitForURL('**/combos/');
  await page.reload();
  assert.ok(await page.locator('h1').innerText());
+ const mobileNavigation=[];
+ for(const locale of ['vi','en']) {
+  await page.goto(root+prefix+(locale==='en'?'/en/combos/':'/combos/'));
+  const desktopLinks=await page.locator('.travel-nav > a').evaluateAll(links=>links.map(a=>({label:a.textContent.trim(),href:a.getAttribute('href')})));
+  const desktopGroups=await page.locator('.travel-nav details').evaluateAll(groups=>groups.map(g=>({label:g.querySelector('summary').textContent.trim(),links:[...g.querySelectorAll('a')].map(a=>({label:a.textContent.trim(),href:a.getAttribute('href')}))})));
+  for(const width of [360,390,768,1100]) {
+   await page.setViewportSize({width,height:844});
+   await page.locator('.travel-menu').click();
+   const menu=page.locator('.travel-mobile-menu');
+   const mobileLinks=await menu.locator('nav > a').evaluateAll(links=>links.slice(0,6).map(a=>({label:a.textContent.trim(),href:a.getAttribute('href')})));
+   assert.deepEqual(mobileLinks,desktopLinks,`${locale} ${width}: primary links`);
+   const mobileGroups=await menu.locator('details').evaluateAll(groups=>groups.map(g=>({label:g.querySelector('summary').textContent.trim(),links:[...g.querySelectorAll('a')].map(a=>({label:a.textContent.trim(),href:a.getAttribute('href')}))})));
+   assert.deepEqual(mobileGroups,desktopGroups,`${locale} ${width}: grouped links`);
+   assert.equal(await menu.locator('nav > a[aria-current="page"]').count(),1);
+   await menu.locator('details summary').first().click();
+   assert.ok(await menu.locator('details a').first().isVisible());
+   assert.ok(await menu.evaluate(el=>el.scrollWidth<=el.clientWidth));
+   await menu.locator('details summary').first().click();
+   await page.keyboard.press('Escape');
+   assert.equal(await menu.evaluate(el=>el.open),false);
+   mobileNavigation.push({locale,width,linksMatch:true,groupsMatch:true,activeLink:true,noOverflow:true,escapeCloses:true});
+  }
+  await page.locator('.travel-menu').click();
+  await page.locator('.travel-mobile-menu nav > a').nth(2).click();
+  await page.waitForURL('**/homestays/');
+  assert.equal(await page.locator('.travel-mobile-menu').evaluate(el=>el.open),false);
+ }
  assert.deepEqual(errors,[]);
- const result={date:'2026-12-12',sitemapRoutes:urls.length,browserRoutes:routes,clientNavigation:true,nestedReload:true,imagesLoaded:true,errors};
+ const result={date:'2026-12-12',sitemapRoutes:urls.length,browserRoutes:routes,clientNavigation:true,nestedReload:true,imagesLoaded:true,mobileNavigation,errors};
  await fs.mkdir('docs/validation/github-pages',{recursive:true});
  await fs.writeFile('docs/validation/github-pages/results.json',JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result));

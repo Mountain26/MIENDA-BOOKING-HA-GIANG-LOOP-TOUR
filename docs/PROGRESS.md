@@ -1,5 +1,11 @@
 ﻿# Progress
 
+## Mobile navigation correction — 2026-12-12
+
+Confirmed requirement: desktop is correct; mobile should match its labels, order and grouped links. The reported extra pages refer to mobile menu categories, not a request to remove routes. SiteHeader now shares its six service links and Guides/About groups between desktop and mobile in both languages. Tour Ha Giang Loop stays under Guides. Mobile retains lookup, native dialog and nested disclosures; scoped CSS styles the groups. Trailing slashes are normalized before active/locale matching for Pages. No routes or scenes changed.
+
+Actual checks: lint, typecheck, npm test and Pages export pass (75 outputs). [Browser results](validation/github-pages/results.json): all 64 sitemap URLs, eight representative routes, navigation/reload/images; eight mobile states (360/390/768/1100px × VI/EN) match desktop labels/targets/groups, show the active link, expand disclosures, close with Escape and have no menu overflow. Service navigation closes the dialog in both languages; zero observed page/HTTP errors. Publication pending at this snapshot; next: push and verify deployment/live mobile menu. Browser tools remain under ignored temp; no physical-device claim.
+
 ## GitHub Pages ? 2026-12-12
 
 Confirmed request: configure and publish the existing demo on GitHub Pages. Implemented: `.github/workflows/pages.yml` builds on master pushes/manual dispatch and deploys `out/`; Pages API enabled with workflow build type (HTTP 204). Default standalone build retained; `npm run build:pages` enables static export, trailing slashes and unoptimized local images. Build-time `NEXT_PUBLIC_BASE_PATH` comes from configure-pages, `NEXT_PUBLIC_SITE_URL` uses its origin. Shared SiteImage prefixes public media; internal anchors use Next Link, metadata/sitemap/structured URLs include the deployment prefix. Static metadata routes are force-static. Export script normalizes the observed Next 16.4 Windows segment filename separator issue; Linux already emits dotted filenames. No dependency or booking-data changes.

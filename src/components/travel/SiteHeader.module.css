@@ -113,6 +113,34 @@
   outline: 2px solid #c27743;
   outline-offset: 4px;
 }
+.mobileNav .dropdown {
+  font-size: 14px;
+  border-bottom: 1px solid #d7decc;
+}
+.mobileNav .dropdown summary {
+  justify-content: space-between;
+  padding: 12px 0;
+}
+.mobileNav .dropdown > div {
+  position: static;
+  min-width: 0;
+  padding: 0 0 8px 14px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.mobileNav .dropdown > div a {
+  white-space: normal;
+}
+.mobileNav > a[aria-current="page"] {
+  color: #0c6140;
+  font-weight: 750;
+}
+.mobileNav :focus-visible {
+  outline: 2px solid #c27743;
+  outline-offset: 3px;
+}
 @media (max-width: 1250px) {
   .header :global(.travel-header-inner) {
     gap: 20px;
