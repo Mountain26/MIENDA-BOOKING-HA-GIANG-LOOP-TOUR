@@ -2,7 +2,7 @@
 
 ## Owner-authorized GitHub publication — 2026-12-13
 
-Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Commit/push result and Pages deployment are separate; publication status must be verified from Git/Actions. No real booking/provider/customer-data capability added.
+Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Push verified: release commit 0bbb6ce was pushed to origin/master on 2026-12-13. GitHub Pages workflow is triggered by the master push; deployment completion is not implied by Git push success. No real booking/provider/customer-data capability added.
 
 ## Exclusive dropdowns and illustrated Loop story — 2026-12-13
 
@@ -216,3 +216,4 @@ No implementation batch remains active. Full-site demo and the scoped cloud iter
 - Policies are drafts; official phone/email/office not supplied. Placeholder contacts are deliberately absent. Illustrative galleries are not verified property/fleet photos.
 - Playwright/axe/Node tools live in ignored temp; physical devices/Safari/manual assistive technology/field performance/security review remain unverified. Automated accessibility checks retain manual-review items.
 - Legacy homepage scripts use January2027 fixtures and old selectors. Use current full-site scripts; previous evidence is historical. Stop this project's preview before rebuilding on Windows to prevent output locks.
+

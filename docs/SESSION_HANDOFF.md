@@ -2,7 +2,7 @@
 
 ## Owner-authorized GitHub publication — 2026-12-13
 
-Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Commit/push result and Pages deployment are separate; publication status must be verified from Git/Actions. No real booking/provider/customer-data capability added.
+Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Push verified: release commit 0bbb6ce was pushed to origin/master on 2026-12-13. GitHub Pages workflow is triggered by the master push; deployment completion is not implied by Git push success. No real booking/provider/customer-data capability added.
 
 ## Exclusive dropdowns and illustrated Loop story — 2026-12-13
 
@@ -260,3 +260,4 @@ Production Playwright passed **1440/390/768/1920**:96 page states,26 flow record
 7. After substantial tasks update PROGRESS and this handoff; DECISIONS for significant choices. Do not present synthetic acceptance as staff confirmation or the demo as ready for commercial bookings.
 
 Final documentation verification: 56 relative links resolve and git diff --check passes. No application edits followed the passing production checks except the asset-credit metadata refresh (copied into preview public output).
+
