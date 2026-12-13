@@ -1,5 +1,7 @@
 # Decision record
 
+2026-12-13 — D53, implemented mobile refinement: initial complete-route mobile fit,58svh/400–540px frame, bottom controls and native stop select; desktop framing/chips retained. Supersedes D49 mobile64svh framing. Fix overflow at source (nested carousel grid selector and tablet related-card columns), without global overflow masking. Owner explicitly authorized push.
+
 Recorded: 2026-12-11. “Implemented choice” does not mean final business approval. Update this file when a significant decision changes; mark superseded decisions rather than silently rewriting history.
 
 | ID | Status | Decision and rationale |

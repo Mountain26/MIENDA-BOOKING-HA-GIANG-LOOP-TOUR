@@ -1,5 +1,11 @@
 ﻿# Progress
 
+## Mobile map and overflow refinement — 2026-12-13
+
+Confirmed: owner requested mobile atlas polish, site-wide overflow review and push. Implemented mobile initial whole-route fit,58svh/400–540px frame, horizontal bottom controls, native destination select with readable recenter, and reduced overview labels. Desktop framing/chips retained. Fixed ServiceDiscovery mobile grid selector to target content inside CardCollection wrappers instead of squeezing it into28px. Related product cards now use two tablet columns through1050px, preserving one mobile card and three large-desktop columns.
+
+Actual validation: lint, typecheck, domain tests and production build175 pass. Browser scan168 VI/EN URLs at320/390/768px =504 states: no document-width overflow/page errors;96 tablet detail states had internal related-card overflow. Recheck all96 after grid fix: zero findings/errors. Map checked at320/360/390/430/768/1440px; mobile selection/synthetic pinch/menu and desktop wheel/drag pass. Local evidence: [full scan](validation/mobile-refinement/full-scan.json), [recheck](validation/mobile-refinement/recheck.json), [interactions](validation/mobile-refinement/interactions.json). Screenshots/scripts stay local. No physical-device/Safari claim or booking/provider changes. Implementation committed27c65c2; next authorized step push master and verify Pages/live page.
+
 ## Owner-authorized GitHub publication — 2026-12-13
 
 Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Push verified: release commit 0bbb6ce was pushed to origin/master on 2026-12-13. GitHub Pages workflow is triggered by the master push; deployment completion is not implied by Git push success. No real booking/provider/customer-data capability added.
