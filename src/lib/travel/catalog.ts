@@ -7,6 +7,8 @@
 } from "./types";
 const l = (vi: string, en: string): Localized => ({ vi, en });
 const asset = (file: string) => `/sites/hagiang/${file}`;
+const cabinInterior = asset("generated/cabin-interior-v2.webp");
+const cabinExterior = asset("generated/cabin-preview.webp");
 export const providers: Provider[] = [
   {
     id: "sample-loop",
@@ -84,7 +86,7 @@ const serviceDefinitions: ServiceDefinition[] = [
       "Chọn điểm đón, giờ khởi hành và không gian nghỉ ngơi cho chuyến xe lên Hà Giang.",
       "Choose your pickup point, departure time and a comfortable ride to Ha Giang.",
     ),
-    image: asset("generated/cabin-preview.webp"),
+    image: cabinInterior,
   },
   {
     key: "homestays",
@@ -94,8 +96,8 @@ const serviceDefinitions: ServiceDefinition[] = [
       "A quiet porch. A whole valley beyond.",
     ),
     description: l(
-      "Tìm một căn phòng ở Đồng Văn hay một nhà gỗ giữa thung lũng, nghỉ lại theo nhịp của bạn.",
-      "Find a room in Dong Van or a wooden valley lodge, and settle into your own rhythm.",
+      "So sánh phòng đôi, phòng gia đình và lodge ở Đồng Văn hoặc Du Già.",
+      "Compare double rooms, family rooms and lodges in Dong Van or Du Gia.",
     ),
     image: asset("generated/stay-preview.webp"),
   },
@@ -103,8 +105,8 @@ const serviceDefinitions: ServiceDefinition[] = [
     key: "motorbike-rentals",
     title: l("Thuê xe máy", "Motorbike rentals"),
     subtitle: l(
-      "Chọn chiếc xe. Tìm nhịp đi của bạn.",
-      "Find your wheels. Set your own pace.",
+      "Thuê xe số hoặc xe côn theo ngày.",
+      "Rent a semi-automatic or manual bike by the day.",
     ),
     description: l(
       "So sánh xe số và xe côn, chọn ngày nhận trả, điểm nhận và thiết bị đi kèm.",
@@ -116,14 +118,14 @@ const serviceDefinitions: ServiceDefinition[] = [
     key: "easy-riders",
     title: l("Easy Rider · Lái xe bản địa", "Easy Riders & local drivers"),
     subtitle: l(
-      "Bạn ngắm núi. Người đồng hành giữ nhịp đường.",
-      "You take in the mountains. Your rider knows the rhythm.",
+      "Khám phá Hà Giang cùng tài xế địa phương.",
+      "Explore Ha Giang with a local rider.",
     ),
     description: l(
-      "Chọn người đồng hành theo ngày, điểm đến và quy mô nhóm. Bạn ngắm cảnh, người lái giữ nhịp đường.",
-      "Explore driver packages by duration, destination and group size.",
+      "Chọn chuyến Quản Bạ trong ngày hoặc gói lái xe Hà Giang Loop 3 ngày. Cả hai gói có xe máy và mũ bảo hiểm.",
+      "Choose a Quan Ba day trip or a three-day Ha Giang Loop rider package. Both include a motorcycle and helmet.",
     ),
-    image: asset("generated/easy-rider-preview.webp"),
+    image: asset("generated/rider-v2.webp"),
   },
   {
     key: "transfers",
@@ -136,7 +138,7 @@ const serviceDefinitions: ServiceDefinition[] = [
       "Lựa chọn chặng một chiều, khứ hồi và chiếc xe phù hợp với nhóm của bạn.",
       "Choose one-way or return journeys and a vehicle for your group. prices are not supplier quotes.",
     ),
-    image: asset("generated/private-transfer-preview.webp"),
+    image: asset("generated/transfer-v2.webp"),
   },
   {
     key: "combos",
@@ -206,10 +208,6 @@ function product(
           ]
         : [p.image, asset("panorama.jpg"), asset("ha-giang.jpg")],
     highlights: [
-      l(
-        "Chọn nhịp đi phù hợp với bạn",
-        "Find a pace that suits you",
-      ),
       l(
         "Yêu cầu, chưa gửi đến nhân viên",
         "request, not sent to staff",
@@ -376,7 +374,8 @@ const coreCatalog: TravelProduct[] = [
     duration: l("Khoảng 7 giờ", "About 7 hours ·"),
     category: l("Cabin riêng", "Private cabin"),
     providerId: "sample-transport",
-    image: asset("generated/cabin-preview.webp"),
+    image: cabinInterior,
+    gallery: [cabinInterior, cabinExterior, asset("panorama.jpg"), asset("ha-giang.jpg")],
     unit: l("vé một chiều", "one-way ticket"),
     capacity: 20,
     schedules: [
@@ -460,8 +459,8 @@ const coreCatalog: TravelProduct[] = [
     service: "homestays",
     title: l("Nếp Núi House · Đồng Văn", "Nep Nui House · Dong Van"),
     summary: l(
-      "Phòng đôi và phòng gia đình quanh khoảng sân nhỏ, một nơi dừng chân giữa miền núi.",
-      "Double and family rooms around a small courtyard in the highlands.",
+      "Phòng đôi và phòng gia đình quanh sân chung, có phòng tắm riêng và bữa sáng tùy chọn.",
+      "Double and family rooms around a shared courtyard, with private bathrooms and optional breakfast.",
     ),
     location: "Đồng Văn",
     price: 650000,
@@ -509,8 +508,8 @@ const coreCatalog: TravelProduct[] = [
     service: "homestays",
     title: l("Hiên Mây Lodge · Du Già", "Hien May Lodge · Du Gia"),
     summary: l(
-      "Lodge gỗ giữa thung lũng, khu sinh hoạt chung và chỗ nghỉ cho cặp đôi hoặc nhóm nhỏ.",
-      "An wooden valley lodge with shared living space for couples and small groups.",
+      "Lodge gỗ ở Du Già có phòng đôi nhìn thung lũng và phòng ba khách, kèm bữa sáng.",
+      "Wooden lodge in Du Gia with valley-view doubles and triple rooms, with breakfast included.",
     ),
     location: "Du Già",
     price: 850000,
@@ -604,17 +603,17 @@ const coreCatalog: TravelProduct[] = [
   product({
     slug: "rider-one-day",
     service: "easy-riders",
-    title: l("Một ngày cùng người bản địa", "A day with a local rider"),
+    title: l("Easy Rider Quản Bạ · 1 ngày", "Quan Ba Easy Rider · 1 day"),
     summary: l(
-      "Gói lái xe từ Hà Giang đến Quản Bạ và trở lại, dừng nghỉ theo nhịp của nhóm.",
-      "driver package from Ha Giang to Quan Ba and back, with breaks paced to your group.",
+      "Chuyến trong ngày từ Hà Giang đến Quản Bạ và về, có tài xế, xe máy và mũ bảo hiểm.",
+      "A day trip from Ha Giang to Quan Ba and back, with a rider, motorcycle and helmet.",
     ),
     location: "Hà Giang · Quản Bạ",
     price: 900000,
     duration: l("1 ngày", "1 day"),
     category: l("Trong ngày", "Day trip"),
     providerId: "sample-loop",
-    image: asset("generated/easy-rider-preview.webp"),
+    image: asset("generated/rider-v2.webp"),
     unit: l("khách / ngày", "person / day"),
     capacity: 6,
     itinerary: [
@@ -646,7 +645,7 @@ const coreCatalog: TravelProduct[] = [
   product({
     slug: "rider-loop-three-days",
     service: "easy-riders",
-    title: l("Lái xe đồng hành · 3 ngày", "Your loop rider · 3 days"),
+    title: l("Easy Rider Hà Giang Loop · 3 ngày", "Ha Giang Loop Easy Rider · 3 days"),
     summary: l(
       "Dịch vụ lái xe theo hành trình Đồng Văn, Mèo Vạc và Du Già. Lưu trú và bữa ăn chọn riêng.",
       "rider service through Dong Van, Meo Vac and Du Gia. Accommodation and meals selected separately.",
@@ -656,7 +655,7 @@ const coreCatalog: TravelProduct[] = [
     duration: l("3 ngày", "3 days"),
     category: l("Nhiều ngày", "Multi-day"),
     providerId: "sample-loop",
-    image: asset("generated/easy-rider-preview.webp"),
+    image: asset("generated/rider-v2.webp"),
     unit: l("khách / gói", "person / package"),
     capacity: 8,
     inclusions: [
@@ -688,7 +687,7 @@ const coreCatalog: TravelProduct[] = [
     duration: l("Khoảng 6–7 giờ", "About 6–7 hours ·"),
     category: l("Sân bay", "Airport"),
     providerId: "sample-transport",
-    image: asset("generated/private-transfer-preview.webp"),
+    image: asset("generated/transfer-v2.webp"),
     unit: l("xe / chiều", "vehicle / one way"),
     capacity: 6,
     options: [
@@ -750,8 +749,8 @@ const coreCatalog: TravelProduct[] = [
     slug: "combo-cham-ha-giang",
     service: "combos",
     title: l(
-      "Chạm Hà Giang · Xe + Loop + Homestay",
-      "Meet Ha Giang · Bus + Loop + Stay",
+      "Xe đêm + Hà Giang Loop 3 ngày + Homestay",
+      "Overnight bus + 3-day Ha Giang Loop + homestay",
     ),
     summary: l(
       "Kế hoạch gồm xe đêm, tour 3 ngày và lưu trú. Bạn có thể điều chỉnh thành phần trong yêu cầu.",
@@ -790,12 +789,12 @@ const coreCatalog: TravelProduct[] = [
     slug: "combo-thu-tha",
     service: "combos",
     title: l(
-      "Thư thả cuối tuần · Xe + Lodge",
-      "The slow weekend · Bus + Lodge",
+      "Xe khứ hồi + Lodge 2 đêm",
+      "Return bus + 2 nights at a lodge",
     ),
     summary: l(
       "Hai đêm nghỉ lại cùng hành trình xe khứ hồi. Thêm trải nghiệm theo nhu cầu của bạn.",
-      "Two accommodation nights and a return bus in an combo. Add experiences to your plan.",
+      "Two nights at a lodge and a return bus. Add experiences to your plan.",
     ),
     location: "Hà Nội · Du Già",
     price: 1850000,
@@ -815,52 +814,52 @@ const coreCatalog: TravelProduct[] = [
 /** Owner-requested fictional inventory for layout/filter/pagination review. */
 const previewVariants: Record<Exclude<ServiceKey, "tours">, [string, string, string, number][]> = {
   "bus-tickets": [
-    ["Cabin đêm · Khởi hành muộn", "Late-night cabin", "Hà Nội · Hà Giang", 320000],
-    ["Cabin thư thái · Đi cùng nhau", "Relaxed cabin · Travel together", "Hà Nội · Hà Giang", 560000],
-    ["Limousine · Buổi sáng thong thả", "Limousine · A slower morning", "Hà Giang · Hà Nội", 290000],
-    ["Cabin riêng · Nghỉ một giấc dài", "Private cabin · Rest on the road", "Hà Nội · Hà Giang", 390000],
-    ["Limousine · Chuyến về chiều", "Limousine · Afternoon return", "Hà Giang · Hà Nội", 280000],
-    ["Cabin cuối tuần · Lên miền đá", "Weekend cabin · To the highlands", "Hà Nội · Hà Giang", 350000],
+    ["Cabin riêng · Chuyến đêm", "Private cabin · Overnight bus", "Hà Nội · Hà Giang", 320000],
+    ["Cabin riêng · Vé một chiều", "Private cabin · One-way ticket", "Hà Nội · Hà Giang", 560000],
+    ["Limousine ghế ngả · Chuyến sáng", "Reclining-seat limousine · Morning departure", "Hà Giang · Hà Nội", 290000],
+    ["Cabin riêng · Có ổ sạc", "Private cabin · Charging point", "Hà Nội · Hà Giang", 390000],
+    ["Limousine ghế ngả · Vé một chiều", "Reclining-seat limousine · One-way ticket", "Hà Giang · Hà Nội", 280000],
+    ["Cabin riêng · Có chăn và nước", "Private cabin · Blanket and water", "Hà Nội · Hà Giang", 350000],
   ],
   homestays: [
-    ["Hiên Đá · Nhà bên sườn núi", "Stone Terrace · Mountainside house", "Đồng Văn", 480000],
-    ["Nếp Sương · Khoảng sân nhỏ", "Morning Mist · Courtyard stay", "Du Già", 420000],
-    ["Mây Qua Nhà · Phòng gia đình", "Cloud House · Family stay", "Đồng Văn", 780000],
-    ["Bếp Ấm · Một đêm giữa bản", "Warm Hearth · A village night", "Du Già", 550000],
-    ["Gió Núi · Hiên nhìn thung lũng", "Mountain Breeze · Valley terrace", "Đồng Văn", 620000],
-    ["Sân Hoa · Cuối tuần ở lại", "Flower Courtyard · Weekend stay", "Du Già", 690000],
+    ["Hiên Đá · Phòng riêng có sân chung", "Stone Terrace · Private rooms with shared courtyard", "Đồng Văn", 480000],
+    ["Nếp Sương · Phòng đôi nhìn thung lũng", "Morning Mist · Valley-view double room", "Du Già", 420000],
+    ["Mây Qua Nhà · Phòng gia đình", "Cloud House · Family room", "Đồng Văn", 780000],
+    ["Bếp Ấm · Lodge có bữa sáng", "Warm Hearth · Lodge with breakfast", "Du Già", 550000],
+    ["Gió Núi · Phòng riêng có Wi-Fi", "Mountain Breeze · Private rooms with Wi-Fi", "Đồng Văn", 620000],
+    ["Sân Hoa · Lodge có phòng ba khách", "Flower Courtyard · Lodge with triple room", "Du Già", 690000],
   ],
   "motorbike-rentals": [
-    ["Xe số 110 · Nhịp đường nhẹ nhàng", "110 semi-auto · A relaxed pace", "Hà Giang", 160000],
-    ["Xe côn 150 · Cung đường mới", "150 manual · A new road", "Hà Giang", 390000],
-    ["Xe số · Nhịp đi riêng", "Semi-auto · A personal pace", "Hà Giang", 190000],
-    ["Xe địa hình · Khám phá cao nguyên", "Trail bike · Highland explorer", "Hà Giang", 460000],
-    ["Xe số · Gói cuối tuần", "Semi-auto · Weekend rental", "Hà Giang", 175000],
-    ["Xe côn · Gói nhiều ngày", "Manual · Multi-day rental", "Hà Giang", 350000],
+    ["Xe số 110 cc · Thuê theo ngày", "110 cc semi-automatic · Daily rental", "Hà Giang", 160000],
+    ["Xe côn 150 cc · Thuê theo ngày", "150 cc manual · Daily rental", "Hà Giang", 390000],
+    ["Xe số · Kèm dây chằng hành lý", "Semi-automatic · Luggage straps included", "Hà Giang", 190000],
+    ["Xe côn địa hình · Yên cao", "Manual trail bike · Higher seat", "Hà Giang", 460000],
+    ["Xe số · Kèm mũ bảo hiểm và áo mưa", "Semi-automatic · Helmet and rain poncho included", "Hà Giang", 175000],
+    ["Xe côn · Kèm dụng cụ cơ bản", "Manual bike · Basic toolkit included", "Hà Giang", 350000],
   ],
   "easy-riders": [
-    ["Easy Rider · Một ngày Quản Bạ", "Easy Rider · A day in Quan Ba", "Hà Giang · Quản Bạ", 850000],
-    ["Easy Rider · Chậm lại ở Đồng Văn", "Easy Rider · Slow down in Dong Van", "Đồng Văn", 2200000],
-    ["Easy Rider · Cung đường đôi bạn", "Easy Rider · Travel with a friend", "Hà Giang · Đồng Văn", 1250000],
-    ["Easy Rider · Qua những bản làng", "Easy Rider · Village roads", "Du Già", 1100000],
-    ["Easy Rider · Cuối tuần miền đá", "Easy Rider · Highland weekend", "Hà Giang · Du Già", 1850000],
-    ["Easy Rider · Nhóm bạn lên đường", "Easy Rider · Friends on the road", "Hà Giang · Đồng Văn", 2600000],
+    ["Easy Rider · Quản Bạ trong ngày", "Easy Rider · Quan Ba day trip", "Hà Giang · Quản Bạ", 850000],
+    ["Easy Rider · Gói lái xe 3 ngày", "Easy Rider · 3-day rider package", "Đồng Văn", 2200000],
+    ["Easy Rider · Xe máy và lái xe trong ngày", "Easy Rider · Motorcycle and rider for the day", "Hà Giang · Đồng Văn", 1250000],
+    ["Easy Rider 3 ngày · Lưu trú chọn riêng", "3-day Easy Rider · Accommodation separate", "Du Già", 1100000],
+    ["Easy Rider trong ngày · Kèm mũ bảo hiểm", "Easy Rider day trip · Helmet included", "Hà Giang · Du Già", 1850000],
+    ["Easy Rider 3 ngày · Kèm xe máy và mũ bảo hiểm", "3-day Easy Rider · Motorcycle and helmet included", "Hà Giang · Đồng Văn", 2600000],
   ],
   transfers: [
-    ["Xe riêng · Đón sân bay buổi sáng", "Private car · Morning airport pickup", "Nội Bài · Hà Giang", 2300000],
-    ["Xe riêng · Đồng Văn thong thả", "Private car · A slower Dong Van", "Hà Giang · Đồng Văn", 1450000],
-    ["Xe gia đình · Cùng lên cao nguyên", "Family transfer · To the highlands", "Nội Bài · Hà Giang", 2800000],
-    ["Xe riêng · Chiều về thành phố", "Private car · Return to the city", "Hà Giang · Hà Nội", 2400000],
-    ["Xe nhóm nhỏ · Kết nối hành trình", "Small-group car · Journey connection", "Hà Giang · Du Già", 1750000],
-    ["Xe riêng · Ngày đi theo ý bạn", "Private car · A day at your pace", "Hà Giang · Đồng Văn", 1950000],
+    ["Xe riêng · Đón tại sân bay Nội Bài", "Private car · Noi Bai airport pickup", "Nội Bài · Hà Giang", 2300000],
+    ["Xe riêng 4 chỗ · Hà Giang–Đồng Văn", "4-seat private car · Ha Giang–Dong Van", "Hà Giang · Đồng Văn", 1450000],
+    ["Đưa đón Nội Bài · Chọn xe 4 hoặc 7 chỗ", "Noi Bai transfer · 4- or 7-seat vehicle", "Nội Bài · Hà Giang", 2800000],
+    ["Xe riêng · Hà Giang–Hà Nội", "Private car · Ha Giang–Hanoi", "Hà Giang · Hà Nội", 2400000],
+    ["Xe riêng 4 chỗ · Hà Giang–Du Già", "4-seat private car · Ha Giang–Du Gia", "Hà Giang · Du Già", 1750000],
+    ["Xe riêng · Tối đa 3 khách đi Đồng Văn", "Private car to Dong Van · Up to 3 guests", "Hà Giang · Đồng Văn", 1950000],
   ],
   combos: [
-    ["Cuối tuần miền xanh · Xe + Phòng", "Green weekend · Bus + Room", "Hà Nội · Du Già", 2150000],
-    ["Cùng nhau lên núi · Gói gia đình", "Together in the mountains · Family package", "Hà Nội · Đồng Văn", 4650000],
-    ["Một khoảng nghỉ · Cabin + Hiên nhà", "A quiet pause · Cabin + Stay", "Hà Nội · Du Già", 2450000],
-    ["Chạm mây · Xe + Trải nghiệm", "Touch the clouds · Ride + Experience", "Hà Nội · Đồng Văn", 3500000],
-    ["Bạn bè lên đường · Gói nhóm nhỏ", "Friends on the road · Small group", "Hà Nội · Du Già", 4250000],
-    ["Ở lại thêm chút · Gói ba đêm", "Stay a little longer · Three nights", "Hà Nội · Đồng Văn", 3850000],
+    ["Xe khứ hồi + 2 đêm ở Du Già", "Return bus + 2 nights in Du Gia", "Hà Nội · Du Già", 2150000],
+    ["Xe khứ hồi + 2 đêm ở Đồng Văn", "Return bus + 2 nights in Dong Van", "Hà Nội · Đồng Văn", 4650000],
+    ["Lodge Du Già 2 đêm + Vé xe khứ hồi", "2 nights at a Du Gia lodge + return bus", "Hà Nội · Du Già", 2450000],
+    ["Xe đêm + Trải nghiệm Loop 3 ngày + Homestay", "Overnight bus + 3-day Loop tour + homestay", "Hà Nội · Đồng Văn", 3500000],
+    ["Xe khứ hồi + 2 đêm tại lodge ở Du Già", "Return bus + 2 nights at a Du Gia lodge", "Hà Nội · Du Già", 4250000],
+    ["Lưu trú Đồng Văn 2 đêm + Vé xe khứ hồi", "2 nights in Dong Van + return bus", "Hà Nội · Đồng Văn", 3850000],
   ],
 };
 const seededCatalog = Object.entries(previewVariants).flatMap(([key, variants]) => {
@@ -873,6 +872,8 @@ const seededCatalog = Object.entries(previewVariants).flatMap(([key, variants]) 
         ? templates.find((item) => item.slug.includes(vi.includes("Xe số") ? "wave" : "xr"))
         : service === "transfers"
           ? templates.find((item) => item.slug.includes(location.includes("Nội Bài") || location.includes("Hà Nội") ? "noi-bai" : "dong-van"))
+          : service === "easy-riders"
+            ? templates.find((item) => item.slug === (vi.includes("3 ngày") ? "rider-loop-three-days" : "rider-one-day"))
           : service === "combos"
             ? templates.find((item) => item.slug.includes(vi.includes("Trải nghiệm") || vi.includes("Nhóm") ? "cham" : "thu-tha"))
             : undefined;
@@ -887,7 +888,7 @@ const seededCatalog = Object.entries(previewVariants).flatMap(([key, variants]) 
         from: location.split(" · ")[0] || schedule.from,
         to: location.split(" · ")[1] || schedule.to,
       })),
-      highlights: [l("Một lựa chọn cho nhịp đi của bạn", "An option for your own pace"), l("Xem chi tiết và những dịch vụ bao gồm", "Explore the details and inclusions")],
+      highlights: [l("Xem các hạng mục đi kèm", "See what is included")],
     };
   });
 });

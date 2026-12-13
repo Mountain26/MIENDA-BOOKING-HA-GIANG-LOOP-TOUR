@@ -94,6 +94,14 @@
   box-shadow: 0 12px 35px #183f321c;
   color: #254d3a;
 }
+.dropdown > div::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 0;
+  right: 0;
+  height: 8px;
+}
 .dropdown > div a {
   display: block;
   padding: 10px 12px;
@@ -133,7 +141,11 @@
 .mobileNav .dropdown > div a {
   display: flex;
   white-space: normal;
+  min-height: 44px;
+  align-items: center;
+  gap: 14px;
 }
+.mobileNav .dropdown > div::before { display:none; }
 .mobileNav > a[aria-current="page"] {
   color: #0c6140;
   font-weight: 750;

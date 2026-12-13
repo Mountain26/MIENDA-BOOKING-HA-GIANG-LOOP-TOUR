@@ -1,6 +1,14 @@
 ﻿import type { Localized } from "./types";
+import { destinationArticles } from "./loop-destinations";
 const l = (vi: string, en: string): Localized => ({ vi, en });
-export const articles = [
+export type GuideArticle = {
+  slug: string; category: Localized; title: Localized; summary: Localized;
+  image: string; minutes: number;
+  sections: { title: Localized; body: Localized }[];
+  updated?: string;
+  sources?: { title: string; url: string }[];
+};
+const originalArticles: GuideArticle[] = [
   {
     slug: "lich-trinh-3-ngay",
     category: l("Lịch trình", "Itineraries"),
@@ -136,7 +144,7 @@ export const articles = [
     ],
   },
 ];
-export type GuideArticle = (typeof articles)[number];
+export const articles: GuideArticle[] = [...originalArticles, ...destinationArticles];
 export const staticTitles = {
   about: l(
     "Những hành trình bắt đầu từ Hà Giang",

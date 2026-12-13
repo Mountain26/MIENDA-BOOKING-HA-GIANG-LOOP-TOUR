@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "status": "Original AI illustrations for bilingual Loop story; not documentary landmark photographs.",
+  "assets": [
+    {
+      "file": "loop-landscape-story.webp",
+      "prompt": "Create a beautiful photorealistic editorial travel illustration, horizontal 3:2, inspired by the northern Vietnamese limestone highlands near Ha Giang. A narrow paved road curves through layered karst mountains above a deep green river valley; foreground grasses, atmospheric distant ridges, natural soft morning daylight, fresh greens, believable geology and road geometry, no vehicles or people, no text, no logos, no watermark. This is an original AI illustration for an article explaining a circular road journey; it must not claim to document an exact named pass or real viewpoint."
+    },
+    {
+      "file": "loop-culture-story.webp",
+      "prompt": "Create a photorealistic editorial travel illustration, horizontal 3:2, of a quiet northern Vietnamese highland craft courtyard. Warm rammed-earth wall, weathered timber doorway, an unoccupied wooden handloom with undyed linen threads, neatly folded muted indigo woven fabric and a small woven basket. A glimpse of limestone hills and a terracotta tiled roof beyond. Respectful ordinary domestic-scale architecture, soft daylight, natural textures, no people, no costumes, no text, no logos or watermark. Original AI concept, not documentary evidence of a named village or a specific heritage site. Compose with the loom and fabric clearly readable."
+    }
+  ]
+}

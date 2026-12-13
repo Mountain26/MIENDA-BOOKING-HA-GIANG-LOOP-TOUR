@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "generatedWith": "Built-in image_gen",
+  "status": "Fictional illustrative service photography for owner preview, not approved provider/fleet photographs.",
+  "assets": [
+    {
+      "file": "cabin-interior-v2.webp",
+      "prompt": "Create a photorealistic premium editorial travel photograph, landscape 3:2, of the interior of a fictional modern Vietnamese sleeper coach: view along the clean central aisle, warm beige individual sleeping pods on two levels, upholstered reclining beds with neatly folded blankets, privacy curtains, subtle warm reading lamps, daylight through windows. Believable functional interior geometry, generous detail, restrained forest green accents, inviting but realistic, no people, no logos, no text or watermark. For a travel service listing, show the actual type of comfort travelers compare. Fictional concept, not a real operator."
+    },
+    {
+      "file": "rider-v2.webp",
+      "prompt": "Create a photorealistic high-end editorial travel photo landscape 3:2: an entire practical semi-automatic motorcycle parked safely on a wide turnout in northern Vietnam's limestone highlands. Exactly two adults wearing properly fastened helmets: Vietnamese adult driver at handlebars and adult tourist seated behind, natural anatomy, fully visible motorcycle wheels, driver feet grounded. Three-quarter side view, motorcycle and riders occupy center 65 percent, distant lush mountain switchbacks, clear soft daylight, natural fresh greens, realistic detail, no lettering logos or readable plates, no watermark. Fictional service illustration, no actual provider claims."
+    },
+    {
+      "file": "transfer-v2.webp",
+      "prompt": "Create an excellent photorealistic editorial automotive photo landscape 3:2 for a fictional private transfer service in Ha Giang: clean unbranded dark graphite seven-seat passenger SUV parked safely on a broad mountain turnout, full vehicle three-quarter front side view, plausible realistic geometry and wheels. Rear passenger door open revealing clean comfortable tan seats and legroom, a compact suitcase beside the vehicle, no people. Limestone highlands softly behind, fresh soft daylight, vehicle sharply detailed and prominent, natural colors. No logos, no lettering, no readable number plate, no watermark. Fictional illustrative vehicle, not actual fleet."
+    }
+  ]
+}

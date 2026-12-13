@@ -8,81 +8,93 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Website Reverse-Engineer Template
+# Booking Ha Giang Loop
 
-## What This Is
-A reusable template for reverse-engineering any website into a clean, modern Next.js codebase using AI coding agents. The Next.js + shadcn/ui + Tailwind v4 base is pre-scaffolded — just run `/clone-website <url1> [<url2> ...]`.
+Original bilingual (VI/EN) travel frontend for Ha Giang, Vietnam. The public launch brand
+is **Booking Ha Giang Loop**; MIENDA is a future independent brand and must not be presented
+as the current public identity.
 
-## Tech Stack
-- **Framework:** Next.js 16 (App Router, React 19, TypeScript strict)
-- **UI:** shadcn/ui (Base UI primitives, Tailwind CSS v4, `cn()` utility)
-- **Icons:** Lucide React (default — will be replaced/supplemented by extracted SVGs)
-- **Styling:** Tailwind CSS v4 with oklch design tokens
-- **Deployment:** Vercel
+## What this is
+
+- A Next.js 16 App Router site with React 19, strict TypeScript, shadcn/ui primitives and
+  Tailwind CSS v4.
+- Six public services (tours are retired from public navigation), their listings and detail
+  pages, a travel guide, support pages, saved-plan lookup and an isolated local demo admin.
+- A design-review demo only: no online payments, no live provider integration, no staff
+  delivery or reservation confirmation. Requests persist synthetic selections in this
+  browser only. Never collect real customer names, phone numbers, emails or other personal
+  data. Do not invent routes, fares, timetables or fleet facts for Thuận Thực or any other
+  supplier.
+- `materials_frombase/` contains local reference videos/HTML/screenshots used during design
+  research. It is not runtime code, is excluded from the deployed site, and must not be
+  imported by the app.
 
 ## Commands
-- `npm run dev` — Start dev server
-- `npm run build` — Production build
-- `npm run lint` — ESLint check
-- `npm run typecheck` — TypeScript check
-- `npm run check` — Run lint + typecheck + build
 
-## Code Style
+- `npm run dev` — start the dev server
+- `npm run build` — production build (standalone)
+- `npm run build:pages` — static export for GitHub Pages
+- `npm run lint` — ESLint
+- `npm run typecheck` — TypeScript
+- `npm test` — domain/demo validation
+- `npm run check` — lint + typecheck + build
+
+On Windows PowerShell, use `npm.cmd` if `npm` is blocked by the execution policy.
+
+## Code style
+
 - TypeScript strict mode, no `any`
-- Named exports, PascalCase components, camelCase utils
-- Tailwind utilities or scoped CSS; avoid inline styles unless behavior needs dynamic values
-- 2-space indentation
-- Responsive: mobile-first
+- Named exports, PascalCase components, camelCase utilities
+- Tailwind utilities or scoped CSS modules; avoid inline styles unless a dynamic value needs them
+- 2-space indentation, mobile-first responsive behavior
+- Reuse existing shared components (`SiteShell`, `CardCollection`, service scenes, etc.)
+  instead of duplicating layouts
 
-## Design Principles
-- **Pixel-perfect emulation** — match the target's spacing, colors, typography exactly
-- **No personal aesthetic changes during emulation phase** — match 1:1 first, customize later
-- **Real content** — use actual text and assets from the target site, not placeholders
-- **Beauty-first** — every pixel matters
+## Project structure
 
-## Project Structure
-```
+```text
 src/
-  app/              # Next.js routes
-  components/       # React components
-    ui/             # shadcn/ui primitives
-    sites/<site>/   # Source-specific components, including extracted SVGs
+  app/                     # App Router routes, metadata, loading/error/404
+  components/
+    sites/hagiang/         # Homepage, hero, journey, map and site-local data
+    travel/                # Shared shell, scenes, catalogs, forms, reviews
+    ui/                    # shadcn/ui primitives
   lib/
-    utils.ts        # cn() utility (shadcn)
-  types/            # TypeScript interfaces
-  hooks/            # Custom React hooks
-public/
-  sites/<site>/     # Source-specific images, fonts, video, and other assets
-docs/
-  research/<site>/  # Page brief, asset map, and inspection evidence
-  design-references/ # Screenshots and visual references
-scripts/            # Asset download scripts
-.agents/
-  skills/
-    clone-website/  # Canonical cross-agent cloning workflow
-.claude/
-  commands/
-    clone-website.md # Thin Claude Code invocation bridge
+    travel/                # Typed bilingual catalog, routes, SEO, editorial data
+    demo/                  # Versioned local demo repository and state machine
+  types/
+public/sites/hagiang/      # Images, generated art, manifests
+docs/                      # Context, architecture, implementation and QA evidence
+scripts/                   # Validation, capture and static-export helpers
 ```
 
-## Agent Workflow
-- Edit `.agents/skills/clone-website/` for cloning-workflow changes. It is the canonical skill used by Codex, Cursor, and OpenCode.
-- Keep `.claude/commands/clone-website.md` as a thin Claude Code bridge to the canonical skill; do not duplicate the workflow there.
+Do not commit `materials_frombase/`, screenshot/video evidence, `temp/`, `.next/` or `out/`
+unless the task explicitly asks for it.
 
 ## Persistent project context — read before working
 
-This repository is now an original Ha Giang frontend project. The template descriptions above are scaffolding history, not proof of deployed services or approved business operations. Preserve the generated Next.js rules and the canonical skill instructions.
-
-- Start with [SESSION_HANDOFF](docs/SESSION_HANDOFF.md) and [PROJECT_CONTEXT](docs/PROJECT_CONTEXT.md), then read [PROGRESS](docs/PROGRESS.md), [ARCHITECTURE](docs/ARCHITECTURE.md) and [DECISIONS](docs/DECISIONS.md).
-- Verify `git status --short` and relevant code before editing. Much of the current implementation is uncommitted/untracked; preserve it. Work inside `hagiang-booking`, even if the terminal opens in its parent directory.
-- For visual/motion work, read [the existing animation audit](docs/research/animation-audit.md) and [Phase 1 implementation notes](docs/implementation/phase1-homepage.md). Reuse captured evidence; do not copy the audit into new documents or present inferred behavior as observed.
-- Latest hero/journey changes and reference/before/after evidence are in [the scoped revision](docs/implementation/hero-journey-revision.md). Its 24s scene cycle is original choreography, not an audited source duration.
-- Latest user-authorized scope is the full bilingual customer site and isolated local demo administration; see [full-site plan](docs/implementation/full-site-plan.md). Public launch brand is **Booking Ha Giang Loop**. MIENDA is a future independent brand, not public branding. Preserve the original homepage motion.
-- No online payments or live provider integration. Booking requests persist only non-sensitive synthetic demo selections locally; never collect real customer details or imply delivery to staff/reservation confirmation. Thuận Thực is the confirmed strategic partner operated by the owner's brother; routes, inventory, timetables, fares and fleet data remain unverified. Do not invent them.
-- Current user instructions take precedence over historical plans and template emulation defaults. Context files record evidence and scope; they do not authorize additional implementation or publication.
+- Start with [SESSION_HANDOFF](docs/SESSION_HANDOFF.md) and
+  [PROJECT_CONTEXT](docs/PROJECT_CONTEXT.md), then read [PROGRESS](docs/PROGRESS.md),
+  [ARCHITECTURE](docs/ARCHITECTURE.md) and [DECISIONS](docs/DECISIONS.md).
+- Verify `git status --short` and the relevant code before editing. Much of the current
+  implementation may be uncommitted or untracked; preserve it. Work inside `hagiang-booking`.
+- For visual/motion work, read the existing
+  [animation audit](docs/research/animation-audit.md) and the relevant implementation notes.
+  Reuse captured evidence; do not present inferred behavior as observed.
+- The 24-second hero/journey scene cycle and the six service scenes are original
+  choreography, not audited source durations.
+- Current user instructions take precedence over historical plans. Context files record
+  evidence and scope; they do not authorize additional implementation or publication.
 
 ### Required session maintenance
 
-After **each substantial implementation task**, update `docs/PROGRESS.md` and `docs/SESSION_HANDOFF.md` before the final response. Update `docs/DECISIONS.md` whenever a significant architectural/design decision changes. Keep `PROJECT_CONTEXT.md` and `ARCHITECTURE.md` aligned when requirements or implemented structure change.
+After **each substantial implementation task**, update `docs/PROGRESS.md` and
+`docs/SESSION_HANDOFF.md` before the final response. Update `docs/DECISIONS.md` whenever a
+significant architectural/design decision changes. Keep `PROJECT_CONTEXT.md` and
+`ARCHITECTURE.md` aligned when requirements or implemented structure change.
 
-Record the date, completed work, unfinished work, actual tests/results, blockers and precise next steps. Label confirmed requirements, implementation choices, assumptions and proposals separately. Link evidence instead of duplicating it; never turn a proposal into a completed feature or a passing mock test into a production-readiness claim. Do not record secrets, private endpoints, customer data or personal information in these documents.
+Record the date, completed work, unfinished work, actual tests/results, blockers and precise
+next steps. Label confirmed requirements, implementation choices, assumptions and proposals
+separately. Link evidence instead of duplicating it; never turn a proposal into a completed
+feature or a passing mock test into a production-readiness claim. Do not record secrets,
+private endpoints, customer data or personal information in these documents.

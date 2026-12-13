@@ -43,7 +43,12 @@
   background: linear-gradient(90deg, #102e35dc 0%, #102e35bd 38%, #102e3540 57%, transparent 73%);
 }
 @media (max-width: 767px) {
-  .copyShade { background: linear-gradient(180deg, #102e35d9 0%, #102e35b0 44%, transparent 74%); }
+  .copyShade {
+    display: none;
+  }
+  .scene[data-mist="true"] .content {
+    text-shadow: 0 1px 2px #102e35, 0 0 6px #102e35b3;
+  }
 }
 .content {
   position: relative;

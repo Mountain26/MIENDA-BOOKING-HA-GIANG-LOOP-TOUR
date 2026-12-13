@@ -3,25 +3,26 @@
   "version": "0.6.2",
   "private": true,
   "description": "Booking Ha Giang Loop — bilingual travel website with isolated local demo booking workflows",
-  "author": "JCodesMore",
+  "author": "Mountain26",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/Mountain26/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://mountain26.github.io/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/Mountain26/MIENDA-BOOKING-HA-GIANG-LOOP-TOUR/issues"
   },
   "keywords": [
-    "claude-code",
-    "website-clone",
-    "reverse-engineering",
+    "ha-giang",
+    "vietnam",
+    "travel-booking",
     "nextjs",
-    "ai",
-    "template",
+    "react",
     "tailwindcss",
-    "shadcn-ui"
+    "shadcn-ui",
+    "bilingual",
+    "typescript"
   ],
   "engines": {
     "node": ">=24"

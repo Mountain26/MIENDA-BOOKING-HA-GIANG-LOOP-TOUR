@@ -2,6 +2,8 @@ import { withBasePath } from "@/lib/site-path";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Homepage } from "@/components/sites/hagiang/Homepage";
+import { LoopMap } from "@/components/sites/hagiang/LoopMap";
+import { LoopMapStory } from "@/components/travel/LoopMapStory";
 import { SiteShell } from "@/components/travel/SiteShell";
 import { CatalogPage } from "@/components/travel/Catalog";
 import { ProductDetailPage } from "@/components/travel/ProductDetail";
@@ -61,6 +63,9 @@ export default async function Page({ params }: Props) {
       break;
     case "guides":
       content = <GuideListing key={`guides-${locale}`} locale={locale} />;
+      break;
+    case "map":
+      content = <><LoopMap key={`map-${locale}`} locale={locale} dedicated /><LoopMapStory locale={locale} /></>;
       break;
     case "article":
       content = (

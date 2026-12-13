@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 720 600">
+  <defs>
+    <g id="pine">
+      <path d="M0 11v13" stroke="#9b9974" stroke-width="2.5"/>
+      <path d="M0-24-10-7h5l-11 19h32L5-7h5Z" fill="#89a780"/>
+      <path d="M0-24V12h-16L-5-7h-5Z" fill="#759971"/>
+    </g>
+    <g id="leaf">
+      <path d="M0 7v17" stroke="#a19c76" stroke-width="2.6"/>
+      <path d="M-10 6c-12-5-13-18-3-22 0-12 18-17 24-6 14-1 21 17 10 24-3 10-21 13-31 4Z" fill="#a1b88a"/>
+      <path d="M-10 6c-12-5-13-18-3-22-4 16 9 24 25 21-8 7-17 6-22 1Z" fill="#91ad7e"/>
+    </g>
+    <g id="rock">
+      <path d="m-44 16 18-25 11 5 10-26 14-12 14 24 20 34Z" fill="#b3c2a0"/>
+      <path d="m-44 16 18-25 11 5 10-26 14-12-13 58Z" fill="#9eaf91"/>
+      <path d="m9-42 14 24 20 34-21-14Z" fill="#cbd7b8"/>
+    </g>
+    <g id="grass" fill="none" stroke="#9cb38c" stroke-width="1.4" stroke-linecap="round">
+      <path d="m-7 4-3-6m3 6V-6m0 10 4-7m10 6L5-1m2 4 3-8"/>
+    </g>
+  </defs>
+  <path d="M0 0H720V600H0Z" fill="#e3ecd8"/>
+  <g fill="#d4e1c7" opacity=".7">
+    <path d="M-20 62C85 4 170 12 205 67s-60 110-136 93S-7 125-20 62Z"/>
+    <path d="M385 76c72-55 180-22 190 45s-40 103-119 75-125-76-71-120Z"/>
+    <path d="M104 329c96-65 175-35 192 38s-100 111-171 74-94-64-21-112Z"/>
+    <path d="M525 385c64-36 145-13 170 50s-28 91-104 72-114-89-66-122Z"/>
+  </g>
+  <g fill="none" stroke="#c0d0b0" stroke-width="1.1" opacity=".7">
+    <path d="M-25 204c94 41 148-24 214-8s77 51 147 40M-22 218c94 41 148-24 214-8s77 51 147 40M-19 232c94 41 148-24 214-8s77 51 147 40"/>
+    <path d="M340 425c66-27 93-89 159-65s108-1 134-35M345 439c66-27 93-89 159-65s108-1 134-35M350 453c66-27 93-89 159-65s108-1 134-35"/>
+    <path d="M427 24c83 20 176-18 237 20M435 37c83 20 176-18 237 20M443 50c83 20 176-18 237 20"/>
+    <path d="M56 524c79 30 102-24 163-11s103 42 156 12M64 538c79 30 102-24 163-11s103 42 156 12M72 552c79 30 102-24 163-11s103 42 156 12"/>
+  </g>
+  <path d="M320-14c-35 74 31 100-1 157s32 91 11 132-51 84-24 124 19 67-11 121 8 74-1 97" fill="none" stroke="#b3cfc0" stroke-width="5" opacity=".55"/>
+  <g opacity=".8">
+    <use href="#pine" transform="translate(57 84) scale(.8)"/>
+    <use href="#pine" transform="translate(82 68) scale(.95)"/>
+    <use href="#leaf" transform="translate(110 87) scale(.78)"/>
+    <use href="#pine" transform="translate(135 102) scale(.7)"/>
+    <use href="#pine" transform="translate(77 108) scale(.68)"/>
+    <use href="#leaf" transform="translate(116 122) scale(.72)"/>
+    <use href="#pine" transform="translate(422 130) scale(.84)"/>
+    <use href="#leaf" transform="translate(450 112) scale(.93)"/>
+    <use href="#pine" transform="translate(478 138) scale(.77)"/>
+    <use href="#pine" transform="translate(504 121) scale(.63)"/>
+    <use href="#leaf" transform="translate(454 151) scale(.69)"/>
+    <use href="#pine" transform="translate(151 365) scale(.95)"/>
+    <use href="#pine" transform="translate(179 342) scale(.85)"/>
+    <use href="#leaf" transform="translate(205 370) scale(.76)"/>
+    <use href="#pine" transform="translate(230 388) scale(.67)"/>
+    <use href="#leaf" transform="translate(177 391) scale(.73)"/>
+    <use href="#pine" transform="translate(568 442) scale(.78)"/>
+    <use href="#leaf" transform="translate(596 423) scale(.92)"/>
+    <use href="#pine" transform="translate(626 450) scale(.88)"/>
+    <use href="#leaf" transform="translate(655 439) scale(.65)"/>
+    <use href="#pine" transform="translate(598 471) scale(.66)"/>
+    <use href="#pine" transform="translate(667 266) scale(.65)"/>
+    <use href="#leaf" transform="translate(694 283) scale(.72)"/>
+  </g>
+  <g opacity=".6">
+    <use href="#rock" transform="translate(576 245) scale(.75)"/>
+    <use href="#rock" transform="translate(609 258) scale(.48)"/>
+    <use href="#rock" transform="translate(68 438) scale(.62)"/>
+    <use href="#rock" transform="translate(390 545) scale(.55)"/>
+  </g>
+  <g opacity=".75">
+    <use href="#grass" transform="translate(217 84)"/><use href="#grass" transform="translate(385 286)"/>
+    <use href="#grass" transform="translate(92 304)"/><use href="#grass" transform="translate(516 527)"/>
+    <use href="#grass" transform="translate(252 474)"/><use href="#grass" transform="translate(655 99)"/>
+  </g>
+</svg>

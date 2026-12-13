@@ -13,6 +13,7 @@ type RouteInfo = {
   | { kind: "catalog"; service: ServiceKey }
   | { kind: "product"; product: TravelProduct }
   | { kind: "guides" }
+  | { kind: "map" }
   | { kind: "article"; article: (typeof articles)[number] }
   | { kind: "static"; page: StaticKey }
 );
@@ -66,6 +67,8 @@ export function resolveRoute(segments: string[]): RouteInfo | null {
       kind: "guides",
       title: locale === "vi" ? "Cẩm nang Hà Giang" : "Ha Giang travel guide",
     };
+  if (parts[0] === "travel-guide" && parts[1] === "ban-do-check-in" && parts.length === 2)
+    return { ...common, kind: "map", title: locale === "vi" ? "Bản đồ & check-in Hà Giang" : "Hà Giang map & check-in", description: locale === "vi" ? "Khám phá bản đồ Hà Giang Loop, các điểm check-in và câu chuyện trên đường." : "Explore the Hà Giang Loop map, check-in spots and stories along the route." };
   if (parts[0] === "travel-guide" && parts.length === 2) {
     const article = articles.find((a) => a.slug === parts[1]);
     return article
@@ -95,6 +98,7 @@ export function allRoutePaths() {
     ...services.map((s) => `/${s.key}`),
     ...catalog.map((p) => `/${p.service}/${p.slug}`),
     "/travel-guide",
+    "/travel-guide/ban-do-check-in",
     ...articles.map((a) => `/travel-guide/${a.slug}`),
     ...Object.keys(staticTitles).map((p) => `/${p}`),
   ];

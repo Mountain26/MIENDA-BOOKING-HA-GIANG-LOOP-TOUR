@@ -130,6 +130,39 @@
       "author": "AI-generated for this project at user request",
       "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
       "usage": "Temporary fictional demo vehicle; not an actual fleet or service photo. Replace with approved real media."
+    },
+    {
+      "file": "generated/cabin-interior-v2.webp",
+      "author": "Original AI-generated illustrative photograph",
+      "source": "Built-in image_gen, 2026-12-13; exact prompt in generated/refinement-manifest.json and embedded XMP.",
+      "license": "AI-generated owner-preview illustration",
+      "usage": "Fictional service imagery; no real inventory, staff or operator endorsement implied."
+    },
+    {
+      "file": "generated/rider-v2.webp",
+      "author": "Original AI-generated illustrative photograph",
+      "source": "Built-in image_gen, 2026-12-13; exact prompt in generated/refinement-manifest.json and embedded XMP.",
+      "license": "AI-generated owner-preview illustration",
+      "usage": "Fictional service imagery; no real inventory, staff or operator endorsement implied."
+    },
+    {
+      "file": "generated/transfer-v2.webp",
+      "author": "Original AI-generated illustrative photograph",
+      "source": "Built-in image_gen, 2026-12-13; exact prompt in generated/refinement-manifest.json and embedded XMP.",
+      "license": "AI-generated owner-preview illustration",
+      "usage": "Fictional service imagery; no real inventory, staff or operator endorsement implied."
+    },
+    {
+      "file": "generated/loop-landscape-story.webp",
+      "source": "Built-in image_gen; prompt in generated/loop-story-manifest.json",
+      "author": "AI-generated original illustration",
+      "usage": "Captioned AI article illustration, not documentary evidence of a named location."
+    },
+    {
+      "file": "generated/loop-culture-story.webp",
+      "source": "Built-in image_gen; prompt in generated/loop-story-manifest.json",
+      "author": "AI-generated original illustration",
+      "usage": "Captioned AI article illustration, not documentary evidence of a named location."
     }
   ]
 }

@@ -29,22 +29,60 @@ function HeaderDropdown({
   label: ReactNode;
   children: ReactNode;
 }) {
+  const element = useRef<HTMLDetailsElement>(null);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hovered = useRef(false);
+  const cancelClose = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = null;
+  };
+  const openExclusive = (current: HTMLDetailsElement) => {
+    cancelClose();
+    const scope = current.closest("header, dialog");
+    scope?.querySelectorAll<HTMLDetailsElement>("details[data-header-dropdown]").forEach((other) => {
+      if (other !== current) other.open = false;
+    });
+    current.open = true;
+  };
+  useEffect(() => () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+  }, []);
   return (
     <details
+      ref={element}
+      data-header-dropdown
       className={headerStyles.dropdown}
+      onPointerEnter={(event) => {
+        if (event.pointerType !== "mouse" || !matchMedia("(hover: hover)").matches || event.currentTarget.closest("dialog")) return;
+        hovered.current = true;
+        openExclusive(event.currentTarget);
+      }}
+      onPointerLeave={(event) => {
+        if (event.pointerType !== "mouse" || event.currentTarget.closest("dialog")) return;
+        hovered.current = false;
+        cancelClose();
+        closeTimer.current = setTimeout(() => {
+          if (element.current && !element.current.matches(":focus-within")) element.current.open = false;
+        }, 1150);
+      }}
       onKeyDown={(event) => {
         if (event.key === "Escape") {
+          cancelClose();
           event.currentTarget.open = false;
           event.currentTarget.querySelector("summary")?.focus();
         }
       }}
       onBlur={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget))
+        if (!hovered.current && !event.currentTarget.contains(event.relatedTarget))
           event.currentTarget.open = false;
       }}
       onClick={(event) => {
         if ((event.target as HTMLElement).closest("a"))
           event.currentTarget.open = false;
+      }}
+      onToggle={(event) => {
+        if (event.currentTarget.open) openExclusive(event.currentTarget);
+        else { cancelClose(); hovered.current = false; }
       }}
     >
       <summary>
@@ -109,6 +147,7 @@ export function SiteHeader({
       label: t("Cẩm nang", "Guides"),
       links: [
         ["travel-guide", t("Cẩm nang Hà Giang", "Ha Giang travel guide")],
+        ["travel-guide/ban-do-check-in", t("Bản đồ & check-in", "Map & check-in")],
 
         ["faq", t("Câu hỏi thường gặp", "Frequently asked questions")],
       ],

@@ -49,7 +49,7 @@ export function GuideListing({ locale }: { locale: Locale }) {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={t("Lịch trình, hành lý…", "Routes, packing…")}
+            placeholder={t("Đồng Văn, Nho Quế, lịch trình…", "Đồng Văn, Nho Quế, itineraries…")}
           />
         </label>
         <div
@@ -59,7 +59,7 @@ export function GuideListing({ locale }: { locale: Locale }) {
         >
           {[
             { vi: "Tất cả", en: "all" },
-            ...articles.map((a) => a.category),
+            ...Array.from(new Map(articles.map((a) => [a.category.en, a.category])).values()),
           ].map((c) => (
             <button
               key={c.en}
@@ -155,10 +155,10 @@ export function GuidePage({
         <h1 className="travel-title">{text(article.title, locale)}</h1>
         <p className="travel-lead">{text(article.summary, locale)}</p>
         <p className={styles.byline}>
-          MIENDA ·{" "}
+          Booking Ha Giang Loop ·{" "}
           {t(
-            "Biên tập · 11/12/2026",
-            "editorial · 11 December 2026",
+            `Biên tập · ${article.updated ? "13/12/2026" : "11/12/2026"}`,
+            `Editorial · ${article.updated ? "13 December 2026" : "11 December 2026"}`,
           )}
         </p>
       </header>
@@ -174,6 +174,9 @@ export function GuidePage({
         />
       </div>
       <div className="travel-prose">
+        {article.sources && <Link className={styles.mapReturn} href={pathFor("/", locale) + "#loop-map"}>
+          <MapPin size={17} />{t("Trở lại bản đồ Hà Giang Loop", "Back to the Hà Giang Loop map")}
+        </Link>}
         <nav
           className={styles.contents}
           aria-label={t("Nội dung bài viết", "Article contents")}
@@ -208,9 +211,15 @@ export function GuidePage({
             Easy Rider
           </Link>
         </div>
+        {article.sources && <details className={styles.sources}>
+          <summary>{t("Tài liệu tham khảo", "References")}</summary>
+          <p>{t("Nội dung được biên tập lại cho Booking Ha Giang Loop; ảnh bìa là phong cảnh Hà Giang, không xác nhận góc chụp tại từng địa điểm.", "Original editorial text for Booking Ha Giang Loop. Cover photos show the Hà Giang landscape and do not claim to depict each specific stop.")}</p>
+          {article.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.title}</a>)}
+        </details>}
         <h2>{t("Đọc tiếp trước chuyến đi", "More for your journey")}</h2>
         {articles
           .filter((a) => a.slug !== article.slug)
+          .slice(0, 4)
           .map((a) => (
             <p key={a.slug}>
               <Link href={pathFor(`/travel-guide/${a.slug}`, locale)}>

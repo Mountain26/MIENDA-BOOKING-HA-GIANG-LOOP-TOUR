@@ -7,7 +7,11 @@
 .vehicle { animation: mist-arrive var(--cycle) cubic-bezier(.3,0,.2,1) infinite both; }
 @keyframes mist-arrive {
   0%, 2% { transform: translateX(-1180px); }
-  22%, 68% { transform: translateX(0); }
+  22% { transform: translateX(0); }
+  68% {
+    transform: translateX(0);
+    animation-timing-function: var(--departure-easing, cubic-bezier(.3,0,.2,1));
+  }
   96%, 100% { transform: translateX(1120px); }
 }
 .deliveryRider { animation: delivery-rider var(--cycle) linear infinite both; }
@@ -97,32 +101,41 @@
 .moonGlow { opacity:.9; }
 .moonRise { animation: moon-rise 10s cubic-bezier(.3,0,.2,1) 1 both; }
 @media (max-width:767px) {
-  .moonRise { translate:-230px -110px; }
-  .moonRise > circle:last-child { r:30px; }
-  .moonGlow { opacity:.45; }
+  .vehicle { --departure-easing: cubic-bezier(.65,0,1,.4); }
+  /* Leave open sky between the service copy and the distant ridge. */
+  .distantRidge { transform:translateY(75px); }
+  .moonRise { translate:-215px 170px; --moon-travel:224px; }
+  .moonDisc { r:21px; }
+  .moonGlow { r:65px; opacity:.5; }
 }
+/* The disc and glow start below the opaque ridge in both crops. */
 @keyframes moon-rise {
-  0% { transform:translateY(330px); opacity:0; }
-  7% { transform:translateY(310px); opacity:1; }
-  100% { transform:translateY(0); opacity:1; }
+  from { transform:translateY(var(--moon-travel, 390px)); }
+  to { transform:translateY(0); }
 }
-@keyframes moon-breathe { from { opacity:.62; } to { opacity:1; } }
 .firefly { opacity:.35; animation: firefly-twinkle 4.5s ease-in-out infinite; }
 @keyframes firefly-twinkle { 0%,100% { opacity:.35; } 50% { opacity:1; } }
 .fireflyHalo { opacity:.3; filter:blur(2px); animation: firefly-halo 3.6s ease-in-out infinite; }
 @keyframes firefly-halo { 0%,100% { opacity:.18; } 50% { opacity:.48; } }
 .fireflyRise { animation: firefly-rise 11s ease-in-out infinite; }
 @keyframes firefly-rise { 0% { transform:translate(0,70px) scale(.6); opacity:0; } 15% { opacity:.95; } 65% { opacity:.8; } 100% { transform:translate(22px,-300px) scale(1.1); opacity:0; } }
-.flock { pointer-events:none; }
 .birdFlight { animation: bird-crossing var(--flight-duration) linear infinite; }
-@keyframes bird-crossing { from { transform:translate(-180px,var(--flight-height)); } to { transform:translate(1650px,calc(var(--flight-height) + var(--flight-drift))); } }
-@keyframes flock-crossing { from { transform:translate(-260px,170px); } to { transform:translate(1700px,110px); } }
-.bird { animation: bird-glide 2.4s ease-in-out infinite alternate; }
-@keyframes bird-glide { from { transform:translateY(0); } to { transform:translateY(-7px); } }
-.wingLeft, .wingRight { transform-box:fill-box; animation: wing-beat .72s ease-in-out infinite alternate; }
-.wingLeft { transform-origin:right center; }
-.wingRight { transform-origin:left center; animation-delay:-.06s; }
-@keyframes wing-beat { from { transform:scaleY(1); } to { transform:scaleY(-.45); } }
+@keyframes bird-crossing {
+  from { transform:translate(-24px,var(--flight-height)); }
+  to { transform:translate(1464px,calc(var(--flight-height) + var(--flight-drift))); }
+}
+.nearWing,
+.farWing {
+  transform-origin:2px 0;
+  animation: bird-flap var(--flap-duration) ease-in-out var(--flap-delay) infinite;
+}
+.nearWing { --wing-lift:17deg; --wing-drop:-23deg; }
+.farWing { --wing-lift:-9deg; --wing-drop:13deg; }
+@keyframes bird-flap {
+  0%, 52%, 84%, 100% { transform:none; }
+  57%, 73% { transform:rotate(var(--wing-lift)); }
+  64%, 79% { transform:rotate(var(--wing-drop)) scaleY(.78); }
+}
 @media (max-width:600px) {
   .stage { transform:translate(140px,112px) scale(.7); }
   .canvas[data-mist-scene="homestays"] .stage { transform:translate(140px,120px) scale(.7); }
@@ -134,8 +147,6 @@
   .rentalGuest, .bikeGuest, .carGuest, .busGuest { opacity:1; transform:none; }
   .birdFlight { transform:translate(var(--rest-x),var(--flight-height)); }
   .fireflyRise { opacity:.7; transform:none; }
-  .moonGlow { opacity:1; }
-  .moonRise { transform:none; opacity:1; }
 }
 /* A family arrives on foot; the host leads them up the steps and returns. */
 .familyFather { animation: family-father var(--cycle) ease-in-out infinite both; }

@@ -120,7 +120,7 @@ const productDefinitions: Product[] = [
       "Chuyến đêm với cabin riêng, chăn sạch và điểm dừng nghỉ. Chọn điểm đón và khung giờ phù hợp với hành trình.",
     price: 350000,
     duration: "21:00 – 04:00",
-    image: "generated/cabin-preview.webp",
+    image: "generated/cabin-interior-v2.webp",
     tag: "Chuyến đêm",
     features: ["Cabin đơn", "Điều hòa", "Chăn & nước uống", "Một chiều"],
     itinerary: [
@@ -132,10 +132,10 @@ const productDefinitions: Product[] = [
   {
     slug: "limousine-ha-noi",
     category: "xe-cabin",
-    name: "Limousine ban ngày · ngắm miền xanh",
+    name: "Limousine ban ngày · ghế ngả",
     location: "Hà Nội → Hà Giang",
     description:
-      "Lựa chọn chuyến sáng cho người muốn nhìn ngắm phong cảnh trên đường.",
+      "Xe limousine ghế ngả, có điều hòa và nước uống. Xem chặng đi và khung giờ trong từng lựa chọn.",
     price: 300000,
     duration: "07:00 – 13:30",
     image: "generated/limousine-preview.webp",
@@ -243,7 +243,7 @@ const productDefinitions: Product[] = [
       "Chuyến xe riêng cho nhóm gia đình. Tự chọn giờ đón trong yêu cầu.",
     price: 2800000,
     duration: "Khoảng 5–6 giờ",
-    image: "generated/private-transfer-preview.webp",
+    image: "generated/transfer-v2.webp",
     tag: "Riêng tư cho cả nhóm",
     features: [
       "Tối đa 6 khách",

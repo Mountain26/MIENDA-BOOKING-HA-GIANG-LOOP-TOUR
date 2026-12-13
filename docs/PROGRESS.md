@@ -1,5 +1,94 @@
 ﻿# Progress
 
+## Owner-authorized GitHub publication — 2026-12-13
+
+Confirmed: push current completed work immediately. Release includes accumulated map/guide/two-bike/zoom/woodland, service/carousel/review refinements, exclusive dropdowns and illustrated bilingual Loop story, plus the existing documented template cleanup. Last completed checks: lint, TypeScript, standalone build175 outputs and scoped dropdown/story browser states pass; earlier domain and map interaction checks are linked below. No redundant local test/build rerun for this push. Stage application/assets/scripts and maintained docs; leave materials_frombase, temp, generated screenshots/videos and build outputs local. Commit/push result and Pages deployment are separate; publication status must be verified from Git/Actions. No real booking/provider/customer-data capability added.
+
+## Exclusive dropdowns and illustrated Loop story — 2026-12-13
+
+Confirmed: hovering another dropdown closes the previously open dropdown; add an illustrated article below the dedicated map explaining HàGiangLoop's name and cultural heritage, with generated pictures/captions.
+
+Implemented: HeaderDropdown scopes exclusivity to its header/dialog, closes sibling disclosures on hover/open, cancels own pending timer on close and retains1150ms outside delay/keyboard/tap handling. Dedicated map routes append server-rendered bilingual LoopMapStory (homepage unchanged), original explanation of circular journey/variants, ĐồngVăn geological and living cultural heritage, LùngTám linen and LôLôChải's2025 UNTourism recognition. UNESCO GlobalGeopark is distinguished from WorldHeritage status. References are linked in collapsed article notes. Two original generated WebP illustrations (mountainroad and loom/courtyard) have localized alt/captions explicitly identifyingAI, no claimed specific documentary location. Exact prompts/illustrative status in generated/loop-story-manifest.json plus sidecars; credits manifest extended.
+
+Actual checks: lint, TypeScript and production build175 outputs pass. [Browser results](validation/loop-story/results.json) pass VI/EN1440/390px exclusive sibling hover,1150ms outside close, rehover survival, mobile sibling tap exclusivity, article presence/two decoded images/twoAIcaptions, no overflow/pageerrors. Scoped design scan empty. Local visual captures temp/loop-story-*.png reviewed; source references UNESCO, UNTourism, VNAT and VietnamTourism. No physical-device/Safari claim or documentary-photo guarantee. Existing map/two-bike/zoom/booking behavior unchanged, no publication. Next owner review http://localhost:3103/travel-guide/ban-do-check-in below the map.
+
+## Two motorcycles and side-branch motion — 2026-12-13
+
+Confirmed: two motorcycles circulating continuously, including additional branches, with a lightly rough-road ride. Implemented: shared LoopMapVehicle component, main64s loop and second72s circuit with29s phase offset. Second vehicle traverses lone-tree alternative, SàPhìn–ĐồngVăn connector, NhoQuế out-and-back and DuGià–LùngTám–QuảnBạ return. Both retain two riders/attached flag at0.58 scale; stronger brief vertical jolts and small rotational suspension motion use different clocks. Tangent-sampled upright facing follows each path; two parked rigs replace motion under reduced-motion. Existing offscreen/hidden pause and map zoom/drag remain.
+
+Actual checks: lint, strict TypeScript/production build175 outputs pass. [Scoped browser results](validation/two-map-bikes/results.json) confirm two phase-offset rigs, seven sampled exact-route positions each across repeats, all four branch path segments, desktop/mobile rendering and reduced-motion pause/hidden moving rigs with no page errors. Local captures temp/two-map-bikes-*.png; headless Chrome only, no physical-device motion claim. No route/provider/storage changes or publication. Preview http://localhost:3103/travel-guide/ban-do-check-in; next owner review of two-bike timing and jolt intensity.
+
+## Map page, aligned section and delayed hover menus — 2026-12-13
+
+Confirmed: finish surrounding greenery; align homepage Loop component width/title scale with neighbouring sections; add a dedicated “Bản đồ & check-in” alongside “Cẩm nang Hà Giang” in Guides; desktop dropdown opens on hover and closes after1150ms outside, mobile polished.
+
+Implemented: original local map-woodland.svg repeats across the map stage; translucent region fill shows the woodland beneath and removes the blank rectangle when fitted. Loop section uses shared container width (1200px desktop) and44px-max home heading. Dedicated bilingual /travel-guide/ban-do-check-in routes reuse LoopMap with locale prop and oneh1; two URLs automatically join metadata/static params/sitemap (175 build outputs). Shared desktop/mobile Guides links expose the new page. HeaderDropdown uses mouse-hover open,1150ms leave timer with reentry cancellation, unmount cleanup and a gap bridge; keyboard Escape/blur and native touch click remain. Dialog dropdowns remain tap-operated. Mobile links/directory/zoom buttons have44px targets; controls inset10px.
+
+Actual checks: lint, strict TypeScript and production build175 outputs pass. [Scoped Chrome evidence](validation/map-navigation/results.json) passes VI/EN desktop hover open, still open at850ms/closed after1300ms, reentry cancellation, page navigation/h1/20markers, homepage map width equal featured section, phone/tablet390/768 mobile menu links/close and no horizontal overflow or page errors. Both map URLs occur in sitemap. Captures temp/map-navigation-*.png include fitted woodland view. No physical-device/Safari claim. No booking/provider/storage changes or publication.
+
+Preview http://localhost:3103/travel-guide/ban-do-check-in and homepage#loop-map. Next owner desktop/mobile visual review. Earlier1380px map width and blank-stage descriptions are superseded.
+
+## Interactive zoom and drag map — 2026-12-13
+
+Confirmed: use https://taxuabooking.com/ban-do as the interaction reference; provide +/− buttons, mouse-wheel zoom and hold/drag panning, with a slightly taller map. The reference page visibly exposes +/− controls; our pointer implementation is original, not an audited copy of its controller or satellite tiles.
+
+Implemented: useLoopMapControls owns viewport/canvas refs, bounded0.25–3× zoom, cursor-anchored wheel zoom, drag-to-pan, touch drag/pinch, keyboard +/−/0 and fit-whole-route. Canvas geometry/SMIL route stay shared; stage centers the canvas when zoomed out. Pointer capture starts after5px movement; drag clicks are suppressed, taps remain marker selection, outside releases/cancels clear gesture state. ResizeObserver updates base width; directory selection recenters and restores a readable zoom. Zoom-out hides secondary labels, keeping selected/Km0/LũngCú labels; LũngCú's fit-view label opens left to stay visible. No dependency/tile provider added. Native map viewport height now clamp(420px,64svh,720px),640px at1440×1000 and540px at390×844, preserving width.
+
+Actual checks: lint, TypeScript and production build173 outputs pass. [Scoped browser evidence](validation/map-zoom/results.json):1440/768/390px plus/minus, cursor world-point preservation, mouse drag, fit-route bounds, directory recenter, keyboard, no global overflow/errors; synthetic touch pinch/cancel, min/max limits, drag-not-select and subsequent marker tap pass. Screenshots temp/map-zoom-*.png; source design detector has no findings. Local headless Chrome/synthetic touch only, not physical-device validation. Existing article/routes/booking data and six service scenes unchanged.
+
+Local preview http://localhost:3103/#loop-map; no publication. Next owner review of wheel/drag feel and height. Supersedes D48's56svh/620px maximum while retaining the compact map principle.
+
+## Compact map height, retained width — 2026-12-13
+
+Confirmed: keep the current Loop map width, reduce excessive page height. Implemented choice: bound the native scroll region to clamp(360px,56svh,620px), reduce outer section padding, show the pan hint at every width and initially frame Km0 at every width. Map geometry/labels retain their scale; existing overflow-aware destination recenter works vertically on desktop as well. At1440×1000 the map viewport is560px high instead of1489px; at768×1000 it is560px, at390×844 it is473px. No route/content or vehicle choreography change.
+
+Actual checks: production build including TypeScript passes173 outputs. Scoped Chrome checks at1440/768/390px pass retained width, bounded height, initial lower-route framing, directory→LũngCú horizontal/vertical recenter and no page overflow/errors. [Evidence](validation/compact-atlas/results.json); local captures temp/compact-atlas-*.png. No new automated test suite or publication. Preview http://localhost:3103/#loop-map; next owner height/pan review.
+
+## Reference-led Loop atlas and internal destination guides — 2026-12-13
+
+Confirmed correction: owner rejected the previous map's simplified shape/scale. Follow the supplied map and whiteboard, ignore combo/pricing content, enlarge the map, shrink the two-rider bike and add a restrained pothole jolt. Owner clarified the malformed labels as Phố cổ Đồng Văn, sông Nho Quế and dốc Chín Khoanh, and chose distance verification before display. Map read-more links must open our own Cẩm nang pages.
+
+Implemented choices: full-width1200×1300 schematic with20 markers and reference-shaped north head/south return; secondary roads, rivers, original landmark symbols and forest/tree/northern/river/Lùng Tám branches. Same path drives64s SMIL motion; bike+flag scale0.58, short1.37s small-jolt clock, upright facing from sampled tangents, offscreen/reduced handling. Selected-story strip sits below map. Native minimum780px canvas supports phone/tablet pan, hint and directory recenter whenever actual overflow exists; full forest label stays within canvas. Shared loop-destinations data supplies16 original bilingual destination articles and approximate stage distances. Map links now use internal Next routes; guides have deduplicated destination category/search, map-return links and collapsed references. Existing general landscape covers are honestly described, not claimed as landmark-specific photos. No source text/graphics or commercial board details copied.
+
+Actual checks: lint, strict TypeScript/standalone build173 outputs, domain/storage tests50 catalog records pass. [Atlas checks](validation/loop-atlas/results.json) record8 VI/EN states360/390/768/1440px:20 markers, keyboard, labels within canvas, internal targets,7 sampled exact-path positions, scale/jolt and reduced motion;32 new article URLs have sections/map-return links, guide filter/search/navigation pass. Extra [directory checks](validation/loop-atlas/directory-results.json) pass phone/tablet river recenter+pan hint, article→map return and162 sitemap URLs. Mechanical scan has no findings. Capture-only header/skip overlays and initial article loading/entrance captures were corrected. Independent review affirmed reference fidelity/smaller bike; tablet recenter and forest-label fixes are implemented. Evidence is headless Chrome, not physical-device/Safari or GPS verification. [Implementation, facts and limitations](implementation/loop-atlas-revision.md).
+
+Final independent verdict: ship for the listed tablet recenter/pan hint, forest-label bounds and capture corrections; all resolved. Full review had accepted reference fidelity/smaller-bike treatment and settled internal guides. Tested build B9Gb9fNnoq_UTVQsgQI-H matches the atlas report. Named skill reviewer unavailable; a fresh general reviewer followed its role.
+
+No publication or provider/storage/service-scene changes in this revision. Prior working changes preserved. Next: owner review at http://localhost:3103/#loop-map and /travel-guide. Source-based kilometre values remain approximate stage lengths; small branch lengths are not invented. This supersedes the earlier eight-marker map and its limited review verdict.
+
+## Loop map and six-service polish — 2026-12-13
+
+Confirmed request: homepage animated Loop map with two riders and “ĐI HÀ GIANG THÔI!” flag, selectable check-in stories; refine six service birds/moon/mobile visibility; three-second slides with hold-to-wait; remove visible pause/count controls; polish pagination/reviews, concrete catalog names and better service photos.
+
+Implemented: bilingual eight-marker LoopMap after the retained MountainScene; one path drives road and 32s upright two-rider SVG motion, with optional Lũng Cú spur, offscreen/hidden pause and static reduced motion. Shared scene uses gliding/flapping bird silhouettes and an opaque mountain occlusion for its finite10s moon rise; mobile moon clears copy/ridge and Easy Rider/transfer shading is local to text. CardCollection keeps6 desktop/1 mobile with3s idle advance, hold/hover/keyboard protection and release/cancel resume. Prev/Next have new pill styling; visible count/pause controls removed. Review hierarchy/author/stars/reply restyled with fiction note preserved. Catalog mood titles replaced; Easy Rider day/3day seed detail parity corrected. Three generated illustrative photos installed with exact-prompt provenance, cabin exterior retained in gallery; new SUV used only with7-seat catalog options.
+
+Actual checks: ESLint, strict TypeScript/production build141 outputs, domain tests50 records pass; temporary semantic check passes8 rider titles/durations/inclusions. Production Chrome evidence records24 VI/EN service states390/1440px and8 map states360/390/768/1440px, marker keyboard/tap selection, sampled exact-path position, moon bounds, desktop paging/mobile geometry,3s autoplay/hold/outside-release/cancel and reduced motion with no recorded errors. Results include build IDs. Source scan: one advisory for the existing intentional child bounce; map scan empty. No physical-device/Safari or real-inventory claim. [Implementation, limitations and screenshots](implementation/map-service-polish.md), [service results](validation/map-service-polish/results.json), [map results](validation/map-service-polish/map-results.json).
+
+Final independent verdict: ship for the two scored fixes—mobile flag/label overlap and complete desktop review capture—both resolved. Final map build iVnPfGOr_POu1WbxW9u_Q; service evidence remains on iW0ULVu3j71zeIx_CZXEF before the map-only CSS correction. The named skill reviewer was unavailable; a fresh general reviewer followed its instructions. Pre-existing D19 branding discrepancy is documented, outside this refinement.
+
+Local/uncommitted; no publication in this task. Concurrent template cleanup is preserved. No known runtime blocker in the checked scope; owner visual review/approved real photos and real operational work remain. Next: review http://localhost:3103/#loop-map and the six services before a separately requested release.
+
+## Template scaffolding cleanup — 2026-12-13
+
+Confirmed request: remove unused files left over from the website-cloner template, keep
+`materials_frombase/` as local design reference, and make the README describe this project.
+
+Removed: `Dockerfile`, `Dockerfile.dev`, `docker-compose.yml`, `.dockerignore`; template
+`CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`; `.github/FUNDING.yml`,
+`.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`, `.github/workflows/star-history.yml`,
+`.github/workflows/token-badge.yml`; `docs/assets/` (sponsor banner); `docs/design-references/`;
+`.agents/` (clone-website skill) and `.claude/commands/clone-website.md`.
+
+Kept: `LICENSE` (MIT attribution), `.github/workflows/{ci,pages}.yml`, `.github/dependabot.yml`,
+`.nvmrc`, `.gitattributes`, all project docs/scripts/QA evidence and `materials_frombase/`.
+
+Rewrote `README.md` and `AGENTS.md` for Booking Ha Giang Loop; updated `package.json`
+repository/homepage/bugs/author/keywords and trimmed template-specific `.gitignore` entries.
+No application or runtime code changed.
+
+Actual checks: `npm.cmd run lint` pass, `npm.cmd run typecheck` pass, `npm.cmd test` pass
+(50 catalog products across seven categories), `npm.cmd run build` pass (141 static pages).
+
 ## Mobile moon crop correction — 2026-12-12
 
 Confirmed: fix the rising moon being cropped on mobile across all six service pages and push. Source finding: shared ServiceMistScene uses a1440x560 SVG with xMidYMax slice; moon cx1030 falls outside the narrow portrait crop. Implemented mobile-only max-width767px rules: independent translate(-230px,-110px) on the moon group, disc radius30 SVG units and softer glow. This places the final disc in the upper sky clear of hero titles; transform-based10s one-shot rise, reduced motion and desktop composition stay intact. All six current service heroes use this shared component. Visual review: live Combo at390x844 with the proposed CSS injected, inspecting the settled scene at12s (local temp/mobile-moon-review.png); disc visible above the title. This was an injected-CSS visual inspection, not a deployed build or six-route validation. No automated tests/build run, respecting the standing no-test/push preference. Next: automatic Pages deployment and owner mobile review.

@@ -126,6 +126,11 @@
   gap: 9px;
   margin: 28px 0;
 }
+.mapReturn { display:inline-flex; align-items:center; gap:9px; margin-top:24px; font-weight:700; font-size:14px; text-decoration:underline; text-underline-offset:4px; }
+.sources { margin-block:32px; padding-block:18px; border-block:1px solid #cbd3c2; color:#4c654b; font-size:13px; }
+.sources summary { cursor:pointer; font-weight:700; }
+.sources a { display:block; margin-top:12px; text-decoration:underline; text-underline-offset:4px; }
+.sources p { font-size:13px; }
 .contents strong {
   font-size: 12px;
 }

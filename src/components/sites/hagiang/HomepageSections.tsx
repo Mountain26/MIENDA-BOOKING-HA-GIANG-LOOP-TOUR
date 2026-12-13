@@ -21,6 +21,7 @@ import { guides, products, type Category } from "./data";
 import { Brand, Reveal, ServiceIcon } from "./primitives";
 import { ProductCard } from "./ProductCard";
 import { MountainScene } from "./MountainScene";
+import { LoopMap } from "./LoopMap";
 import {
   homeCategories,
   homePath,
@@ -149,6 +150,7 @@ export function HomepageSections() {
       <div id="journey">
         <MountainScene />
       </div>
+      <LoopMap />
       <section
         className="section container"
         id="featured"
