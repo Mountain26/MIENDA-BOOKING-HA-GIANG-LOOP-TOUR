@@ -71,13 +71,18 @@ export function useLoopMapControls() {
     let measured = false;
     const observer = new ResizeObserver(() => {
       const next = Math.max(780, box.clientWidth);
+      const firstMeasurement = !measured;
+      if (firstMeasurement) {
+        measured = true;
+        if (matchMedia("(max-width: 767px)").matches) fit();
+      }
       if (next === baseRef.current) return;
-      if (measured) pending.current = anchorAt();
+      if (!firstMeasurement) pending.current = anchorAt();
       baseRef.current = next; setBaseWidth(next); measured = true;
     });
     observer.observe(box);
     return () => observer.disconnect();
-  }, [anchorAt]);
+  }, [anchorAt, fit]);
 
   useEffect(() => {
     const box = viewport.current;
