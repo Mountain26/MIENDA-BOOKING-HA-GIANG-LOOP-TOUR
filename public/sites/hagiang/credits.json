@@ -22,30 +22,6 @@
       "usage": "Local Wikimedia 1920px derivative; browser cover crop."
     },
     {
-      "file": "bus.svg",
-      "author": "Original artwork created for this project",
-      "license": "MIT",
-      "source": "Hand-authored SVG; no reference-site artwork reused."
-    },
-    {
-      "file": "homestay.svg",
-      "author": "Original artwork created for this project",
-      "license": "MIT",
-      "source": "Hand-authored SVG; no reference-site artwork reused."
-    },
-    {
-      "file": "motorbike.svg",
-      "author": "Original artwork created for this project",
-      "license": "MIT",
-      "source": "Hand-authored SVG; no reference-site artwork reused."
-    },
-    {
-      "file": "journey.svg",
-      "author": "Original artwork created for this project",
-      "license": "MIT",
-      "source": "Hand-authored SVG; no reference-site artwork reused."
-    },
-    {
       "file": "src/components/sites/hagiang/MountainScene.tsx",
       "author": "Original artwork created for this project",
       "license": "MIT",
@@ -56,12 +32,6 @@
       "author": "Original artwork created for this project",
       "license": "MIT",
       "source": "Hand-authored vector shapes."
-    },
-    {
-      "file": "transfer.svg",
-      "author": "Original artwork created for this project",
-      "license": "MIT",
-      "source": "Hand-authored SVG private-transfer minivan in mountain landscape."
     },
     {
       "file": "Next.js locally hosted Be Vietnam Pro font subsets",
@@ -116,13 +86,6 @@
       "author": "AI-generated for this project at user request",
       "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
       "usage": "Temporary fictional demo illustration; not a real supplier/property/vehicle photograph. Replace with approved real media."
-    },
-    {
-      "file": "generated/easy-rider-preview.webp",
-      "title": "Easy Rider service and gallery",
-      "author": "AI-generated for this project at user request",
-      "source": "Built-in image_gen; prompt/provenance in generated/manifest.json",
-      "usage": "Temporary fictional demo illustration; not an actual guide/operator or service photo. Replace with approved real media."
     },
     {
       "file": "generated/private-transfer-preview.webp",

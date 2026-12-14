@@ -37,7 +37,8 @@
     {
       "file": "easy-rider-preview.webp",
       "usage": "Easy Rider sample service, category and detail galleries",
-      "prompt": "Use case: photorealistic-natural. Asset type: landscape travel website illustration, 3:2 horizontal. A stationary unbranded motorcycle at a wide safe gravel mountain turnout in Ha Giang with exactly two adults total: one local adult driver seated at the handlebars and one adult tourist passenger seated behind; both wear helmets and sit in normal riding positions, complete motorcycle and wheels visible. No other people. Wide green limestone valley and soft morning mist in background. Natural editorial travel photograph, believable proportions, relaxed safe scene, no logos, readable plates, text or watermark. Fictional demo image, not actual provider staff."
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape travel website illustration, 3:2 horizontal. A stationary unbranded motorcycle at a wide safe gravel mountain turnout in Ha Giang with exactly two adults total: one local adult driver seated at the handlebars and one adult tourist passenger seated behind; both wear helmets and sit in normal riding positions, complete motorcycle and wheels visible. No other people. Wide green limestone valley and soft morning mist in background. Natural editorial travel photograph, believable proportions, relaxed safe scene, no logos, readable plates, text or watermark. Fictional demo image, not actual provider staff.",
+      "status": "Retired on 2026-12-14: unused image deleted during owner-authorized cleanup; prompt retained as provenance. Replaced in the active catalog by rider-v2.webp."
     },
     {
       "file": "private-transfer-preview.webp",

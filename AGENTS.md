@@ -16,8 +16,8 @@ as the current public identity.
 
 ## What this is
 
-- A Next.js 16 App Router site with React 19, strict TypeScript, shadcn/ui primitives and
-  Tailwind CSS v4.
+- A Next.js 16 App Router site with React 19, strict TypeScript, shared custom components
+  and Tailwind CSS v4.
 - Six public services (tours are retired from public navigation), their listings and detail
   pages, a travel guide, support pages, saved-plan lookup and an isolated local demo admin.
 - A design-review demo only: no online payments, no live provider integration, no staff
@@ -25,9 +25,9 @@ as the current public identity.
   browser only. Never collect real customer names, phone numbers, emails or other personal
   data. Do not invent routes, fares, timetables or fleet facts for Thuận Thực or any other
   supplier.
-- `materials_frombase/` contains local reference videos/HTML/screenshots used during design
-  research. It is not runtime code, is excluded from the deployed site, and must not be
-  imported by the app.
+- The owner requested removal of completed frontend reference materials on 2026-12-14.
+  `materials_frombase/` and historical screenshot captures have been deleted. Written
+  research and JSON validation records remain; old capture links are historical.
 
 ## Commands
 
@@ -58,11 +58,9 @@ src/
   components/
     sites/hagiang/         # Homepage, hero, journey, map and site-local data
     travel/                # Shared shell, scenes, catalogs, forms, reviews
-    ui/                    # shadcn/ui primitives
   lib/
     travel/                # Typed bilingual catalog, routes, SEO, editorial data
     demo/                  # Versioned local demo repository and state machine
-  types/
 public/sites/hagiang/      # Images, generated art, manifests
 docs/                      # Context, architecture, implementation and QA evidence
 scripts/                   # Validation, capture and static-export helpers

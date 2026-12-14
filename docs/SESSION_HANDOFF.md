@@ -1,5 +1,15 @@
 ﻿# Session handoff
 
+## Repository and frontend reference cleanup — 2026-12-14
+
+Confirmed requirement: owner requested a whole-project unused-file/image review and deletion of completed frontend reference materials, superseding the earlier materials_frombase retention requirement.
+
+Implemented choices: deleted materials_frombase (11 files), seven unused public illustrations (six legacy SVGs and easy-rider-preview.webp), unused Modal/ServicePreview and shadcn button/utils/config, empty scaffold placeholders, seven retired reference-reading scripts, 1,938 historical screenshots, generated out and obsolete temp artifacts. Removed six unused direct dependencies and pruned 175 installed packages; lockfile updated offline. Artifact inventory totals 5312 files / 1.04 GiB, excluding package bytes and subsequent build regeneration. Retained 14 active public images, CSS-imported map woodland, licenses/prompts, written research/JSON results, intentional design-only server contracts, browser tools and local Node24. Ignore rules prevent local captures/references reappearing in Git status; active credits and retired-image provenance updated.
+
+Actual validation: lint, TypeScript, domain tests against all 50 catalog records and Node24 standalone production build (175 static outputs) passed. Source graph has only the documented design contract outside runtime. Public scan found zero unreferenced images, missing referenced images or missing active credit files. No fresh browser/device checks. Historical screenshot links intentionally refer to deleted captures; retained JSON records remain historical evidence. [Inventory and checks](validation/repository-cleanup.json).
+
+Complete with no deletion failures or known blockers. Changes are local, uncommitted and unpublished; no further cleanup pending. Next: owner review of the diff; publication requires a new request for this cleanup.
+
 ## Mobile map and overflow refinement — 2026-12-13
 
 Confirmed: owner requested mobile atlas polish, site-wide overflow review and push. Implemented mobile initial whole-route fit,58svh/400–540px frame, horizontal bottom controls, native destination select with readable recenter, and reduced overview labels. Desktop framing/chips retained. Fixed ServiceDiscovery mobile grid selector to target content inside CardCollection wrappers instead of squeezing it into28px. Related product cards now use two tablet columns through1050px, preserving one mobile card and three large-desktop columns.

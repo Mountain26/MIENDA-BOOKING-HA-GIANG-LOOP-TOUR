@@ -42,7 +42,7 @@ lookup, and an isolated local demo admin for reviewing synthetic requests and su
 | Layer | Technology |
 | --- | --- |
 | Framework | Next.js 16 App Router, React 19, strict TypeScript |
-| UI | shadcn/ui (Base UI primitives), Tailwind CSS v4, Lucide React |
+| UI | Shared custom React components, Tailwind CSS v4, Lucide React |
 | Styling | Tailwind utilities, scoped CSS modules, oklch design tokens |
 | Data | Typed local catalog and demo repository (no live backend) |
 | Deployment | GitHub Pages static export via GitHub Actions |
@@ -79,19 +79,18 @@ src/
   components/
     sites/hagiang/         # Homepage, hero, journey, map and site-local data
     travel/                # Shared site shell, service scenes, catalogs, forms
-    ui/                    # shadcn/ui primitives
   lib/
     travel/                # Typed bilingual catalog, routes, SEO and editorial data
     demo/                  # Versioned local demo repository and state machine
-  types/
 public/sites/hagiang/      # Site images, generated art and asset manifests
 docs/                      # Context, architecture, implementation and QA evidence
 scripts/                   # Validation, capture and static-export helpers
-materials_frombase/        # Local-only reference material (not used at runtime)
 ```
 
-`materials_frombase/` holds local research video/HTML/screenshot references. It is not part
-of the application and should not be deployed.
+Completed frontend reference materials, historical screenshots and temporary artifacts
+were removed at the owner's request on 2026-12-14. Written research, JSON validation
+records and asset provenance/licenses remain. Historical screenshot links may refer to
+deleted captures; see [cleanup record](docs/validation/repository-cleanup.json).
 
 ## Documentation
 
